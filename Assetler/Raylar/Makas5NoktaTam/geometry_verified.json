@@ -1,0 +1,14 @@
+{
+  "profile_errors_cm": {
+    "main_start_cm": 5.176513334067768e-06,
+    "main_end_cm": 1.878782882526745e-05,
+    "branch_join_cm": 0.00018939086375560835,
+    "existing_tail_join_cm": 5.5430339158334e-06,
+    "existing_main_entry_cm": 5.176513332715606e-06
+  },
+  "minimum_timber_clearance_cm": 39.913810266725136,
+  "materials_preserved": true,
+  "body_triangles": 45544,
+  "main_length_m": 54,
+  "existing_branch_preserved": true
+}

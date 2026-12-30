@@ -1,0 +1,15 @@
+import unreal, shutil, time, os, json
+exec(open(r'C:/Users/TR/Desktop/UnrealProjects/SonMakas/Scripts/Dag/f_ortak.py').read())
+dirty = [d for d in unreal.EditorLoadingAndSavingUtils.get_dirty_content_packages() if d.get_name().startswith(('/Game/Cevre/Dag', '/Game/Dag'))]
+print('SAVE_DAG', unreal.EditorLoadingAndSavingUtils.save_packages(dirty, True) if dirty else 'none', [d.get_name() for d in dirty])
+print('SAVE_MAP', unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_current_level())
+print('STILL_DIRTY', [d.get_name() for d in unreal.EditorLoadingAndSavingUtils.get_dirty_content_packages()], [d.get_name() for d in unreal.EditorLoadingAndSavingUtils.get_dirty_map_packages()])
+proj = unreal.Paths.convert_relative_path_to_full(unreal.Paths.project_dir())
+ts = time.strftime('%Y%m%d_%H%M%S')
+dst = os.path.join(proj, 'Saved', 'DagYedek', 'TrainStatiton_Halka_%s_dikis_once.umap' % ts)
+shutil.copy2(os.path.join(proj, 'Content', 'Maps', 'TrainStatiton_Halka.umap'), dst); print('BACKUP', dst, os.path.getsize(dst))
+for lab in LS: export(lab, 'F0')
+tr = traces(); print('TRACES', tr)
+json.dump(tr, open(os.path.join(OUT, 'traces_once.json'), 'w'))
+for lab in LS: set_vis(lab, False, True)
+print('DONE')

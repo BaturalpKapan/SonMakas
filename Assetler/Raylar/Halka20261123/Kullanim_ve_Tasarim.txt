@@ -1,0 +1,58 @@
+﻿SON MAKAS - HALKA GUZERGAHI / 23 KASIM 2026
+
+Harita: /Game/Maps/TrainStatiton_Halka
+Asil TrainStatiton haritasi ve Source dosyalari korunur.
+
+TASARIM
+P1 -> M01 (duz P2 / yan halka)
+M01 yan -> M02 (duz P3 Gol / yan halka)
+M02 yan -> M03 (duz P4 Dag / yan P5 Depo)
+M03 yan -> P5 -> K04 -> K05 -> P1
+Ana halka: 2772.2 metre. Tum raylar: 3437.2 metre.
+M01, M02, M03 karar makasidir. K04 ve K05 yeni yol secimi sunmayan geri donus kavisleridir.
+Her egri, projedeki BP_Makas01_YanHat sinifinin bir ornegindeki YanHatYolu componentidir.
+Yeni C++ sinifi veya oyun kodu eklenmez.
+
+CEVRE PLANI
+Ortada 300 x 340 metre dag tabani, yaklasik 95 metre zirve icin alan ayrildi.
+Guneybatida P3'un devaminda gol alani; guneydoguda P4 icin dis dag sirti ayrildi.
+Arazide heykelleme yapilmadi. Bu alanlar REZERV_ adli editor isaretleri ve yerlesim planinda gosterildi.
+Bu planin merkez dagi, raylarin uzerine gelmeyecek sekilde yerlestirildi.
+
+BEŞ GOREV VE OGRENME SIRASI
+1. P2: ilk sureli yon secimi, kamera giris/cikis ve QTE zaman asimi.
+2. P3: ardisik iki makasta bagimsiz QTE; ortak kol sequence'ini yeniden baglama.
+3. P4: ucuncu makasta basili tut-birak mekanik QTE; Event Track.
+4. P3 kapali emri: M02 oncesinde telsiz sequence'i ve yeni hedef P5.
+5. P5: uc kararin ardindan vardiya finali, shots/subsequence ve temiz durum geri yukleme.
+Son konustugumuz karar gecerlidir: karar makaslarinda her seferinde sureli QTE.
+Onceden hazirlama zorunlulugu yoktur. QTE, gorev kodu ve sequence'ler bu calismanin sonraki asamasidir.
+K04/K05 otomatik kavis olarak etiketlendi; ileride QTE sistemi bu etiketi ayirt etmelidir.
+
+ACMA
+Content Browser -> Content/Maps -> TrainStatiton_Halka.
+World Outliner -> Halka20261123 klasoru:
+  01_Makaslar: uc makas ve iki otomatik kavis.
+  02_Raylar: 48 yeni ray Static Mesh ornegi, guzergaha gore alt klasorler.
+  03_Peronlar: P3, P4 ve P5; mevcut peron modulu gorunumu.
+  04_Cevre_Rezervleri: dag/gol yer tutuculari (oyun ici dag veya su asseti degil).
+  05_Tabelalar: hedef peron bilgileri.
+Raylar /Game/Raylar/Halka20261123 altinda. GLB kaynaklari bu klasorde.
+Olcek 1,1,1; orijinal 1.5,1.5,0.75 ray olcegi modellerin geometrisine islendi.
+Tum raylar eski /Game/SM_DuzRay_6m/Materials malzemelerini kullanir.
+
+KONTROL VE SINIRLAR
+Spline'in kontrol noktalari ve ray modeli ayni Hermite egrisinden uretilir.
+Baglantilarin konumlari ve teget yonleri matematiksel olarak eslesir.
+Tren kodu sabit Z kullandigi icin raylar bu asamada duz zemin kotundadir.
+Makaslar halka onizlemesi icin yan yol secili kaydedilir; eski haritadaki secimler degismez.
+P3/P4 duz kollari fiziksel olarak yerlestirildi; yeni hedef sinyali/gorev bitis davranisi eklenmedi.
+Yeni peronlara durus sinyalleri ve gorev kodu birlikte ogrenilerek eklenecek.
+Fiziksel makas dili animasyonu veya gercek tren tekerlek fizigi eklenmedi.
+Yeniden yukleme dogrulamasi Dogrulama.json dosyasina yazilir. Bu, PIE oynanis testinin yerine gecmez.
+
+DEVAM DOSYALARI
+Intermediate/Halka20261123/plan.json: kesin rota ve cevre rezervleri.
+Intermediate/Halka20261123/manifest.json: ray parcalari ve baglanti olcumleri.
+Intermediate/Halka20261123/run.ps1: yerlesim ve yeniden yukleme dogrulamasi.
+Saved/Halka20261123_Backup/TrainStatiton.umap: kaynak harita yedegi.

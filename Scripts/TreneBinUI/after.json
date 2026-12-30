@@ -1,0 +1,80 @@
+{
+ "asset": "/Game/UI/WBP_TreneBin",
+ "vars": {
+  "BaslikText": false,
+  "AciklamaText": false,
+  "Grp_Panel": false
+ },
+ "widgets": {
+  "Decor_LampGreen": {
+   "class": "Image",
+   "parent": "Grp_Panel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "Decor_LampGlow_3": {
+   "class": "Image",
+   "parent": "Grp_Panel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "Decor_LampGlow_2": {
+   "class": "Image",
+   "parent": "Grp_Panel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "Decor_LampGlow_1": {
+   "class": "Image",
+   "parent": "Grp_Panel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "Decor_LampRed": {
+   "class": "Image",
+   "parent": "Grp_Panel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "Decor_SignalHousing": {
+   "class": "Image",
+   "parent": "Grp_Panel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "AciklamaText": {
+   "class": "TextBlock",
+   "parent": "Grp_Panel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "BaslikText": {
+   "class": "TextBlock",
+   "parent": "Grp_Panel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "Label_Station": {
+   "class": "TextBlock",
+   "parent": "Grp_Panel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "Decor_HeaderAccent": {
+   "class": "Image",
+   "parent": "Grp_Panel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "Decor_Panel": {
+   "class": "Image",
+   "parent": "Grp_Panel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "Decor_PanelShadow": {
+   "class": "Image",
+   "parent": "Grp_Panel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "Grp_Panel": {
+   "class": "CanvasPanel",
+   "parent": "Ekran",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "Ekran": {
+   "class": "CanvasPanel",
+   "parent": null,
+   "vis": "<SlateVisibility.SELF_HIT_TEST_INVISIBLE: 4>"
+  }
+ }
+}

@@ -1,0 +1,106 @@
+[
+ {
+  "name": "SM_Cim_Medium01_A",
+  "tris": 3632,
+  "dims_m": [
+   0.594,
+   0.779,
+   0.357
+  ],
+  "parts": 10,
+  "uv": [
+   "UVMap"
+  ]
+ },
+ {
+  "name": "SM_Cim_Medium01_B",
+  "tris": 4805,
+  "dims_m": [
+   0.664,
+   0.788,
+   0.307
+  ],
+  "parts": 10,
+  "uv": [
+   "UVMap"
+  ]
+ },
+ {
+  "name": "SM_Cim_Medium01_C",
+  "tris": 3942,
+  "dims_m": [
+   0.7,
+   0.69,
+   0.32
+  ],
+  "parts": 10,
+  "uv": [
+   "UVMap"
+  ]
+ },
+ {
+  "name": "SM_Cim_Medium02_A",
+  "tris": 5500,
+  "dims_m": [
+   0.888,
+   0.756,
+   0.441
+  ],
+  "parts": 7,
+  "uv": [
+   "UVMap"
+  ]
+ },
+ {
+  "name": "SM_Cim_Medium02_B",
+  "tris": 5440,
+  "dims_m": [
+   0.894,
+   0.762,
+   0.443
+  ],
+  "parts": 7,
+  "uv": [
+   "UVMap"
+  ]
+ },
+ {
+  "name": "SM_Cim_Celandine_A",
+  "tris": 365,
+  "dims_m": [
+   0.253,
+   0.311,
+   0.143
+  ],
+  "parts": 1,
+  "uv": [
+   "UVMap"
+  ]
+ },
+ {
+  "name": "SM_Cim_Celandine_B",
+  "tris": 694,
+  "dims_m": [
+   0.254,
+   0.186,
+   0.176
+  ],
+  "parts": 1,
+  "uv": [
+   "UVMap"
+  ]
+ },
+ {
+  "name": "SM_Cim_Celandine_C",
+  "tris": 207,
+  "dims_m": [
+   0.188,
+   0.218,
+   0.123
+  ],
+  "parts": 1,
+  "uv": [
+   "UVMap"
+  ]
+ }
+]

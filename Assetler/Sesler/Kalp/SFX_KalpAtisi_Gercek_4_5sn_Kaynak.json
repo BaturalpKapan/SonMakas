@@ -1,0 +1,11 @@
+{
+  "file": "SFX_KalpAtisi_Gercek_4_5sn.wav",
+  "source_title": "HROgg.ogg",
+  "creator": "James Heilman, MD",
+  "source": "https://commons.wikimedia.org/wiki/File:HROgg.ogg",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_start_seconds": 7.02,
+  "duration_seconds": 4.5,
+  "changes": "Excerpt, DC removal, 15 ms edge fades, 48 kHz resampling, peak normalization to -3 dBFS. No pitch or tempo changes."
+}

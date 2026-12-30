@@ -1,0 +1,104 @@
+[
+ {
+  "name": "SM_CimSade_A",
+  "aciklama": "yesil obek, orta",
+  "ucgen": 220,
+  "malzeme": [
+   "Cim_Dip",
+   "Cim_Orta",
+   "Cim_Uc1",
+   "Cim_Uc2",
+   "Cim_Uc3"
+  ],
+  "boyut_m": {
+   "genislik": 0.63,
+   "yukseklik": 0.22
+  }
+ },
+ {
+  "name": "SM_CimSade_B",
+  "aciklama": "yesil obek, kisa",
+  "ucgen": 180,
+  "malzeme": [
+   "Cim_Dip",
+   "Cim_Orta",
+   "Cim_Uc1",
+   "Cim_Uc2",
+   "Cim_Uc3"
+  ],
+  "boyut_m": {
+   "genislik": 0.6,
+   "yukseklik": 0.14
+  }
+ },
+ {
+  "name": "SM_CimSade_C",
+  "aciklama": "yesil obek, gur",
+  "ucgen": 250,
+  "malzeme": [
+   "Cim_Dip",
+   "Cim_Orta",
+   "Cim_Uc1",
+   "Cim_Uc2",
+   "Cim_Uc3"
+  ],
+  "boyut_m": {
+   "genislik": 0.78,
+   "yukseklik": 0.25
+  }
+ },
+ {
+  "name": "SM_CimSade_Kuru",
+  "aciklama": "yari kuru, sarimsi",
+  "ucgen": 190,
+  "malzeme": [
+   "Cim_Dip",
+   "Cim_Orta",
+   "Cim_Uc1",
+   "Cim_Uc2",
+   "Cim_Uc3",
+   "Kuru_Dip",
+   "Kuru_Uc"
+  ],
+  "boyut_m": {
+   "genislik": 0.63,
+   "yukseklik": 0.2
+  }
+ },
+ {
+  "name": "SM_CimSade_CicekS",
+  "aciklama": "sari cicekli",
+  "ucgen": 210,
+  "malzeme": [
+   "Cicek_Gobek",
+   "Cicek_Sari",
+   "Cim_Dip",
+   "Cim_Orta",
+   "Cim_Uc1",
+   "Cim_Uc2",
+   "Cim_Uc3"
+  ],
+  "boyut_m": {
+   "genislik": 0.57,
+   "yukseklik": 0.28
+  }
+ },
+ {
+  "name": "SM_CimSade_CicekB",
+  "aciklama": "beyaz cicekli",
+  "ucgen": 210,
+  "malzeme": [
+   "Cicek_Beyaz",
+   "Cicek_Gobek",
+   "Cim_Dip",
+   "Cim_Orta",
+   "Cim_Uc1",
+   "Cim_Uc2",
+   "Cim_Uc3"
+  ],
+  "boyut_m": {
+   "genislik": 0.57,
+   "yukseklik": 0.28
+  }
+ }
+]

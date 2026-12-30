@@ -1,0 +1,1363 @@
+{
+ "asset": "/Game/UI/WBP_Kovuldun.WBP_Kovuldun",
+ "roots": [
+  {
+   "name": "Ekran",
+   "class": "CanvasPanel",
+   "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "children": [
+    {
+     "name": "Img_Overlay",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 0
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.75
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.0,
+      0.0,
+      0.0,
+      0.75
+     ],
+     "outline_width": 0.0
+    },
+    {
+     "name": "Decor_Vignette_01",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 14.0
+    },
+    {
+     "name": "Decor_Vignette_02",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 28.0
+    },
+    {
+     "name": "Decor_Vignette_03",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 42.0
+    },
+    {
+     "name": "Decor_Vignette_04",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 56.0
+    },
+    {
+     "name": "Decor_Vignette_05",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 70.0
+    },
+    {
+     "name": "Decor_Vignette_06",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 84.0
+    },
+    {
+     "name": "Decor_Vignette_07",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 98.0
+    },
+    {
+     "name": "Decor_Vignette_08",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 112.0
+    },
+    {
+     "name": "Decor_Vignette_09",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 126.0
+    },
+    {
+     "name": "Decor_Vignette_10",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 140.0
+    },
+    {
+     "name": "Decor_Vignette_11",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 154.0
+    },
+    {
+     "name": "Decor_Vignette_12",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 168.0
+    },
+    {
+     "name": "Decor_Vignette_13",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 182.0
+    },
+    {
+     "name": "Decor_Vignette_14",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 196.0
+    },
+    {
+     "name": "Decor_Vignette_15",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 210.0
+    },
+    {
+     "name": "Decor_Vignette_16",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 1
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.30000001192092896,
+      0.0,
+      0.012000000104308128,
+      0.02199999988079071
+     ],
+     "outline_width": 224.0
+    },
+    {
+     "name": "Grp_Panel",
+     "class": "CanvasPanel",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.5,
+       0.5,
+       0.5,
+       0.5
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       880.0,
+       282.0
+      ],
+      "alignment": [
+       0.5,
+       0.5
+      ],
+      "z": 10
+     },
+     "children": [
+      {
+       "name": "Decor_PanelShadow",
+       "class": "Image",
+       "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+       "slot": {
+        "anchors": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "offsets": [
+         -5.0,
+         8.0,
+         890.0,
+         282.0
+        ],
+        "alignment": [
+         0.0,
+         0.0
+        ],
+        "z": -2
+       },
+       "tint": [
+        0.0,
+        0.0,
+        0.0,
+        0.3499999940395355
+       ],
+       "color_and_opacity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+       "radius": 20.0,
+       "outline": [
+        0.0,
+        0.0,
+        0.0,
+        0.3499999940395355
+       ],
+       "outline_width": 0.0
+      },
+      {
+       "name": "Decor_Panel",
+       "class": "Image",
+       "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+       "slot": {
+        "anchors": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "offsets": [
+         0.0,
+         0.0,
+         880.0,
+         282.0
+        ],
+        "alignment": [
+         0.0,
+         0.0
+        ],
+        "z": -1
+       },
+       "tint": [
+        0.007499999832361937,
+        0.0035000001080334187,
+        0.0035000001080334187,
+        0.9700000286102295
+       ],
+       "color_and_opacity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+       "radius": 16.0,
+       "outline": [
+        0.1599999964237213,
+        0.02199999988079071,
+        0.019999999552965164,
+        1.0
+       ],
+       "outline_width": 1.0
+      },
+      {
+       "name": "Decor_HeaderAccent",
+       "class": "Image",
+       "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+       "slot": {
+        "anchors": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "offsets": [
+         28.0,
+         22.0,
+         4.0,
+         45.0
+        ],
+        "alignment": [
+         0.0,
+         0.0
+        ],
+        "z": 1
+       },
+       "tint": [
+        0.578000009059906,
+        0.005200000014156103,
+        0.027300000190734863,
+        1.0
+       ],
+       "color_and_opacity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+       "radius": 2.0,
+       "outline": [
+        0.578000009059906,
+        0.005200000014156103,
+        0.027300000190734863,
+        1.0
+       ],
+       "outline_width": 0.0
+      },
+      {
+       "name": "Label_Station",
+       "class": "TextBlock",
+       "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+       "slot": {
+        "anchors": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "offsets": [
+         46.0,
+         19.0,
+         600.0,
+         22.0
+        ],
+        "alignment": [
+         0.0,
+         0.0
+        ],
+        "z": 4
+       },
+       "text": "GECE VARDİYASI  /  AMİR'DEN TEBLİGAT",
+       "font": "Roboto",
+       "typeface": "Bold",
+       "size": 11.0,
+       "letter_spacing": 120,
+       "color": [
+        0.41999998688697815,
+        0.04500000178813934,
+        0.03500000014901161,
+        1.0
+       ]
+      },
+      {
+       "name": "Txt_Title",
+       "class": "TextBlock",
+       "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+       "slot": {
+        "anchors": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "offsets": [
+         44.0,
+         38.0,
+         600.0,
+         78.0
+        ],
+        "alignment": [
+         0.0,
+         0.0
+        ],
+        "z": 4
+       },
+       "text": "KOVULDUN",
+       "font": "Roboto",
+       "typeface": "Bold",
+       "size": 58.0,
+       "letter_spacing": 60,
+       "color": [
+        0.578000009059906,
+        0.005200000014156103,
+        0.027300000190734863,
+        1.0
+       ]
+      },
+      {
+       "name": "Decor_UyariPanel",
+       "class": "Image",
+       "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+       "slot": {
+        "anchors": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "offsets": [
+         692.0,
+         24.0,
+         160.0,
+         70.0
+        ],
+        "alignment": [
+         0.0,
+         0.0
+        ],
+        "z": 1
+       },
+       "tint": [
+        0.029999999329447746,
+        0.009999999776482582,
+        0.009999999776482582,
+        1.0
+       ],
+       "color_and_opacity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+       "radius": 9.0,
+       "outline": [
+        0.10999999940395355,
+        0.02500000037252903,
+        0.02199999988079071,
+        1.0
+       ],
+       "outline_width": 1.0
+      },
+      {
+       "name": "Label_Uyari",
+       "class": "TextBlock",
+       "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+       "slot": {
+        "anchors": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "offsets": [
+         708.0,
+         32.0,
+         136.0,
+         18.0
+        ],
+        "alignment": [
+         0.0,
+         0.0
+        ],
+        "z": 4
+       },
+       "text": "UYARI SINIRI",
+       "font": "Roboto",
+       "typeface": "Bold",
+       "size": 10.0,
+       "letter_spacing": 90,
+       "color": [
+        0.4507859945297241,
+        0.46000000834465027,
+        0.44999998807907104,
+        1.0
+       ]
+      },
+      {
+       "name": "Txt_Uyari",
+       "class": "TextBlock",
+       "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+       "slot": {
+        "anchors": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "offsets": [
+         708.0,
+         50.0,
+         136.0,
+         40.0
+        ],
+        "alignment": [
+         0.0,
+         0.0
+        ],
+        "z": 5
+       },
+       "text": "3 / 3",
+       "font": "Roboto",
+       "typeface": "Bold",
+       "size": 29.0,
+       "letter_spacing": 0,
+       "color": [
+        0.578000009059906,
+        0.005200000014156103,
+        0.027300000190734863,
+        1.0
+       ]
+      },
+      {
+       "name": "Decor_Separator",
+       "class": "Image",
+       "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+       "slot": {
+        "anchors": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "offsets": [
+         28.0,
+         132.0,
+         824.0,
+         1.0
+        ],
+        "alignment": [
+         0.0,
+         0.0
+        ],
+        "z": 1
+       },
+       "tint": [
+        0.07500000298023224,
+        0.017999999225139618,
+        0.01600000075995922,
+        1.0
+       ],
+       "color_and_opacity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+       "radius": 0.0,
+       "outline": [
+        0.07500000298023224,
+        0.017999999225139618,
+        0.01600000075995922,
+        1.0
+       ],
+       "outline_width": 0.0
+      },
+      {
+       "name": "Txt_Reason",
+       "class": "TextBlock",
+       "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+       "slot": {
+        "anchors": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "offsets": [
+         28.0,
+         152.0,
+         824.0,
+         62.0
+        ],
+        "alignment": [
+         0.0,
+         0.0
+        ],
+        "z": 4
+       },
+       "text": "Uyarı sınırı aşıldı. Makas kontrolü zamanında yapılmadı.",
+       "font": "Roboto",
+       "typeface": "Medium",
+       "size": 21.0,
+       "letter_spacing": 0,
+       "color": [
+        0.8962690234184265,
+        0.8631569743156433,
+        0.791297972202301,
+        1.0
+       ]
+      },
+      {
+       "name": "Decor_TimeTrack",
+       "class": "Image",
+       "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+       "slot": {
+        "anchors": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "offsets": [
+         28.0,
+         214.0,
+         824.0,
+         6.0
+        ],
+        "alignment": [
+         0.0,
+         0.0
+        ],
+        "z": 3
+       },
+       "tint": [
+        0.04500000178813934,
+        0.014000000432133675,
+        0.012000000104308128,
+        1.0
+       ],
+       "color_and_opacity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+       "radius": 3.0,
+       "outline": [
+        0.04500000178813934,
+        0.014000000432133675,
+        0.012000000104308128,
+        1.0
+       ],
+       "outline_width": 0.0
+      },
+      {
+       "name": "Label_Hint",
+       "class": "TextBlock",
+       "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+       "slot": {
+        "anchors": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "offsets": [
+         28.0,
+         236.0,
+         600.0,
+         26.0
+        ],
+        "alignment": [
+         0.0,
+         0.0
+        ],
+        "z": 4
+       },
+       "text": "Vardiyan sona erdi. Kulübenin anahtarını teslim et.",
+       "font": "Roboto",
+       "typeface": "Regular",
+       "size": 13.0,
+       "letter_spacing": 0,
+       "color": [
+        0.4507859945297241,
+        0.46000000834465027,
+        0.44999998807907104,
+        1.0
+       ]
+      },
+      {
+       "name": "Label_Signature",
+       "class": "TextBlock",
+       "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+       "slot": {
+        "anchors": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "offsets": [
+         677.0,
+         240.0,
+         180.0,
+         20.0
+        ],
+        "alignment": [
+         0.0,
+         0.0
+        ],
+        "z": 4
+       },
+       "text": "GECE VARDİYASI",
+       "font": "Roboto",
+       "typeface": "Bold",
+       "size": 9.0,
+       "letter_spacing": 120,
+       "color": [
+        0.30000001192092896,
+        0.08500000089406967,
+        0.07500000298023224,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Img_Fade",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "anchors": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "offsets": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "z": 100
+     },
+     "tint": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "color_and_opacity": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+     "radius": 0.0,
+     "outline": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "outline_width": 0.0
+    }
+   ]
+  }
+ ]
+}

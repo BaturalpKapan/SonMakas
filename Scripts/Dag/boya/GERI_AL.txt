@@ -1,0 +1,9 @@
+Landscape3 boyasini geri almak (2 Aralik 2026 oncesi hale):
+Yol 1 (sadece boya): editor acikken
+  1) Scripts/Dag/boya/b1_arg.txt icine su satiri yaz:
+     C:/Users/TR/Desktop/UnrealProjects/SonMakas/Saved/DagYedek/boya_20261202_155250/png_L3
+  2) python Scripts/RemoveTabelalar/run_remote.py C:/Users/TR/Desktop/UnrealProjects/SonMakas/Scripts/Dag/boya/b1_yaz.py
+  3) Haritayi kaydet (Ctrl+S).
+Yol 2 (tum harita): editoru kapat, Saved/DagYedek/boya_20261202_155250/TrainStatiton_Halka.umap dosyasini
+  Content/Maps/ altina kopyala (15:50 kaydi; o andan sonraki tum harita degisiklikleri de geri gider).
+Ham yedek: L3_weights_u8.bin / AgZemin_weights_u8.bin (14 katman x 505x505 uint8, LAYERS sirasi bo.py'de), *_height_be16.bin.

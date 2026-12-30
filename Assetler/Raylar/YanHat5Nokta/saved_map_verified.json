@@ -1,0 +1,12 @@
+{
+  "map": "/Game/Maps/TrainStatiton",
+  "actor": "BP_Makas01_YanHat2",
+  "spline": "YanHatYolu",
+  "geometry_matches": true,
+  "incoming_rail": "SM_DuzRay_6m42",
+  "start_offset_cm": [
+    21.430583999999726,
+    21.863156376952247,
+    -7.000000025655041
+  ]
+}

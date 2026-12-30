@@ -1,0 +1,384 @@
+{
+ "reference": {
+  "along_from_lamp": 566.4235000610352,
+  "lateral_from_track": 568.5065841674841,
+  "dz": -8.526512829121202e-14,
+  "ring_rel_to_leaving": [
+   0.0,
+   -80.869,
+   12.13
+  ]
+ },
+ "lamps": {
+  "SM_IstasyonSinyali_Blueprint": {
+   "before": {
+    "actor_loc": [
+     -18520.0,
+     7750.0,
+     150.0
+    ],
+    "actor_rot_pry": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "leaving_rel": [
+     88.507,
+     566.424,
+     0.0
+    ],
+    "leaving_world": [
+     -18431.493,
+     8316.424,
+     150.0
+    ],
+    "ring_rel": [
+     0.0,
+     -80.869,
+     12.13
+    ],
+    "ring_world": [
+     -18431.493,
+     8235.554,
+     162.13
+    ],
+    "ring_world_yaw": -0.0,
+    "has_BoardingMarkerComponent": true
+   },
+   "after": {
+    "actor_loc": [
+     -18520.0,
+     7750.0,
+     150.0
+    ],
+    "actor_rot_pry": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "leaving_rel": [
+     88.507,
+     566.424,
+     0.0
+    ],
+    "leaving_world": [
+     -18431.493,
+     8316.424,
+     150.0
+    ],
+    "ring_rel": [
+     0.0,
+     -80.869,
+     12.13
+    ],
+    "ring_world": [
+     -18431.493,
+     8235.555,
+     162.13
+    ],
+    "ring_world_yaw": -0.0,
+    "has_BoardingMarkerComponent": true,
+    "BoardingMarkerComponents": [
+     "BoardingMarker"
+    ]
+   },
+   "added_BoardingMarkerComponent": false
+  },
+  "SM_IstasyonSinyali_Blueprint2": {
+   "before": {
+    "actor_loc": [
+     -18510.0,
+     -16810.0,
+     150.0
+    ],
+    "actor_rot_pry": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "leaving_rel": [
+     -27.252,
+     577.611,
+     0.0
+    ],
+    "leaving_world": [
+     -18537.252,
+     -16232.389,
+     150.0
+    ],
+    "ring_rel": [
+     0.0,
+     -81.992,
+     -0.0
+    ],
+    "ring_world": [
+     -18537.252,
+     -16314.38,
+     150.0
+    ],
+    "ring_world_yaw": -0.0,
+    "has_BoardingMarkerComponent": false
+   },
+   "after": {
+    "actor_loc": [
+     -18510.0,
+     -16810.0,
+     150.0
+    ],
+    "actor_rot_pry": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "leaving_rel": [
+     78.507,
+     566.424,
+     0.0
+    ],
+    "leaving_world": [
+     -18431.493,
+     -16243.576,
+     150.0
+    ],
+    "ring_rel": [
+     0.0,
+     -80.869,
+     12.13
+    ],
+    "ring_world": [
+     -18431.493,
+     -16324.445,
+     162.13
+    ],
+    "ring_world_yaw": -0.0,
+    "has_BoardingMarkerComponent": true,
+    "BoardingMarkerComponents": [
+     "BoardingMarker"
+    ]
+   },
+   "added_BoardingMarkerComponent": true
+  },
+  "P3_Gol_IstasyonSinyali": {
+   "before": {
+    "actor_loc": [
+     -15437.0,
+     -43840.0,
+     150.0
+    ],
+    "actor_rot_pry": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "leaving_rel": [
+     8.447,
+     577.611,
+     0.0
+    ],
+    "leaving_world": [
+     -15428.553,
+     -43262.389,
+     150.0
+    ],
+    "ring_rel": [
+     0.0,
+     -81.992,
+     -0.0
+    ],
+    "ring_world": [
+     -15428.553,
+     -43344.38,
+     150.0
+    ],
+    "ring_world_yaw": -0.0,
+    "has_BoardingMarkerComponent": false
+   },
+   "after": {
+    "actor_loc": [
+     -15437.0,
+     -43840.0,
+     150.0
+    ],
+    "actor_rot_pry": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "leaving_rel": [
+     78.507,
+     566.424,
+     0.0
+    ],
+    "leaving_world": [
+     -15358.493,
+     -43273.576,
+     150.0
+    ],
+    "ring_rel": [
+     0.0,
+     -80.869,
+     12.13
+    ],
+    "ring_world": [
+     -15358.493,
+     -43354.445,
+     162.13
+    ],
+    "ring_world_yaw": -0.0,
+    "has_BoardingMarkerComponent": true,
+    "BoardingMarkerComponents": [
+     "BoardingMarker"
+    ]
+   },
+   "added_BoardingMarkerComponent": true
+  },
+  "P4_Dag_IstasyonSinyali": {
+   "before": {
+    "actor_loc": [
+     55340.0,
+     -51510.0,
+     150.0
+    ],
+    "actor_rot_pry": [
+     0.0,
+     90.0,
+     0.0
+    ],
+    "leaving_rel": [
+     8.447,
+     577.611,
+     0.0
+    ],
+    "leaving_world": [
+     54762.389,
+     -51501.553,
+     150.0
+    ],
+    "ring_rel": [
+     0.0,
+     -81.992,
+     -0.0
+    ],
+    "ring_world": [
+     54844.38,
+     -51501.553,
+     150.0
+    ],
+    "ring_world_yaw": 90.0,
+    "has_BoardingMarkerComponent": false
+   },
+   "after": {
+    "actor_loc": [
+     55340.0,
+     -51510.0,
+     150.0
+    ],
+    "actor_rot_pry": [
+     0.0,
+     90.0,
+     0.0
+    ],
+    "leaving_rel": [
+     78.507,
+     566.424,
+     0.0
+    ],
+    "leaving_world": [
+     54773.576,
+     -51431.493,
+     150.0
+    ],
+    "ring_rel": [
+     0.0,
+     -80.869,
+     12.13
+    ],
+    "ring_world": [
+     54854.445,
+     -51431.493,
+     162.13
+    ],
+    "ring_world_yaw": 90.0,
+    "has_BoardingMarkerComponent": true,
+    "BoardingMarkerComponents": [
+     "BoardingMarker"
+    ]
+   },
+   "added_BoardingMarkerComponent": true
+  },
+  "P5_Depo_IstasyonSinyali": {
+   "before": {
+    "actor_loc": [
+     62490.0,
+     -12660.0,
+     150.0
+    ],
+    "actor_rot_pry": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "leaving_rel": [
+     8.447,
+     577.611,
+     0.0
+    ],
+    "leaving_world": [
+     62498.447,
+     -12082.389,
+     150.0
+    ],
+    "ring_rel": [
+     0.0,
+     -81.992,
+     -0.0
+    ],
+    "ring_world": [
+     62498.447,
+     -12164.38,
+     150.0
+    ],
+    "ring_world_yaw": -0.0,
+    "has_BoardingMarkerComponent": false
+   },
+   "after": {
+    "actor_loc": [
+     62490.0,
+     -12660.0,
+     150.0
+    ],
+    "actor_rot_pry": [
+     0.0,
+     180.0,
+     0.0
+    ],
+    "leaving_rel": [
+     -78.507,
+     566.424,
+     0.0
+    ],
+    "leaving_world": [
+     62568.507,
+     -13226.424,
+     150.0
+    ],
+    "ring_rel": [
+     0.0,
+     -80.869,
+     12.13
+    ],
+    "ring_world": [
+     62568.507,
+     -13145.555,
+     162.13
+    ],
+    "ring_world_yaw": 180.0,
+    "has_BoardingMarkerComponent": true,
+    "BoardingMarkerComponents": [
+     "BoardingMarker"
+    ]
+   },
+   "added_BoardingMarkerComponent": true
+  }
+ }
+}

@@ -1,0 +1,20 @@
+SM_CimSade_A recompute_normals before/after False False tangents True nanite False simplecol 0 convex 0 trace <CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX: 2> tris 220 verts 308 lods 1
+  SAVE True
+SM_CimSade_B recompute_normals before/after False False tangents True nanite False simplecol 0 convex 0 trace <CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX: 2> tris 180 verts 252 lods 1
+  SAVE True
+SM_CimSade_C recompute_normals before/after False False tangents True nanite False simplecol 0 convex 0 trace <CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX: 2> tris 250 verts 350 lods 1
+  SAVE True
+SM_CimSade_Kuru recompute_normals before/after False False tangents True nanite False simplecol 0 convex 0 trace <CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX: 2> tris 190 verts 266 lods 1
+  SAVE True
+SM_CimSade_CicekS recompute_normals before/after False False tangents True nanite False simplecol 0 convex 0 trace <CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX: 2> tris 210 verts 290 lods 1
+  SAVE True
+SM_CimSade_CicekB recompute_normals before/after False False tangents True nanite False simplecol 0 convex 0 trace <CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX: 2> tris 210 verts 290 lods 1
+  SAVE True
+R1 BITTI
+NORMALS SM_CimSade_A export True count 0 sample []
+NORMALS SM_CimSade_B export True count 0 sample []
+NORMALS SM_CimSade_C export True count 0 sample []
+NORMALS SM_CimSade_Kuru export True count 0 sample []
+NORMALS SM_CimSade_CicekS export True count 0 sample []
+NORMALS SM_CimSade_CicekB export True count 0 sample []
+R1 NORMAL BITTI

@@ -1,0 +1,146 @@
+{
+ "SM_GolKayasi_Yuvarlak": {
+  "aciklama": "Yuvarlak, yassi kiyi tasi (60 cm)",
+  "ucgen": 1280,
+  "boyut_m": [
+   0.6,
+   0.561,
+   0.337
+  ]
+ },
+ "SM_GolKayasi_Yassi": {
+  "aciklama": "Yassi basamak / oturma tasi (80 cm, 18 cm)",
+  "ucgen": 1280,
+  "boyut_m": [
+   0.8,
+   0.568,
+   0.168
+  ]
+ },
+ "SM_GolKayasi_Buyuk": {
+  "aciklama": "Buyuk kiyi kayasi (1.4 m)",
+  "ucgen": 1280,
+  "boyut_m": [
+   1.4,
+   1.023,
+   0.843
+  ]
+ },
+ "SM_GolKayasi_Kirik": {
+  "aciklama": "Koseli, kirik kaya (70 cm)",
+  "ucgen": 1280,
+  "boyut_m": [
+   0.7,
+   0.494,
+   0.437
+  ]
+ },
+ "SM_GolKayasi_Sivri": {
+  "aciklama": "Dik duran, uzun kaya (1.0 m boy)",
+  "ucgen": 1280,
+  "boyut_m": [
+   0.55,
+   0.532,
+   1.003
+  ]
+ },
+ "SM_GolKayasi_Cakil": {
+  "aciklama": "Cakil obegi: 6 kucuk yuvarlak tas (50 cm)",
+  "ucgen": 1920,
+  "boyut_m": [
+   0.5,
+   0.542,
+   0.15
+  ]
+ },
+ "SM_GolKamisi_A": {
+  "aciklama": "Dolgun obek: 13 sap, 11 basak",
+  "ucgen": 2088,
+  "boyut_m": [
+   0.603,
+   0.498,
+   1.53
+  ]
+ },
+ "SM_GolKamisi_B": {
+  "aciklama": "Seyrek, egik ve kurumus: 10 sap, 7 basak",
+  "ucgen": 1497,
+  "boyut_m": [
+   0.701,
+   0.665,
+   1.585
+  ]
+ },
+ "SM_GolKamisi_C": {
+  "aciklama": "Genc, yesil, sik: 15 sap, 5 basak, bol yaprak",
+  "ucgen": 1888,
+  "boyut_m": [
+   0.601,
+   0.404,
+   1.43
+  ]
+ },
+ "SM_GolSazi_A": {
+  "aciklama": "Dolgun, kavisli obek: 44 yaprak",
+  "ucgen": 1232,
+  "boyut_m": [
+   0.596,
+   0.606,
+   0.62
+  ]
+ },
+ "SM_GolSazi_B": {
+  "aciklama": "Kisa, dik ve kuru agirlikli: 50 yaprak",
+  "ucgen": 1400,
+  "boyut_m": [
+   0.425,
+   0.441,
+   0.522
+  ]
+ },
+ "SM_GolSazi_C": {
+  "aciklama": "Uzun, sarkan, yesil: 36 yaprak",
+  "ucgen": 1008,
+  "boyut_m": [
+   0.615,
+   0.489,
+   0.636
+  ]
+ },
+ "SM_GolNiluferi_01": {
+  "aciklama": "Tek buyuk yaprak, 0.5 m",
+  "ucgen": 264,
+  "boyut_m": [
+   0.5,
+   0.498,
+   0.029
+  ]
+ },
+ "SM_GolNiluferi_02": {
+  "aciklama": "3 ust uste binen yaprak, 1.0 m",
+  "ucgen": 400,
+  "boyut_m": [
+   0.979,
+   0.862,
+   0.043
+  ]
+ },
+ "SM_GolNiluferi_03": {
+  "aciklama": "6 farkli boyda yaprak, 1.5 m",
+  "ucgen": 808,
+  "boyut_m": [
+   1.512,
+   1.143,
+   0.064
+  ]
+ },
+ "SM_GolNiluferi_04": {
+  "aciklama": "3 yaprak + kapali tomurcuk + acik cicek, 1.0 m",
+  "ucgen": 1212,
+  "boyut_m": [
+   0.981,
+   0.92,
+   0.165
+  ]
+ }
+}

@@ -1,0 +1,184 @@
+NODES [{'user': 'TR', 'machine': 'BATURALP', 'engine_version': '5.8.3-58210709+++UE5+Release-5.8', 'engine_root': 'D:/Epic Games/UE_5.8/Engine/', 'project_root': 'C:/Users/TR/Desktop/UnrealProjects/SonMakas/', 'project_name': 'SonMakas', 'node_id': '1BCF4C104AE4DE0A012248B52A400971'}]
+#### LAYER Yamac
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_Mountainside
+#### LAYER Kaya
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_RockFace
+#### LAYER DampSand
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_DampSand
+#### LAYER ForestFloor
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_ForestFloor
+#### LAYER GrayRocks
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_GrayRocks
+#### LAYER RockyTrail
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_RockyTrail
+#### LAYER BrownMud
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_BrownMud
+#### LAYER FarmSoil
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_FarmSoil
+#### LAYER LeafyGrass
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_LeafyGrass
+#### LAYER Boulder
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_Boulder01
+#### LAYER RockMoss
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_RockMoss
+#### LAYER GrassMedium
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_GrassMedium
+#### LAYER GravelOnSoil
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_GravelOnSoil
+#### LAYER Snow
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_Snow
+#### LAYER Yamac
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_Mountainside
+#### LAYER Kaya
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_RockFace
+#### LAYER DampSand
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_DampSand
+#### LAYER ForestFloor
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_ForestFloor
+#### LAYER GrayRocks
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_GrayRocks
+#### LAYER RockyTrail
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_RockyTrail
+#### LAYER BrownMud
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_BrownMud
+#### LAYER FarmSoil
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_FarmSoil
+#### LAYER LeafyGrass
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_LeafyGrass
+#### LAYER Boulder
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_Boulder01
+#### LAYER RockMoss
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_RockMoss
+#### LAYER GrassMedium
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_GrassMedium
+#### LAYER GravelOnSoil
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_GravelOnSoil
+#### LAYER Snow
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_Snow
+#### LAYER Yamac
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_Mountainside
+#### LAYER Kaya
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_RockFace
+#### LAYER DampSand
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_DampSand
+#### LAYER ForestFloor
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_ForestFloor
+#### LAYER GrayRocks
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_GrayRocks
+#### LAYER RockyTrail
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_RockyTrail
+#### LAYER BrownMud
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_BrownMud
+#### LAYER FarmSoil
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_FarmSoil
+#### LAYER LeafyGrass
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_LeafyGrass
+#### LAYER Boulder
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_Boulder01
+#### LAYER RockMoss
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_RockMoss
+#### LAYER GrassMedium
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_GrassMedium
+#### LAYER GravelOnSoil
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_GravelOnSoil
+#### LAYER Snow
+  BreakMaterialAttributes
+    MaterialFunctionCall material_function=MF_Yuzey_Snow
+#### MF /Game/Cevre/Dag/Yuzeyler/MF_Yuzey_Boulder01
+  TextureSample texture=boulder_01_diff_4k
+  TextureSample texture=boulder_01_nor_gl_4k
+  TextureSample texture=boulder_01_rough_4k
+#### MF /Game/Cevre/Dag/Yuzeyler/MF_Yuzey_DampSand
+  TextureSample texture=damp_sand_diff_4k
+  TextureSample texture=damp_sand_nor_gl_4k
+  TextureSample texture=damp_sand_rough_4k
+#### MF /Game/Cevre/Dag/Yuzeyler/MF_Yuzey_ForestFloor
+  TextureSample texture=forest_floor_diff_4k
+  TextureSample texture=forest_floor_nor_gl_4k
+  TextureSample texture=forest_floor_rough_4k
+#### MF /Game/Cevre/Dag/Yuzeyler/MF_Yuzey_GrayRocks
+  TextureSample texture=gray_rocks_diff_4k
+  TextureSample texture=gray_rocks_nor_gl_4k
+  TextureSample texture=gray_rocks_rough_4k
+#### MF /Game/Cevre/Dag/Yuzeyler/MF_Yuzey_GrassMedium
+  TextureSample texture=leafy_grass_diff_4k
+  TextureSample texture=leafy_grass_nor_gl_4k
+  TextureSample texture=leafy_grass_rough_4k
+#### MF /Game/Cevre/Dag/Yuzeyler/MF_Yuzey_Mountainside
+  TextureSample texture=mountainside_diff_4k
+  TextureSample texture=mountainside_nor_gl_4k
+  TextureSample texture=mountainside_rough_4k
+#### MF /Game/Cevre/Dag/Yuzeyler/MF_Yuzey_RockFace
+  TextureSample texture=rock_face_diff_4k
+  TextureSample texture=rock_face_nor_gl_4k
+  TextureSample texture=rock_face_rough_4k
+#### MF /Game/Cevre/Dag/Yuzeyler/MF_Yuzey_RockMoss
+  TextureSample texture=rock_moss_set_02_diff_4k
+  TextureSample texture=rock_moss_set_02_nor_gl_4k
+  TextureSample texture=rock_moss_set_02_rough_4k
+#### MF /Game/Cevre/Dag/Yuzeyler/MF_Yuzey_RockyTrail
+  TextureSample texture=rocky_trail_diff_4k
+  TextureSample texture=rocky_trail_nor_gl_4k
+  TextureSample texture=rocky_trail_rough_4k
+#### MF /Game/Cevre/Dag/Yuzeyler/MF_Yuzey_GravelOnSoil
+  TextureSample texture=T_rmrkzip0_4K_B
+  TextureSample texture=T_rmrkzip0_4K_N
+  TextureSample texture=T_rmrkzip0_4K_ORM
+#### MF /Game/Cevre/Dag/Yuzeyler/MF_Yuzey_Snow
+  TextureSample texture=T_qbArR0_4K_B
+  TextureSample texture=T_qbArR0_4K_N
+  TextureSample texture=T_qbArR0_4K_ORM
+#### MF /Game/Cevre/BrownMud/MF_BrownMud
+  TextureSampleParameter2D parameter_name=BrownMud_BaseColor texture=brown_mud_diff_4k
+  TextureSampleParameter2D parameter_name=BrownMud_Roughness texture=brown_mud_rough_4k
+  TextureSampleParameter2D parameter_name=BrownMud_Normal texture=brown_mud_nor_gl_4k
+#### MF /Game/Cevre/FarmSoil/MF_FarmSoil
+  TextureSampleParameter2D parameter_name=FarmSoil_BaseColor texture=farm_soil_diff_4k
+  TextureSampleParameter2D parameter_name=FarmSoil_Roughness texture=farm_soil_rough_4k
+  TextureSampleParameter2D parameter_name=FarmSoil_Normal texture=farm_soil_nor_gl_4k
+#### MF /Game/Cevre/LeafyGrass/MF_LeafyGrass
+  TextureSampleParameter2D parameter_name=LeafyGrass_BaseColor texture=leafy_grass_diff_4k
+  TextureSampleParameter2D parameter_name=LeafyGrass_Roughness texture=leafy_grass_rough_4k
+  TextureSampleParameter2D parameter_name=LeafyGrass_Normal texture=leafy_grass_nor_gl_4k
+SUCCESS True None

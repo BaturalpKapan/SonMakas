@@ -1,0 +1,216 @@
+﻿**Bunu, beş görevden oluşan bir gece vardiyası olarak tasarlayalım.** Oyuncu istasyonun makas ve sinyal görevlisi olsun. Her görevde bir trenin belirlenen perona güvenli biçimde ulaşmasını sağlayacağız. Görevler ilerledikçe hem demiryolu bulmacaları hem de senin geliştireceğin QTE ve Level Sequence sistemleri derinleşecek.
+
+Hedefimiz yalnızca beş görevi bitirmek değil: **aynı sistemi farklı makaslarda kullanabilmek, sinematikle oynanışı birleştirmek ve işler ters gittiğinde sistemi düzgün toparlayabilmek** olacak. Kod yazmadan önce önerdiğim bütün tasarım şu.
+
+**1. Hikâye: “Son Makas — Son Gece Vardiyası”**
+
+Dağlarla göl arasında kalan küçük bir aktarma istasyonundayız. Gece boyunca beş tren hareketini yöneteceğiz. Yolcu taşımaları, bakım işleri ve değişen sevk emirleri aynı vardiyada üst üste geliyor.
+
+Başlangıçta istasyon sakin. Görevler ilerledikçe sis artıyor, bir makas arızalanıyor ve bir peron kullanım dışı kalıyor. Son görevin sonunda son treni yerine ulaştırıyor, istasyonu sabah vardiyasına devrediyoruz.
+
+Büyük bir hikâye üretim yüküne girmeden anlatabiliriz:
+
+- Kısa telsiz mesajları ve altyazılar.
+- Görev panosu.
+- Peron tabelaları.
+- İstasyonun ışıkları ve sesleri.
+- Görev başlarında ve sonlarında kısa Level Sequence’ler.
+
+Oyuncunun rolü aynı kalacak: **treni doğrudan sürmek yerine doğru rotayı ve sinyalleri hazırlamak.**
+
+**2. Harita: beş peron, üç makas, okunabilir bir hat ağı**
+
+İlk genişleme için şu bağlantı düzenini öneriyorum:
+
+```mermaid
+flowchart TD
+    P1["P1 · Giriş / hareket peronu"] --> M1["Makas 01"]
+    M1 -->|Düz| P2["P2 · Ana istasyon"]
+    M1 -->|Yan| M2["Makas 02"]
+    M2 -->|Düz| P3["P3 · Göl peronu"]
+    M2 -->|Yan| M3["Makas 03"]
+    M3 -->|Düz| P4["P4 · Dağ peronu"]
+    M3 -->|Yan| P5["P5 · Bakım ve depo"]
+```
+
+Bu bir bağlantı şeması; haritanın ölçülü yerleşimi değil. Mevcut **S1–S2 seferini P1–P2 hattı olarak koruyacağız.** S1 ve S2 sinyal isimleri olarak kalabilir; peronları P1, P2 şeklinde adlandırmak karışıklığı azaltır.
+
+Her bölgenin uzaktan anlaşılabilen bir kimliği olsun:
+
+| Bölge | Görsel kimliği | Oynanışta faydası |
+|---|---|---|
+| P1 — Giriş | Kulübe, görev panosu, sıcak ışık | Oyuncunun başlangıç merkezi |
+| P2 — Ana istasyon | İstasyon binası, saat, peron lambaları | Tanıdık ve kolay ilk hedef |
+| P3 — Göl | Su yüzeyi, sazlık, küçük iskele | Rotayı çevreden tanıma |
+| P4 — Dağ | Kaya duvarı, istinat yapıları, tünel ağzı | Farklı siluet ve daha dar alan |
+| P5 — Depo | Hangar, bakım ışıkları, malzeme yığınları | Son görev için belirgin hedef |
+
+Makas tabelaları yalnızca “sağ/sol” demesin. Örneğin M01’de **“Düz: P2 / Yan: P3–P4–P5”** yazsın. Böylece oyuncu gerçek bir rota kararı verir. Yazı, ok ve peron numarasını birlikte kullanırız; bilgi yalnızca renge bağlı olmaz.
+
+**3. QTE’nin kesin kuralları**
+
+Bu projede üç farklı QTE öğreneceğiz:
+
+| QTE türü | Oyuncudan istenen | Kullanım amacı |
+|---|---|---|
+| Süreli yön seçimi | Süre dolmadan düz veya yan hattı seçmek | Hazırlanmamış makasta son karar |
+| Basılı tutup bırakma | Tuşu tutup gösterilen aralıkta bırakmak | Sıkışan mekanizmayı çözmek |
+| Değişen emre tepki | Yeni hedefe göre kararını zamanında yenilemek | Önceki planı yeniden değerlendirmek |
+
+Her makasta zorunlu QTE açmayacağız. **Önceden doğru hazırlanan rota kesintisiz çalışmalı.** Buna karşılık arıza ve değişen emir görevleri, QTE sistemini gerçekten deneyimlemeni sağlayacak.
+
+Başlangıç için karar sürelerini **6 → 5 → 4 saniye** olarak deneyebiliriz. Bunlar gerçek saniye olacak: dünya yavaşladığında ekrandaki beş saniye elli saniyeye dönüşmeyecek. Sayaç, kamera hedefi gösterip giriş kabul edilmeye başladığında çalışacak.
+
+Sonuçlar açık olacak:
+
+- **Zamanında seçim:** İstenen yön uygulanır.
+- **Süre aşımı:** Tren ayrımdan önce güvenli beklemeye alınır; görev denemesi başarısız olur. Sistem kendiliğinden doğru seçeneği seçmez.
+- **Yanlış rota:** Tren yanlış perona ulaşırsa görev tamamlanmaz.
+- **Erken hazırlık:** QTE açılmaz; görev sonunda hazırlanan makas sayısı gösterilir.
+
+Tren yavaş hareket sırasında karar sınırına ulaşırsa seçim sonuçlanana kadar o sınırı geçmeyecek. **Sayaç ise akmaya devam edecek.** Böylece oyuncuya gerçekten vaat ettiğimiz süreyi veririz.
+
+**4. Beş görevin tasarımı**
+
+**Görev 1 — İlk Sefer**
+
+Hedef: P1’den P2’ye ulaş ve S2 kırmızı sinyalinde dur.
+
+Mevcut çalışan seferi temel alıyoruz. Kısa açılışta istasyonu, M01 tabelasını ve hedef peronu gösteririz. Oyuncu makası hazırlamadıysa altı saniyelik yön seçimi açılır.
+
+Öğreneceklerin: temel kamera keyframe’leri, geçiş eğrileri, sinematikten oynanışa dönüş ve ilk süreli karar.
+
+**Tamamlanma ölçütü:** Tren doğru peronda durmuş olmalı. Yalnızca makası çevirmek görevi bitirmez.
+
+**Görev 2 — Göl Peronu**
+
+Hedef: M01’den yan hatta, M02’den düz hatta geçerek P3’e ulaş.
+
+Bu görevde esas zorluk iki ayrı kararı yönetmek. M01 için seçim yapılması M02’yi otomatik olarak çözülmüş saymayacak. Aynı QTE görünümünü ve aynı kol animasyonunu iki farklı makasta kullanacağız.
+
+Öğreneceklerin: çalışma anında binding değiştirme, ortak sequence’i farklı nesnelerde kullanma ve her kolun kendi karar durumunu tutması.
+
+**Tamamlanma ölçütü:** İki kol birbirini etkilemeden çalışmalı; ikinci makas için yeni C++ kodu gerekmemeli.
+
+**Görev 3 — Sıkışan Makas**
+
+Hedef: P4’e ulaş. Bu sefer M03’ün emniyet mekanizması sıkışmış.
+
+Oyuncu doğru rotayı seçmiş olsa da mekanik kilidi açmak için bir kez **basılı tut–uygun aralıkta bırak** QTE’si yapar. Başarıda kilit açılır ve kol hareketi tamamlanır. Başarısızlıkta tren güvenli beklemeye alınır.
+
+Burada fiziksel bir gerekçesi olan farklı bir QTE öğreniyoruz; aynı tuşa hızla basmayı başarı ölçütü yapmıyoruz.
+
+Öğreneceklerin: giriş basıldı/bırakıldı ayrımı, başarı penceresi, Event Track, mekanizma sesi, ışık değişimi ve farklı sonuç sequence’leri.
+
+**Tamamlanma ölçütü:** Başarı bildirimi tek kez oluşmalı; tuşu basılı tutarak arka arkaya sonuç üretilememeli.
+
+**Görev 4 — Değişen Emir**
+
+Başlangıç hedefi P3. Tren M01’i geçtikten sonra, M02’ye yeterli mesafe varken telsizden yeni emir gelir: **P3 kapalı, P5’e yönlendir.**
+
+Oyuncunun önceki hazırlığı yeni hedef için yeterli olmayabilir. İlgili makasların kararını güncellemesini isteyeceğiz.
+
+Bu görev mevcut `MakasChanged` mantığını derinleştirecek: “Bu kol kullanıldı mı?” yanında **“Bu seçim hangi trenin, hangi emri için yapıldı?”** sorusunu ele alacağız. Bilgi yine kol örneğinde kalabilir.
+
+Öğreneceklerin: oyun olayından sequence başlatma, ses ve altyazı zamanlama, önceki kararı geçersiz kılma, sinematik sırasında doğru girdileri kabul etme.
+
+**Tamamlanma ölçütü:** Yeni emir oyuncuya açıkça sunulmadan karar süresi başlamamalı.
+
+**Görev 5 — Son Makas**
+
+Hedef: Son bakım trenini P5’e ulaştır ve vardiyayı tamamla.
+
+Üç ayrım, rota hazırlığı ve daha önce öğrendiğin bir mekanik QTE birlikte kullanılır. Yeni bir kural eklemeyiz; mevcut sistemlerin birlikte düzgün çalışmasını sınarız.
+
+Görev sonunda kısa bir kamera dizisi istasyonu gösterir. Sonuç ekranında:
+
+- Tamamlanan görevler.
+- Önceden hazırlanan makaslar.
+- Zamanında çözülen QTE’ler.
+- Yeniden deneme sayısı.
+
+Öğreneceklerin: alt sequence’ler, koşullu başarı/başarısızlık sunumu, görev sonu akışı ve sistemlerin temiz kapanması.
+
+**Tamamlanma ölçütü:** Finalden veya yeniden denemeden sonra kamera, zaman hızı ve giriş kontrolü yanlış durumda kalmamalı.
+
+Her görev yeni bir tren hareketi olarak başlayabilir. İlk sürümde önceki treni fiziksel olarak başlangıca geri sürmek yerine, kısa bir görev geçişi sırasında sıradaki treni P1’de hazırlayalım. Geri manevra ve çift yönlü trafik ileride ayrı bir çalışma olur.
+
+**5. Level Sequence’i gerçekten kapsamlı öğrenmek için kullanacağımız yerler**
+
+Yalnızca açılış videosu hazırlamayacağız:
+
+| Kullanım | Öğreneceğin konu |
+|---|---|
+| İstasyon açılışı | Cine Camera, Camera Cuts, keyframe ve eğriler |
+| Kol ve mekanizma hareketi | Component animasyonu, yerel dönüş, binding |
+| Karar anı | Time Dilation, görsel geçişler, zamanlama |
+| Telsiz emri | Audio Track, altyazı açma olayları |
+| Arıza gösterimi | Event Track ve Director Blueprint |
+| Farklı makaslarda aynı çekim | Yeniden bağlama ve çalışma anındaki hedefler |
+| Başarı/başarısızlık | Sonuca göre farklı sequence seçme |
+| Final | Shots ve Subsequence düzeni |
+| Yeniden deneme | Keep State / Restore State ve temizleme |
+
+**Time Dilation Track bütün oyun dünyasının zamanını etkiler.** Bu yüzden tren, efektler ve kol animasyonunun birlikte nasıl davrandığını özellikle deneyerek öğreneceğiz. [Epic: Time Dilation Track](https://dev.epicgames.com/documentation/unreal-engine/cinematic-playback-rate-in-unreal-engine?lang=en-US)
+
+Event Track ile belirli karelerde oyun olayları çağırabiliriz. Trigger olaylarını tek seferlik komutlarda kullanacağız; Repeater’ın her değerlendirme karesinde çalışmasını da ayrı bir alıştırmada inceleyeceğiz. [Epic: Event Track](https://dev.epicgames.com/documentation/en-us/unreal-engine/cinematic-event-track-in-unreal-engine)
+
+Finalde kamera çekimlerini ve ortak efektleri alt sequence’lere ayırarak yeniden kullanım ve düzenleme pratiği yapacağız. [Epic: Shots ve Subsequence’ler](https://dev.epicgames.com/documentation/en-us/unreal-engine/sequences-shots-and-takes-in-unreal-engine)
+
+Buradaki temel görev paylaşımı şu olacak: **oyun kodu sonucu belirler; sequence o sonucu gösterir.** Aktif oynanış sırasında trenin konumunu aynı anda hem `TrainMover` hem bir Transform Track yazmayacak.
+
+**6. Uygulama sıramız ve öğretici hedefler**
+
+| Aşama | Yapacağımız iş | Bitirdiğimizi nasıl anlayacağız? |
+|---|---|---|
+| 1 | Haritanın kaba yerleşimi | Beş peron ve üç ayrımın güzergâhı okunabiliyor |
+| 2 | Birden fazla spline arasında geçiş | Tren bağlantılardan sıçramadan geçiyor; mevcut P2 seferi çalışıyor |
+| 3 | Yeniden kullanılabilir makas kurulumu | Yeni kol/ayrım örneği editör bağlantılarıyla çalışıyor |
+| 4 | Görev takibi | Doğru peronda durmadan görev ilerlemiyor |
+| 5 | Tek makasta süreli seçim | Başarı, yanlış seçim ve süre aşımı ayrı çalışıyor |
+| 6 | Sequence ile karar sunumu | Yavaşlama, kamera ve efektler giriş/çıkışta düzgün toparlanıyor |
+| 7 | Mekanik QTE ve değişen emir | Farklı giriş türleri ve karar yenileme çalışıyor |
+| 8 | Kontrol noktası ve yeniden deneme | Tren, kollar, sayaçlar, UI ve sequence’ler tutarlı sıfırlanıyor |
+| 9 | Beş görevin birleştirilmesi | Baştan sona vardiya tamamlanabiliyor |
+| 10 | Çevre ve sinematik iyileştirme | Oynanış okunaklı kalırken sahne görsel kimlik kazanıyor |
+
+Mevcut koddan değiştireceğimiz iki önemli temel var:
+
+- `TrainMover` şu anda tek ayrım ve dünya −Y yönü üzerine kurulu. Yeni sistemde tren **aktif hat parçasını, o spline üzerindeki mesafesini ve bağlı sonraki parçaları** bilecek. Yakındaki rastgele spline’a atlamak yerine bağlantı düzenini takip edecek.
+- `SeferManager` şu anda hareket/duruş durumlarından sefer sayıyor. Görevler için **hedef peron kimliği ve orada durma koşulu** gerekecek.
+
+Yeni spline’a geçerken bir karede kalan hareket mesafesini de aktaracağız. Bu, bağlantıda takılma veya hız kaybını anlaman için iyi bir uygulama olacak.
+
+**7. Görsel tasarım ve arazi**
+
+Bölgeyi **göl kenarında, dağ eteğinde bir gece istasyonu** olarak birleştirelim. Her güzel görünen öğenin yerleşimde de görevi olsun:
+
+- Dağ ve kayalıklar haritanın sınırını doğal biçimde kapatır.
+- Göl, P3 için güçlü bir yön bulma işareti olur.
+- Ağaç kümeleri bölgeleri ayırır; makas ve tabelaları kapatmaz.
+- P2’de sıcak sarı, P5’te daha soğuk bakım ışıkları kullanılır.
+- Hafif sis uzaklığı hissettirir; karar anında gerekli bilgiyi gizlemez.
+- Ray çevresinde balast, drenaj ve patikalar; uzakta daha yoğun bitki örtüsü bulunur.
+
+QTE sırasında tam siyah-beyaz yerine **azaltılmış renk, hafif kenar kararması ve okunaklı bir seçim paneli** öneriyorum. Başarıyı ve başarısızlığı yalnızca renk değişimiyle anlatmayacağız; yazı, simge ve ses de olacak.
+
+Çevreyi büyük ölçüde sona bırakalım; fakat **ışık ve tabela okunurluğunu ilk kaba haritada deneyelim.** Sonradan eklenen ağaçların kamerayı veya rota bilgisini kapatmasını istemeyiz.
+
+**8. Seni özellikle geliştirecek ek alıştırmalar**
+
+Ana sistem çalışınca şu durumları bilerek deneyeceğiz:
+
+- Aynı sequence’i ikinci bir makasta kod değiştirmeden çalıştırmak.
+- QTE sonucunun tam süre sınırında geldiği durumu tek sonuçla çözmek.
+- QTE sırasında oyunu duraklatıp devam etmek.
+- Bir sinematiği atlamak ve yine doğru oyun durumuna dönmek.
+- Başarısızlık sequence’i oynarken yeniden denemek.
+- Aynı yaklaşma alanına tekrar girildiğinde ikinci QTE açılmasını engellemek.
+- Farklı kare hızlarında aynı karar süresini ve tren davranışını korumak.
+- Giriş tuşunu değiştirince ekrandaki tuş bilgisini de güncellemek.
+
+Bunlar yalnızca “animasyon oynatmayı” değil, **sinematikle çalışan bir oyun sistemi kurmayı** öğretecek.
+
+**Şimdi editörde yapacağın genişlemenin hedefi:** mevcut S1–S2’yi koru; P3, P4 ve P5 için kaba peron alanları ayır; M02 ve M03’ün yerini belirle; güzergâh tabelalarını basit metinlerle koy. Tren uzunluğunu düşünerek ayrımlar arasında düz alan bırak, kavisleri daraltma. Gölü ve dağı şimdilik kaba biçimlerle işaretlemen yeterli.
+
+Bu yerleşimin üstten görüntüsü hazır olduğunda önce hat bağlantılarını birlikte kontrol eder, ardından **çoklu spline geçişini senin yazacağın kodla adım adım kurarız.** Tasarımın öğrenme omurgası QTE ve Level Sequence olacak; harita ve beş görev, bunları giderek daha kapsamlı kullanman için hazırlanacak.

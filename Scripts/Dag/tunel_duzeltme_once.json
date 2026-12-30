@@ -1,0 +1,653 @@
+[
+ {
+  "label": "SM_Tunel_Tup_6m",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_121",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   86850.0,
+   -35580.0,
+   0.00016103515372378752
+  ],
+  "rot_pyr": [
+   1.051302862822935e-14,
+   69.99999999999955,
+   5.739645800288237e-16
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Tup_6m2",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_123",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   86640.0,
+   -36160.0,
+   0.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   69.99999999999999,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Tup_6m3",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_125",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   86435.0,
+   -36720.0,
+   0.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   69.99999999999999,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Tup_6m4",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_128",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   86230.0,
+   -37285.0,
+   0.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   69.99999999999999,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Tup_6m5",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_129",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   86025.0,
+   -37845.0,
+   0.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   69.99999999999999,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Tup_6m6",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_130",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   85835.0,
+   -38370.0,
+   0.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   69.99999999999999,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Tup_6m7",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_131",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   85645.0,
+   -38895.0,
+   0.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   69.99999999999999,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Tup_6m8",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_132",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   85650.0,
+   -38890.0,
+   0.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   69.99999999999999,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Tup_6m9",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_133",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   85445.0,
+   -39455.0,
+   0.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   69.99999999999999,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Tup_6m10",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_215",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   85385.0,
+   -39990.0,
+   0.000161
+  ],
+  "rot_pyr": [
+   2.1420649744124562e-15,
+   79.99999999999991,
+   -1.7655625192200634e-31
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Tup_6m11",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_216",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   85280.0,
+   -40580.0,
+   0.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   80.0,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Tup_6m12",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_217",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   85175.0,
+   -41165.0,
+   0.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   80.0,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Tup_6m13",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_218",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   85070.0,
+   -41755.0,
+   0.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   80.0,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Tup_6m14",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_219",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/StaticMeshes/SM_Tunel_Tup_6m.SM_Tunel_Tup_6m",
+  "folder": "None",
+  "loc": [
+   84965.0,
+   -42340.0,
+   0.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   80.0,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Agzi",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_113",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Agzi/StaticMeshes/SM_Tunel_Agzi.SM_Tunel_Agzi",
+  "folder": "None",
+  "loc": [
+   87060.0,
+   -34960.0,
+   0.0
+  ],
+  "rot_pyr": [
+   8.370963653816908e-15,
+   69.99999999999967,
+   -7.062250076880254e-31
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_Tunel_Agzi2",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_115",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Agzi/StaticMeshes/SM_Tunel_Agzi.SM_Tunel_Agzi",
+  "folder": "None",
+  "loc": [
+   85015.0,
+   -42320.0,
+   0.0
+  ],
+  "rot_pyr": [
+   1.4931408823478613e-14,
+   -89.99999999999933,
+   1.2915497814969888e-14
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "SM_IstinatDuvari_Tas_6m",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_221",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_IstinatDuvari_Tas_6m/StaticMeshes/SM_IstinatDuvari_Tas_6m.SM_IstinatDuvari_Tas_6m",
+  "folder": "None",
+  "loc": [
+   86890.0,
+   -35420.0,
+   840.0
+  ],
+  "rot_pyr": [
+   1.797013395026887e-13,
+   160.0,
+   -89.99999999999999
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelLamba_01",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_230",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Lambasi/StaticMeshes/SM_Tunel_Lambasi.SM_Tunel_Lambasi",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   84664.74315893489,
+   -41848.74960987074,
+   320.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   -9.999999999999998,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelIsik_01",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.PointLight_24",
+  "mesh": "",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   84694.28739152526,
+   -41853.95905520075,
+   320.0
+  ],
+  "rot_pyr": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelLamba_02",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_231",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Lambasi/StaticMeshes/SM_Tunel_Lambasi.SM_Tunel_Lambasi",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   85591.22651696778,
+   -40998.55367555549,
+   320.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   170.0,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelIsik_02",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.PointLight_25",
+  "mesh": "",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   85561.68228437741,
+   -40993.344230225484,
+   320.0
+  ],
+  "rot_pyr": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelLamba_03",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_232",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Lambasi/StaticMeshes/SM_Tunel_Lambasi.SM_Tunel_Lambasi",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   85017.1489496001,
+   -39882.09542038252,
+   320.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   -9.999999999999998,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelIsik_03",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.PointLight_26",
+  "mesh": "",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   85046.69318219047,
+   -39887.304865712525,
+   320.0
+  ],
+  "rot_pyr": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelLamba_04",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_233",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Lambasi/StaticMeshes/SM_Tunel_Lambasi.SM_Tunel_Lambasi",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   85978.18974860192,
+   -39104.04268189369,
+   320.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   160.0,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelIsik_04",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.PointLight_27",
+  "mesh": "",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   85949.99896997833,
+   -39093.78207759392,
+   320.0
+  ],
+  "rot_pyr": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelLamba_05",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_234",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Lambasi/StaticMeshes/SM_Tunel_Lambasi.SM_Tunel_Lambasi",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   85599.4681310684,
+   -37903.14901498937,
+   320.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   -20.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelIsik_05",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.PointLight_28",
+  "mesh": "",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   85627.65890969198,
+   -37913.409619289145,
+   320.0
+  ],
+  "rot_pyr": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelLamba_06",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_235",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Lambasi/StaticMeshes/SM_Tunel_Lambasi.SM_Tunel_Lambasi",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   86657.5993690719,
+   -37224.14986536402,
+   320.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   160.0,
+   -0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelIsik_06",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.PointLight_29",
+  "mesh": "",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   86629.40859044832,
+   -37213.88926106425,
+   320.0
+  ],
+  "rot_pyr": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelLamba_07",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.StaticMeshActor_236",
+  "mesh": "/Game/Cevre/Dag/Tunel/SM_Tunel_Lambasi/StaticMeshes/SM_Tunel_Lambasi.SM_Tunel_Lambasi",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   86283.98104835434,
+   -36024.18455408221,
+   320.000161
+  ],
+  "rot_pyr": [
+   0.0,
+   -20.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "DAG_TunelIsik_07",
+  "path": "/Game/Maps/TrainStatiton_Halka.TrainStatiton_Halka:PersistentLevel.PointLight_30",
+  "mesh": "",
+  "folder": "Dag/03_TunelIsiklari",
+  "loc": [
+   86312.17182697792,
+   -36034.44515838198,
+   320.0
+  ],
+  "rot_pyr": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ }
+]

@@ -1,0 +1,41 @@
+﻿SON MAKAS — ANA HAT VE YAN KOL BİRLİKTE
+
+Content Browser → Raylar → Makas5NoktaTam → BP_Makas5NoktaTam_Raylar
+Bu Blueprint: yeni makas gövdesi + önceki yan kolun 02–10 numaralı parçaları.
+Ana hat makastan ayrılmadan 54 metre düz devam eder. Yan kolun tamamı 5 noktalı
+BP_Makas01_YanHat2 → YanHatYolu spline'ını takip eder.
+
+YERLEŞTİRME
+Location X=-15940 Y=-21530 Z=20.0001555156
+Rotation X=0 Y=0 Z=0
+Scale X=1 Y=1 Z=1
+
+Önceki BP_YanHat5Nokta_Raylar görsel aktörünün YERİNE bunu kullan.
+İkisini üst üste koyma: bu yeni Blueprint yan kolu da içerir.
+Spline ve oyun bileşenlerinin olduğu BP_Makas01_YanHat2 aktörünü koru.
+Haritaya otomatik yerleştirilmedi; mevcut aktörler silinmedi.
+
+GÖRÜNÜM VE BİRLEŞİMLER
+SM_DuzRay_6m ray kesiti ve beş orijinal materyali korundu.
+Mevcut 1.5 / 1.5 / 0.75 ölçek geometriye işlendi; tekrar uygulama.
+Ayrımda ortak uzun traversler, incelen makas rayları ve kesişimde açıklıklar bulunur.
+Yeni gövde, yan kolun ilk 46.571957 metresinin yerini alır; 02–10 parçaları aynıdır.
+Ana giriş, haritada kayıtlı SM_DuzRay_6m42'nin uç ray profiline hizalıdır.
+Ana hattın çıkışına mevcut 9 metrelik düz ray modülleri eklenebilir.
+
+ANA HATTI UZATMAK İÇİN İLK DÜZ RAY
+SM_DuzRay_6m seç:
+Location X=-15961.430584 Y=-27401.863156 Z=7.0001
+Rotation X=0 Y=0 Z=-90
+Scale X=1.5 Y=1.5 Z=0.75
+Bu değerler yukarıdaki ana Blueprint yerleşimi içindir.
+
+DOĞRULAMA
+Gelen düz rayın uç profili, ana çıkış, yan kol parça birleşimi, materyaller,
+traverslerin birbirine girmemesi ve Unreal içe aktarımı kontrol edildi.
+Bu görsel ray paketidir; collision veya hareket kodu içermez.
+Tren sürüş testi ve makas kolu animasyonu bu asset kontrolünün parçası değildir.
+
+ZIP içindeki Content klasörü yeni gövdeyi, birleşik Blueprint'i, gereken mevcut
+02–10 yan kol parçalarını ve beş materyali içerir. Bu projeye zaten eklendiler;
+tekrar içe aktarma gerekmez. Kaynak klasöründe GLB, Blender ve önizlemeler bulunur.

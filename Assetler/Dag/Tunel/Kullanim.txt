@@ -1,0 +1,40 @@
+SON MAKAS — P4 DAG TUNELI (3 model)
+
+Stil: stil rehberi — dokusuz duz renkli PBR, detay geometriyle (tek tek kesme taslar, pahli kenarlar),
+gercek olcu (metre), tek mesh. Renkler: Kumtasi / KumtasiAcik / KumtasiGri (taslar), Trim (kemer
+kilit tasi, korniz, kapak taslari), Mortar (derz/govde), Stone (kaide, parapet), Sign (kitabe).
+
+Olcu: trenler sahnede 1.5 olcekte ~4.4 m genis, ~5.8 m yuksek. Tunel ic acikligi 7.6 m,
+kemer ayagi 4.0 m, kilit tasi alti 7.8 m. Dis genislik 8.8 m (landscape yarigi +-5 m icine sigar).
+
+MODEL                      BOYUT (m)                 UCGEN   PIVOT / YON
+SM_Tunel_Agzi              16 x 11.8 (+ 8 m kanatlar) 19.0k  on yuz ortasi, ray ekseni, Z=0 = ray ustu.
+                                                              +X = tunelin ICINE dogru. Kanatlar -X'e (disari) acilir.
+SM_Tunel_Tup_6m            6.0 boy, 8.8 genis, 8.5 boy 1.0k  giris ucu, ray ekseni, Z=0. +X boyunca uzanir.
+                                                              Uclardaki halka kaburgalar kavisteki ek yerlerini orter.
+SM_IstinatDuvari_Tas_6m    6.0 x 1.25 x 4.2          2.3k   taban on kenar ortasi. On yuz -Y'ye bakar (10:1 sev).
+                                                              +X'te 6 m kaydirarak dizilir.
+
+YERLESTIRME (R_P4 dogu kolu, tunel ~154 m)
+  Guney agiz:  Location (84981, -46508, 0)   Rotation Yaw  88.4
+  Kuzey agiz:  Location (87862, -31504, 0)   Rotation Yaw -95.8
+  Tup: iki agiz arasinda raya hizali, 6 m'de bir (yaklasik 25 parca). Ray hafif S cizdigi icin her
+  parcayi rayin o noktadaki yonune cevir. (Bunu elle yapmak yerine ileride bir C++ "TunnelBuilder"
+  aktoruyle spline uzerine otomatik dizebiliriz.)
+  Istinat duvari: agizlarin onundeki yarma kenarlarinda, toprak duvari tutmak icin.
+
+UNREAL'A ALMA (UE 5.8)
+1. Content -> Cevre/Dag/Tunel -> Import -> 3 GLB. Combine Meshes acik, Uniform Scale 1.0,
+   Materials: Create, Generate Lightmap UVs acik.
+2. Collision: oyuncu tunele girmeyecekse gerekmez. Istinat duvari ve agiz icin
+   Static Mesh Editor -> Collision -> Auto Convex (Hull Count 8) ya da kutular.
+3. Nanite gerekmez.
+
+KAYNAK / YENIDEN URETIM
+tunel_uret.py (cevre_lib.py ile birlikte): python tunel_uret.py <klasor>
+render.py: python render.py <glb> <png> [az] [el]  -> basit onizleme.
+
+SM_Tunel_Lambasi           0.41 x 0.22 x 0.33        456    arka plaka ortasi (duvara deger). +X = duvardan disari.
+                                                              Isik merkezi pivottan X=30 cm. Cam: Fener (emissive 8).
+  Tunel ici: duvarda Z = 3.2 m, 10 m arayla iki yanda sirayla (zikzak). Her lambaya PointLight:
+  renk (255,190,120), Candela ~40, Attenuation 1000 cm, Cast Shadows kapali, Movable.

@@ -1,0 +1,737 @@
+{
+ "asset": "/Game/UI/WBP_TrackSwitchQTE",
+ "all": [
+  "Btn_Ayrim",
+  "Btn_DuzYol",
+  "CanvasPanel_130",
+  "Decor_Btn_Ayrim_branch",
+  "Decor_Btn_Ayrim_rail",
+  "Decor_Btn_DuzYol_rail",
+  "Decor_Btn_DuzYol_rail2",
+  "Decor_HeaderAccent",
+  "Decor_Panel",
+  "Decor_PanelShadow",
+  "Decor_Separator",
+  "Decor_TimerPanel",
+  "Label_Btn_Ayrim",
+  "Label_Btn_DuzYol",
+  "Label_Hint",
+  "Label_Seconds",
+  "Label_Signature",
+  "Label_Station",
+  "Label_Timer",
+  "Label_Title",
+  "RemainingTime",
+  "RemainingTimeProgressBar",
+  "RemainingTimeouts",
+  "Txt_Ayrim",
+  "Txt_DuzYol"
+ ],
+ "roots": [
+  {
+   "name": "CanvasPanel_130",
+   "class": "CanvasPanel",
+   "visibility": "<SlateVisibility.SELF_HIT_TEST_INVISIBLE: 4>",
+   "slot": null,
+   "render_transform": "<Struct 'WidgetTransform' (0x0000028A189A45D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+   "children": [
+    {
+     "name": "Btn_DuzYol",
+     "class": "Button",
+     "visibility": "<SlateVisibility.VISIBLE: 0>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       -492.0,
+       -268.0,
+       482.0,
+       132.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 2
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x00000289F389DCD8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+     "children": [
+      {
+       "name": "Txt_DuzYol",
+       "class": "TextBlock",
+       "visibility": "<SlateVisibility.VISIBLE: 0>",
+       "slot": {
+        "class": "ButtonSlot",
+        "padding": "<Struct 'Margin' (0x00000289B42635A0) {left: 26.000000, top: 45.000000, right: 26.000000, bottom: 14.000000}>",
+        "horizontal_alignment": "<HorizontalAlignment.H_ALIGN_FILL: 0>",
+        "vertical_alignment": "<VerticalAlignment.V_ALIGN_CENTER: 2>"
+       },
+       "render_transform": "<Struct 'WidgetTransform' (0x0000028A0A6FBAD8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+       "text": "P2 — İstasyon Peronu",
+       "font_size": 21.0,
+       "font": "Roboto",
+       "typeface": "Medium",
+       "justification": "<TextJustify.LEFT: 0>",
+       "color": "<Struct 'SlateColor' (0x0000028A0A6FBD10) {specified_color: {r: 0.896269, g: 0.863157, b: 0.791298, a: 1.000000}, color_use_rule: UseColor_Specified}>"
+      }
+     ]
+    },
+    {
+     "name": "Btn_Ayrim",
+     "class": "Button",
+     "visibility": "<SlateVisibility.VISIBLE: 0>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       10.0,
+       -268.0,
+       482.0,
+       132.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 2
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A0A4FF0D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+     "children": [
+      {
+       "name": "Txt_Ayrim",
+       "class": "TextBlock",
+       "visibility": "<SlateVisibility.VISIBLE: 0>",
+       "slot": {
+        "class": "ButtonSlot",
+        "padding": "<Struct 'Margin' (0x00000289B4263760) {left: 26.000000, top: 45.000000, right: 26.000000, bottom: 14.000000}>",
+        "horizontal_alignment": "<HorizontalAlignment.H_ALIGN_FILL: 0>",
+        "vertical_alignment": "<VerticalAlignment.V_ALIGN_CENTER: 2>"
+       },
+       "render_transform": "<Struct 'WidgetTransform' (0x0000028A0A6FCCD8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+       "text": "P3 / P4 / P5 — Halka Hattı",
+       "font_size": 21.0,
+       "font": "Roboto",
+       "typeface": "Medium",
+       "justification": "<TextJustify.LEFT: 0>",
+       "color": "<Struct 'SlateColor' (0x0000028A0A6FCF10) {specified_color: {r: 0.896269, g: 0.863157, b: 0.791298, a: 1.000000}, color_use_rule: UseColor_Specified}>"
+      }
+     ]
+    },
+    {
+     "name": "RemainingTimeProgressBar",
+     "class": "ProgressBar",
+     "visibility": "<SlateVisibility.VISIBLE: 0>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       -492.0,
+       -114.0,
+       984.0,
+       6.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 3
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A0A6FF0D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+     "percent": 1.0,
+     "fill_color": "<Struct 'LinearColor' (0x0000028A0A6FF588) {r: 0.806952, g: 0.502886, b: 0.171441, a: 1.000000}>"
+    },
+    {
+     "name": "RemainingTime",
+     "class": "TextBlock",
+     "visibility": "<SlateVisibility.VISIBLE: 0>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       346.0,
+       -346.0,
+       84.0,
+       40.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 5
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A18AD1ED8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+     "text": "4,0",
+     "font_size": 29.0,
+     "font": "Roboto",
+     "typeface": "Bold",
+     "justification": "<TextJustify.RIGHT: 2>",
+     "color": "<Struct 'SlateColor' (0x0000028A18AD2110) {specified_color: {r: 0.896269, g: 0.597202, b: 0.246201, a: 1.000000}, color_use_rule: UseColor_Specified}>"
+    },
+    {
+     "name": "Decor_PanelShadow",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       -525.0,
+       -382.0,
+       1050.0,
+       354.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": -2
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A18AE00D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>"
+    },
+    {
+     "name": "Decor_Panel",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       -520.0,
+       -390.0,
+       1040.0,
+       346.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": -1
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A18AE05D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>"
+    },
+    {
+     "name": "Decor_HeaderAccent",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       -492.0,
+       -368.0,
+       4.0,
+       45.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 1
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A18AE0AD8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>"
+    },
+    {
+     "name": "Label_Station",
+     "class": "TextBlock",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       -474.0,
+       -371.0,
+       650.0,
+       22.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 4
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A18AD24D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+     "text": "SON MAKAS  /  SEVK KONTROLÜ",
+     "font_size": 11.0,
+     "font": "Roboto",
+     "typeface": "Bold",
+     "justification": "<TextJustify.LEFT: 0>",
+     "color": "<Struct 'SlateColor' (0x0000028A18AD2710) {specified_color: {r: 0.584078, g: 0.401978, b: 0.181164, a: 1.000000}, color_use_rule: UseColor_Specified}>"
+    },
+    {
+     "name": "Label_Title",
+     "class": "TextBlock",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       -476.0,
+       -347.0,
+       650.0,
+       48.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 4
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A18AD2AD8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+     "text": "Bir yol seç!",
+     "font_size": 29.0,
+     "font": "Roboto",
+     "typeface": "Bold",
+     "justification": "<TextJustify.LEFT: 0>",
+     "color": "<Struct 'SlateColor' (0x0000028A18AD2D10) {specified_color: {r: 0.887923, g: 0.846873, b: 0.760525, a: 1.000000}, color_use_rule: UseColor_Specified}>"
+    },
+    {
+     "name": "Decor_TimerPanel",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       332.0,
+       -372.0,
+       160.0,
+       70.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 1
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A18AE0FD8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>"
+    },
+    {
+     "name": "Label_Timer",
+     "class": "TextBlock",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       348.0,
+       -364.0,
+       130.0,
+       18.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 4
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A0A6FF6D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+     "text": "KALAN SÜRE",
+     "font_size": 10.0,
+     "font": "Roboto",
+     "typeface": "Bold",
+     "justification": "<TextJustify.LEFT: 0>",
+     "color": "<Struct 'SlateColor' (0x0000028A0A6FF910) {specified_color: {r: 0.417885, g: 0.485150, b: 0.462077, a: 1.000000}, color_use_rule: UseColor_Specified}>"
+    },
+    {
+     "name": "Label_Seconds",
+     "class": "TextBlock",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       438.0,
+       -332.0,
+       36.0,
+       22.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 4
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x000002899702E4D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+     "text": "sn",
+     "font_size": 13.0,
+     "font": "Roboto",
+     "typeface": "Regular",
+     "justification": "<TextJustify.LEFT: 0>",
+     "color": "<Struct 'SlateColor' (0x000002899702E710) {specified_color: {r: 0.456411, g: 0.527115, b: 0.502886, a: 1.000000}, color_use_rule: UseColor_Specified}>"
+    },
+    {
+     "name": "Decor_Separator",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       -492.0,
+       -288.0,
+       984.0,
+       1.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 1
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A1883EBD8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>"
+    },
+    {
+     "name": "Label_Btn_DuzYol",
+     "class": "TextBlock",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       -466.0,
+       -250.0,
+       360.0,
+       22.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 4
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A18AD00D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+     "text": "DÜZ HAT",
+     "font_size": 12.0,
+     "font": "Roboto",
+     "typeface": "Bold",
+     "justification": "<TextJustify.LEFT: 0>",
+     "color": "<Struct 'SlateColor' (0x0000028A18AD0310) {specified_color: {r: 0.715693, g: 0.539479, b: 0.266356, a: 1.000000}, color_use_rule: UseColor_Specified}>"
+    },
+    {
+     "name": "Decor_Btn_DuzYol_rail",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       -65.0,
+       -250.0,
+       2.0,
+       22.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 4
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A1883F0D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>"
+    },
+    {
+     "name": "Decor_Btn_DuzYol_rail2",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       -57.0,
+       -250.0,
+       2.0,
+       22.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 4
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A1883F5D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>"
+    },
+    {
+     "name": "Label_Btn_Ayrim",
+     "class": "TextBlock",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       36.0,
+       -250.0,
+       360.0,
+       22.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 4
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A18AD06D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+     "text": "YAN HAT",
+     "font_size": 12.0,
+     "font": "Roboto",
+     "typeface": "Bold",
+     "justification": "<TextJustify.LEFT: 0>",
+     "color": "<Struct 'SlateColor' (0x0000028A18AD0910) {specified_color: {r: 0.274677, g: 0.571125, b: 0.502886, a: 1.000000}, color_use_rule: UseColor_Specified}>"
+    },
+    {
+     "name": "Decor_Btn_Ayrim_rail",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       437.0,
+       -250.0,
+       2.0,
+       22.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 4
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A1883FAD8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>"
+    },
+    {
+     "name": "Decor_Btn_Ayrim_branch",
+     "class": "Image",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       443.0,
+       -250.0,
+       2.0,
+       16.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 4
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x00000289C525CDD8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 40.000000}>"
+    },
+    {
+     "name": "Label_Hint",
+     "class": "TextBlock",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       -492.0,
+       -91.0,
+       540.0,
+       26.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 4
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A18AD0CD8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+     "text": "Devam etmek istediğin hattı seç.",
+     "font_size": 13.0,
+     "font": "Roboto",
+     "typeface": "Regular",
+     "justification": "<TextJustify.LEFT: 0>",
+     "color": "<Struct 'SlateColor' (0x0000028A18AD0F10) {specified_color: {r: 0.450786, g: 0.520996, b: 0.502886, a: 1.000000}, color_use_rule: UseColor_Specified}>"
+    },
+    {
+     "name": "Label_Signature",
+     "class": "TextBlock",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       317.0,
+       -87.0,
+       180.0,
+       20.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 4
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A18AD12D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+     "text": "GECE VARDİYASI",
+     "font_size": 9.0,
+     "font": "Roboto",
+     "typeface": "Bold",
+     "justification": "<TextJustify.LEFT: 0>",
+     "color": "<Struct 'SlateColor' (0x0000028A18AD1510) {specified_color: {r: 0.242281, g: 0.318547, b: 0.291771, a: 1.000000}, color_use_rule: UseColor_Specified}>"
+    },
+    {
+     "name": "RemainingTimeouts",
+     "class": "TextBlock",
+     "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+     "slot": {
+      "class": "CanvasPanelSlot",
+      "anchors": [
+       0.5,
+       1.0,
+       0.5,
+       1.0
+      ],
+      "offsets": [
+       80.0,
+       -91.0,
+       220.0,
+       26.0
+      ],
+      "alignment": [
+       0.0,
+       0.0
+      ],
+      "auto_size": false,
+      "z": 4
+     },
+     "render_transform": "<Struct 'WidgetTransform' (0x0000028A18AD18D8) {translation: {x: 0.000000, y: 0.000000}, scale: {x: 1.000000, y: 1.000000}, shear: {x: 0.000000, y: 0.000000}, angle: 0.000000}>",
+     "text": "Kalan hata hakkı: 3",
+     "font_size": 13.0,
+     "font": "Roboto",
+     "typeface": "Bold",
+     "justification": "<TextJustify.RIGHT: 2>",
+     "color": "<Struct 'SlateColor' (0x0000028A18AD1B10) {specified_color: {r: 0.896269, g: 0.597202, b: 0.246201, a: 1.000000}, color_use_rule: UseColor_Specified}>"
+    }
+   ]
+  }
+ ]
+}

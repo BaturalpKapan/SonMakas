@@ -1,0 +1,1950 @@
+{
+ "mat": [
+  {
+   "cls": "MaterialExpressionLandscapeLayerBlend",
+   "name": "MaterialExpressionLandscapeLayerBlend_0",
+   "desc": "",
+   "layers": [
+    [
+     "Yamac",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "Kaya",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "DampSand",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "ForestFloor",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "GrayRocks",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "RockyTrail",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "BrownMud",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "FarmSoil",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "LeafyGrass",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "Boulder",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "RockMoss",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "GrassMedium",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "GravelOnSoil",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "Snow",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ]
+   ],
+   "inputs": [
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_0",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_1",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_2",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_3",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_4",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_5",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_6",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_7",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_8",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_9",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_10",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_11",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_12",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_13",
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "cls": "MaterialExpressionLandscapeLayerBlend",
+   "name": "MaterialExpressionLandscapeLayerBlend_1",
+   "desc": "",
+   "layers": [
+    [
+     "Yamac",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "Kaya",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "DampSand",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "ForestFloor",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "GrayRocks",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "RockyTrail",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "BrownMud",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "FarmSoil",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "LeafyGrass",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "Boulder",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "RockMoss",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "GrassMedium",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "GravelOnSoil",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "Snow",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ]
+   ],
+   "inputs": [
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_0",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_1",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_2",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_3",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_4",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_5",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_6",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_7",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_8",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_9",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_10",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_11",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_12",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_13",
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "cls": "MaterialExpressionLandscapeLayerBlend",
+   "name": "MaterialExpressionLandscapeLayerBlend_2",
+   "desc": "",
+   "layers": [
+    [
+     "Yamac",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "Kaya",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "DampSand",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "ForestFloor",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "GrayRocks",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "RockyTrail",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "BrownMud",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "FarmSoil",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "LeafyGrass",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "Boulder",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "RockMoss",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "GrassMedium",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "GravelOnSoil",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ],
+    [
+     "Snow",
+     "<LandscapeLayerBlendType.LB_WEIGHT_BLEND: 0>"
+    ]
+   ],
+   "inputs": [
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_0",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_1",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_2",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_3",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_4",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_5",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_6",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_7",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_8",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_9",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_10",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_11",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_12",
+     "desc": ""
+    },
+    {
+     "cls": "MaterialExpressionBreakMaterialAttributes",
+     "name": "MaterialExpressionBreakMaterialAttributes_13",
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "cls": "MaterialExpressionLandscapeVisibilityMask",
+   "name": "MaterialExpressionLandscapeVisibilityMask_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_0",
+   "material_function": "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_Mountainside.MF_Yuzey_Mountainside",
+   "desc": "",
+   "inputs": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_1",
+   "material_function": "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_RockFace.MF_Yuzey_RockFace",
+   "desc": "",
+   "inputs": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_1",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_2",
+   "material_function": "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_DampSand.MF_Yuzey_DampSand",
+   "desc": "",
+   "inputs": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_2",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_3",
+   "material_function": "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_ForestFloor.MF_Yuzey_ForestFloor",
+   "desc": "",
+   "inputs": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_3",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_4",
+   "material_function": "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_GrayRocks.MF_Yuzey_GrayRocks",
+   "desc": "",
+   "inputs": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_4",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_5",
+   "material_function": "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_RockyTrail.MF_Yuzey_RockyTrail",
+   "desc": "",
+   "inputs": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_5",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_6",
+   "material_function": "/Game/Cevre/BrownMud/MF_BrownMud.MF_BrownMud",
+   "desc": "BrownMud - renk, puruzluluk ve normal",
+   "inputs": []
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_6",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_7",
+   "material_function": "/Game/Cevre/FarmSoil/MF_FarmSoil.MF_FarmSoil",
+   "desc": "FarmSoil - renk, puruzluluk ve normal",
+   "inputs": []
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_7",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_8",
+   "material_function": "/Game/Cevre/LeafyGrass/MF_LeafyGrass.MF_LeafyGrass",
+   "desc": "LeafyGrass - renk, puruzluluk ve normal",
+   "inputs": []
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_8",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_9",
+   "material_function": "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_Boulder01.MF_Yuzey_Boulder01",
+   "desc": "",
+   "inputs": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_9",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_10",
+   "material_function": "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_RockMoss.MF_Yuzey_RockMoss",
+   "desc": "",
+   "inputs": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_10",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_11",
+   "material_function": "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_GrassMedium.MF_Yuzey_GrassMedium",
+   "desc": "",
+   "inputs": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_11",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_12",
+   "material_function": "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_GravelOnSoil.MF_Yuzey_GravelOnSoil",
+   "desc": "",
+   "inputs": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_12",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMaterialFunctionCall",
+   "name": "MaterialExpressionMaterialFunctionCall_13",
+   "material_function": "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_Snow.MF_Yuzey_Snow",
+   "desc": "",
+   "inputs": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cls": "MaterialExpressionBreakMaterialAttributes",
+   "name": "MaterialExpressionBreakMaterialAttributes_13",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionLandscapeLayerSample",
+   "name": "MaterialExpressionLandscapeLayerSample_0",
+   "parameter_name": "GrassMedium",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionLandscapeGrassOutput",
+   "name": "MaterialExpressionLandscapeGrassOutput_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionLandscapeVisibilityMask",
+   "name": "MaterialExpressionLandscapeVisibilityMask_1",
+   "desc": ""
+  }
+ ],
+ "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_Boulder01": [
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_2",
+   "desc": "",
+   "input_name": "Olcek"
+  },
+  {
+   "cls": "MaterialExpressionWorldPosition",
+   "name": "MaterialExpressionWorldPosition_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionComponentMask",
+   "name": "MaterialExpressionComponentMask_0",
+   "r": true,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionDivide",
+   "name": "MaterialExpressionDivide_0",
+   "const_a": 1.0,
+   "const_b": 2.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_3",
+   "desc": "",
+   "input_name": "UV"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_4",
+   "desc": "",
+   "input_name": "RenkCarpani"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_5",
+   "desc": "",
+   "input_name": "PuruzlulukCarpani"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_0",
+   "texture": "/Game/Cevre/Boulder01/boulder_01_diff_4k.boulder_01_diff_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_1",
+   "texture": "/Game/Cevre/Boulder01/boulder_01_nor_gl_4k.boulder_01_nor_gl_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_2",
+   "texture": "/Game/Cevre/Boulder01/boulder_01_rough_4k.boulder_01_rough_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_1",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionConstant",
+   "name": "MaterialExpressionConstant_0",
+   "r": 0.5,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_DampSand": [
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_2",
+   "desc": "",
+   "input_name": "Olcek"
+  },
+  {
+   "cls": "MaterialExpressionWorldPosition",
+   "name": "MaterialExpressionWorldPosition_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionComponentMask",
+   "name": "MaterialExpressionComponentMask_0",
+   "r": true,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionDivide",
+   "name": "MaterialExpressionDivide_0",
+   "const_a": 1.0,
+   "const_b": 2.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_3",
+   "desc": "",
+   "input_name": "UV"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_4",
+   "desc": "",
+   "input_name": "RenkCarpani"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_5",
+   "desc": "",
+   "input_name": "PuruzlulukCarpani"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_0",
+   "texture": "/Game/Cevre/DampSand/damp_sand_diff_4k.damp_sand_diff_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_1",
+   "texture": "/Game/Cevre/DampSand/damp_sand_nor_gl_4k.damp_sand_nor_gl_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_2",
+   "texture": "/Game/Cevre/DampSand/damp_sand_rough_4k.damp_sand_rough_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_1",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionConstant",
+   "name": "MaterialExpressionConstant_0",
+   "r": 0.5,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_ForestFloor": [
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_0",
+   "desc": "",
+   "input_name": "Olcek"
+  },
+  {
+   "cls": "MaterialExpressionWorldPosition",
+   "name": "MaterialExpressionWorldPosition_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionComponentMask",
+   "name": "MaterialExpressionComponentMask_0",
+   "r": true,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionDivide",
+   "name": "MaterialExpressionDivide_0",
+   "const_a": 1.0,
+   "const_b": 2.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_1",
+   "desc": "",
+   "input_name": "UV"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_2",
+   "desc": "",
+   "input_name": "RenkCarpani"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_3",
+   "desc": "",
+   "input_name": "PuruzlulukCarpani"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_0",
+   "texture": "/Game/Cevre/ForestFloor/forest_floor_diff_4k.forest_floor_diff_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_1",
+   "texture": "/Game/Cevre/ForestFloor/forest_floor_nor_gl_4k.forest_floor_nor_gl_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_2",
+   "texture": "/Game/Cevre/ForestFloor/forest_floor_rough_4k.forest_floor_rough_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_1",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionConstant",
+   "name": "MaterialExpressionConstant_0",
+   "r": 0.5,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_GrayRocks": [
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_0",
+   "desc": "",
+   "input_name": "Olcek"
+  },
+  {
+   "cls": "MaterialExpressionWorldPosition",
+   "name": "MaterialExpressionWorldPosition_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionComponentMask",
+   "name": "MaterialExpressionComponentMask_0",
+   "r": true,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionDivide",
+   "name": "MaterialExpressionDivide_0",
+   "const_a": 1.0,
+   "const_b": 2.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_1",
+   "desc": "",
+   "input_name": "UV"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_2",
+   "desc": "",
+   "input_name": "RenkCarpani"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_3",
+   "desc": "",
+   "input_name": "PuruzlulukCarpani"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_0",
+   "texture": "/Game/Cevre/GrayRocks/gray_rocks_diff_4k.gray_rocks_diff_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_1",
+   "texture": "/Game/Cevre/GrayRocks/gray_rocks_nor_gl_4k.gray_rocks_nor_gl_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_2",
+   "texture": "/Game/Cevre/GrayRocks/gray_rocks_rough_4k.gray_rocks_rough_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_1",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionConstant",
+   "name": "MaterialExpressionConstant_0",
+   "r": 0.5,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_GrassMedium": [
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_2",
+   "desc": "",
+   "input_name": "Olcek"
+  },
+  {
+   "cls": "MaterialExpressionWorldPosition",
+   "name": "MaterialExpressionWorldPosition_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionComponentMask",
+   "name": "MaterialExpressionComponentMask_0",
+   "r": true,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionDivide",
+   "name": "MaterialExpressionDivide_0",
+   "const_a": 1.0,
+   "const_b": 2.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_3",
+   "desc": "",
+   "input_name": "UV"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_4",
+   "desc": "",
+   "input_name": "RenkCarpani"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_5",
+   "desc": "",
+   "input_name": "PuruzlulukCarpani"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_0",
+   "texture": "/Game/Cevre/LeafyGrass/leafy_grass_diff_4k.leafy_grass_diff_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_1",
+   "texture": "/Game/Cevre/LeafyGrass/leafy_grass_nor_gl_4k.leafy_grass_nor_gl_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_2",
+   "texture": "/Game/Cevre/LeafyGrass/leafy_grass_rough_4k.leafy_grass_rough_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_1",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionConstant",
+   "name": "MaterialExpressionConstant_0",
+   "r": 0.5,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_Mountainside": [
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_0",
+   "desc": "",
+   "input_name": "Olcek"
+  },
+  {
+   "cls": "MaterialExpressionWorldPosition",
+   "name": "MaterialExpressionWorldPosition_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionComponentMask",
+   "name": "MaterialExpressionComponentMask_0",
+   "r": true,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionDivide",
+   "name": "MaterialExpressionDivide_0",
+   "const_a": 1.0,
+   "const_b": 2.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_1",
+   "desc": "",
+   "input_name": "UV"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_2",
+   "desc": "",
+   "input_name": "RenkCarpani"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_3",
+   "desc": "",
+   "input_name": "PuruzlulukCarpani"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_0",
+   "texture": "/Game/Cevre/Mountainside/mountainside_diff_4k.mountainside_diff_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_1",
+   "texture": "/Game/Cevre/Mountainside/mountainside_nor_gl_4k.mountainside_nor_gl_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_2",
+   "texture": "/Game/Cevre/Mountainside/mountainside_rough_4k.mountainside_rough_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_1",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionConstant",
+   "name": "MaterialExpressionConstant_0",
+   "r": 0.5,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_RockFace": [
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_0",
+   "desc": "",
+   "input_name": "Olcek"
+  },
+  {
+   "cls": "MaterialExpressionWorldPosition",
+   "name": "MaterialExpressionWorldPosition_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionComponentMask",
+   "name": "MaterialExpressionComponentMask_0",
+   "r": true,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionDivide",
+   "name": "MaterialExpressionDivide_0",
+   "const_a": 1.0,
+   "const_b": 2.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_1",
+   "desc": "",
+   "input_name": "UV"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_2",
+   "desc": "",
+   "input_name": "RenkCarpani"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_3",
+   "desc": "",
+   "input_name": "PuruzlulukCarpani"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_0",
+   "texture": "/Game/Cevre/RockFace/rock_face_diff_4k.rock_face_diff_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_1",
+   "texture": "/Game/Cevre/RockFace/rock_face_nor_gl_4k.rock_face_nor_gl_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_2",
+   "texture": "/Game/Cevre/RockFace/rock_face_rough_4k.rock_face_rough_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_1",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionConstant",
+   "name": "MaterialExpressionConstant_0",
+   "r": 0.5,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_RockMoss": [
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_2",
+   "desc": "",
+   "input_name": "Olcek"
+  },
+  {
+   "cls": "MaterialExpressionWorldPosition",
+   "name": "MaterialExpressionWorldPosition_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionComponentMask",
+   "name": "MaterialExpressionComponentMask_0",
+   "r": true,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionDivide",
+   "name": "MaterialExpressionDivide_0",
+   "const_a": 1.0,
+   "const_b": 2.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_3",
+   "desc": "",
+   "input_name": "UV"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_4",
+   "desc": "",
+   "input_name": "RenkCarpani"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_5",
+   "desc": "",
+   "input_name": "PuruzlulukCarpani"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_0",
+   "texture": "/Game/Cevre/RockMossSet/rock_moss_set_02_diff_4k.rock_moss_set_02_diff_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_1",
+   "texture": "/Game/Cevre/RockMossSet/rock_moss_set_02_nor_gl_4k.rock_moss_set_02_nor_gl_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_2",
+   "texture": "/Game/Cevre/RockMossSet/rock_moss_set_02_rough_4k.rock_moss_set_02_rough_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_1",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionConstant",
+   "name": "MaterialExpressionConstant_0",
+   "r": 0.5,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_RockyTrail": [
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_0",
+   "desc": "",
+   "input_name": "Olcek"
+  },
+  {
+   "cls": "MaterialExpressionWorldPosition",
+   "name": "MaterialExpressionWorldPosition_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionComponentMask",
+   "name": "MaterialExpressionComponentMask_0",
+   "r": true,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionDivide",
+   "name": "MaterialExpressionDivide_0",
+   "const_a": 1.0,
+   "const_b": 2.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_1",
+   "desc": "",
+   "input_name": "UV"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_2",
+   "desc": "",
+   "input_name": "RenkCarpani"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_3",
+   "desc": "",
+   "input_name": "PuruzlulukCarpani"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_0",
+   "texture": "/Game/Cevre/RockyTrail/rocky_trail_diff_4k.rocky_trail_diff_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_1",
+   "texture": "/Game/Cevre/RockyTrail/rocky_trail_nor_gl_4k.rocky_trail_nor_gl_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_2",
+   "texture": "/Game/Cevre/RockyTrail/rocky_trail_rough_4k.rocky_trail_rough_4k",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_1",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionConstant",
+   "name": "MaterialExpressionConstant_0",
+   "r": 0.5,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_GravelOnSoil": [
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_2",
+   "desc": "",
+   "input_name": "Olcek"
+  },
+  {
+   "cls": "MaterialExpressionWorldPosition",
+   "name": "MaterialExpressionWorldPosition_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionComponentMask",
+   "name": "MaterialExpressionComponentMask_0",
+   "r": true,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionDivide",
+   "name": "MaterialExpressionDivide_0",
+   "const_a": 1.0,
+   "const_b": 2.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_3",
+   "desc": "",
+   "input_name": "UV"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_4",
+   "desc": "",
+   "input_name": "RenkCarpani"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_5",
+   "desc": "",
+   "input_name": "PuruzlulukCarpani"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_0",
+   "texture": "/Game/Fab/Megascans/Surfaces/Gravel_on_Soil_rmrkzip0/High/rmrkzip0_tier_1/Textures/T_rmrkzip0_4K_B.T_rmrkzip0_4K_B",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_1",
+   "texture": "/Game/Fab/Megascans/Surfaces/Gravel_on_Soil_rmrkzip0/High/rmrkzip0_tier_1/Textures/T_rmrkzip0_4K_N.T_rmrkzip0_4K_N",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_2",
+   "texture": "/Game/Fab/Megascans/Surfaces/Gravel_on_Soil_rmrkzip0/High/rmrkzip0_tier_1/Textures/T_rmrkzip0_4K_ORM.T_rmrkzip0_4K_ORM",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_1",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionConstant",
+   "name": "MaterialExpressionConstant_0",
+   "r": 0.5,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/Dag/Yuzeyler/MF_Yuzey_Snow": [
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_2",
+   "desc": "",
+   "input_name": "Olcek"
+  },
+  {
+   "cls": "MaterialExpressionWorldPosition",
+   "name": "MaterialExpressionWorldPosition_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionComponentMask",
+   "name": "MaterialExpressionComponentMask_0",
+   "r": true,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionDivide",
+   "name": "MaterialExpressionDivide_0",
+   "const_a": 1.0,
+   "const_b": 2.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_3",
+   "desc": "",
+   "input_name": "UV"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_4",
+   "desc": "",
+   "input_name": "RenkCarpani"
+  },
+  {
+   "cls": "MaterialExpressionFunctionInput",
+   "name": "MaterialExpressionFunctionInput_5",
+   "desc": "",
+   "input_name": "PuruzlulukCarpani"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_0",
+   "texture": "/Game/Fab/Megascans/Surfaces/Snow_qbArR0/High/qbArR0_tier_1/Textures/T_qbArR0_4K_B.T_qbArR0_4K_B",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_1",
+   "texture": "/Game/Fab/Megascans/Surfaces/Snow_qbArR0/High/qbArR0_tier_1/Textures/T_qbArR0_4K_N.T_qbArR0_4K_N",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSample",
+   "name": "MaterialExpressionTextureSample_2",
+   "texture": "/Game/Fab/Megascans/Surfaces/Snow_qbArR0/High/qbArR0_tier_1/Textures/T_qbArR0_4K_ORM.T_qbArR0_4K_ORM",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_1",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionConstant",
+   "name": "MaterialExpressionConstant_0",
+   "r": 0.5,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/BrownMud/MF_BrownMud": [
+  {
+   "cls": "MaterialExpressionTextureCoordinate",
+   "name": "MaterialExpressionTextureCoordinate_0",
+   "u_tiling": 1.0,
+   "v_tiling": 1.0,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionScalarParameter",
+   "name": "MaterialExpressionScalarParameter_0",
+   "parameter_name": "BrownMud_UV_Tiling",
+   "default_value": 1.0,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSampleParameter2D",
+   "name": "MaterialExpressionTextureSampleParameter2D_0",
+   "parameter_name": "BrownMud_BaseColor",
+   "texture": "/Game/Cevre/BrownMud/brown_mud_diff_4k.brown_mud_diff_4k",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionTextureSampleParameter2D",
+   "name": "MaterialExpressionTextureSampleParameter2D_1",
+   "parameter_name": "BrownMud_Roughness",
+   "texture": "/Game/Cevre/BrownMud/brown_mud_rough_4k.brown_mud_rough_4k",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionTextureSampleParameter2D",
+   "name": "MaterialExpressionTextureSampleParameter2D_2",
+   "parameter_name": "BrownMud_Normal",
+   "texture": "/Game/Cevre/BrownMud/brown_mud_nor_gl_4k.brown_mud_nor_gl_4k",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": "Renk, puruzluluk ve normal tek bir yuzey cikisinda."
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/FarmSoil/MF_FarmSoil": [
+  {
+   "cls": "MaterialExpressionTextureCoordinate",
+   "name": "MaterialExpressionTextureCoordinate_0",
+   "u_tiling": 1.0,
+   "v_tiling": 1.0,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionScalarParameter",
+   "name": "MaterialExpressionScalarParameter_0",
+   "parameter_name": "FarmSoil_UV_Tiling",
+   "default_value": 1.0,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSampleParameter2D",
+   "name": "MaterialExpressionTextureSampleParameter2D_0",
+   "parameter_name": "FarmSoil_BaseColor",
+   "texture": "/Game/Cevre/FarmSoil/farm_soil_diff_4k.farm_soil_diff_4k",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionTextureSampleParameter2D",
+   "name": "MaterialExpressionTextureSampleParameter2D_1",
+   "parameter_name": "FarmSoil_Roughness",
+   "texture": "/Game/Cevre/FarmSoil/farm_soil_rough_4k.farm_soil_rough_4k",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionTextureSampleParameter2D",
+   "name": "MaterialExpressionTextureSampleParameter2D_2",
+   "parameter_name": "FarmSoil_Normal",
+   "texture": "/Game/Cevre/FarmSoil/farm_soil_nor_gl_4k.farm_soil_nor_gl_4k",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": "Renk, puruzluluk ve normal tek bir yuzey cikisinda."
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/LeafyGrass/MF_LeafyGrass": [
+  {
+   "cls": "MaterialExpressionTextureCoordinate",
+   "name": "MaterialExpressionTextureCoordinate_0",
+   "u_tiling": 1.0,
+   "v_tiling": 1.0,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionScalarParameter",
+   "name": "MaterialExpressionScalarParameter_0",
+   "parameter_name": "LeafyGrass_UV_Tiling",
+   "default_value": 1.0,
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMultiply",
+   "name": "MaterialExpressionMultiply_0",
+   "const_a": 0.0,
+   "const_b": 1.0,
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  },
+  {
+   "cls": "MaterialExpressionTextureSampleParameter2D",
+   "name": "MaterialExpressionTextureSampleParameter2D_0",
+   "parameter_name": "LeafyGrass_BaseColor",
+   "texture": "/Game/Cevre/LeafyGrass/leafy_grass_diff_4k.leafy_grass_diff_4k",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionTextureSampleParameter2D",
+   "name": "MaterialExpressionTextureSampleParameter2D_1",
+   "parameter_name": "LeafyGrass_Roughness",
+   "texture": "/Game/Cevre/LeafyGrass/leafy_grass_rough_4k.leafy_grass_rough_4k",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionTextureSampleParameter2D",
+   "name": "MaterialExpressionTextureSampleParameter2D_2",
+   "parameter_name": "LeafyGrass_Normal",
+   "texture": "/Game/Cevre/LeafyGrass/leafy_grass_nor_gl_4k.leafy_grass_nor_gl_4k",
+   "desc": ""
+  },
+  {
+   "cls": "MaterialExpressionMakeMaterialAttributes",
+   "name": "MaterialExpressionMakeMaterialAttributes_0",
+   "desc": "Renk, puruzluluk ve normal tek bir yuzey cikisinda."
+  },
+  {
+   "cls": "MaterialExpressionFunctionOutput",
+   "name": "MaterialExpressionFunctionOutput_0",
+   "desc": "",
+   "inputs": "ERR MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material')"
+  }
+ ],
+ "/Game/Cevre/Dag/Tunel/SM_Tunel_Agzi/Materials/Balast": {
+  "parent": "/InterchangeAssets/gltf/Substrate/M_GLTF.M_GLTF",
+  "tex": [],
+  "vec": [
+   [
+    "BaseColorFactor",
+    "<Struct 'LinearColor' (0x000001D46D3A12A0) {r: 0.150000, g: 0.135000, b: 0.118000, a: 1.000000}>"
+   ]
+  ],
+  "sc": [
+   [
+    "MetallicFactor",
+    0.0
+   ],
+   [
+    "RoughnessFactor",
+    0.8999999761581421
+   ]
+  ]
+ },
+ "/Game/Cevre/Dag/Tunel/SM_Tunel_Tup_6m/Materials/Balast": {
+  "parent": "/InterchangeAssets/gltf/Substrate/M_GLTF.M_GLTF",
+  "tex": [],
+  "vec": [
+   [
+    "BaseColorFactor",
+    "<Struct 'LinearColor' (0x000001D46D3A0660) {r: 0.150000, g: 0.135000, b: 0.118000, a: 1.000000}>"
+   ]
+  ],
+  "sc": [
+   [
+    "MetallicFactor",
+    0.0
+   ],
+   [
+    "RoughnessFactor",
+    0.8999999761581421
+   ]
+  ]
+ }
+}

@@ -1,0 +1,1494 @@
+[
+ {
+  "label": "PlayerStart",
+  "class": "PlayerStart",
+  "loc": [
+   -18260.0,
+   11580.0,
+   252.0
+  ],
+  "yaw": 180.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "None",
+  "meshes": [],
+  "nearest_rail": [
+   [
+    2543.1,
+    "Halka_M05.YanHatYolu",
+    [
+     -19000.0,
+     14000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    3222.6,
+    "Baglanti_R_P2_B.RouteSpline",
+    [
+     -20915.7,
+     9772.0,
+     0.0
+    ],
+    [
+     56.3,
+     -82.7,
+     0.0
+    ]
+   ],
+   [
+    14600.9,
+    "Halka_M01.YanHatYolu",
+    [
+     -19000.0,
+     -3000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "SM_IstasyonSinyali_Blueprint",
+  "class": "SM_IstasyonSinyali_Blueprint_C",
+  "loc": [
+   -18520.0,
+   7750.0,
+   150.0
+  ],
+  "yaw": -0.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "İstasyon Sinyali",
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/SM_IstasyonSinyali/StaticMeshes/SM_IstasyonSinyali.SM_IstasyonSinyali",
+    "world": [
+     -18520.0,
+     7750.0,
+     150.0
+    ],
+    "yaw": -0.0,
+    "bounds_center": [
+     -18520.0,
+     7752.5,
+     319.3
+    ],
+    "bounds_ext": [
+     36.2,
+     31.5,
+     169.3
+    ]
+   }
+  ],
+  "nearest_rail": [
+   [
+    1249.7,
+    "Baglanti_R_P2_B.RouteSpline",
+    [
+     -19690.8,
+     7339.4,
+     0.0
+    ],
+    [
+     33.1,
+     -94.4,
+     0.0
+    ]
+   ],
+   [
+    6270.2,
+    "Halka_M05.YanHatYolu",
+    [
+     -19000.0,
+     14000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    10761.8,
+    "Halka_M01.YanHatYolu",
+    [
+     -19000.0,
+     -3000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "SM_IstasyonSinyali_Blueprint2",
+  "class": "SM_IstasyonSinyali_Blueprint_C",
+  "loc": [
+   -18510.0,
+   -16810.0,
+   150.0
+  ],
+  "yaw": -0.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "İstasyon Sinyali",
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/SM_IstasyonSinyali_S2/StaticMeshes/SM_IstasyonSinyali_S2.SM_IstasyonSinyali_S2",
+    "world": [
+     -18510.0,
+     -16810.0,
+     150.0
+    ],
+    "yaw": -0.0,
+    "bounds_center": [
+     -18510.0,
+     -16807.5,
+     319.3
+    ],
+    "bounds_ext": [
+     36.2,
+     31.5,
+     169.3
+    ]
+   }
+  ],
+  "nearest_rail": [
+   [
+    1766.0,
+    "Baglanti_R_P2_A.RouteSpline",
+    [
+     -19000.0,
+     -18500.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    2711.2,
+    "Halka_M01.YanHatYolu",
+    [
+     -15927.0,
+     -16000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    7641.4,
+    "Halka_M02.YanHatYolu",
+    [
+     -15927.0,
+     -24000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "SM_MakasciKulubesi_Blueprint",
+  "class": "SM_MakasciKulubesi_Blueprint_C",
+  "loc": [
+   -17910.0,
+   11660.0,
+   156.5
+  ],
+  "yaw": 90.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "Kulübe",
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/SM_MakasciKulubesi/StaticMeshes/SM_MakasciKulubesi.SM_MakasciKulubesi",
+    "world": [
+     -17910.0,
+     11660.0,
+     156.5
+    ],
+    "yaw": 90.0,
+    "bounds_center": [
+     -17924.0,
+     11659.9,
+     346.2
+    ],
+    "bounds_ext": [
+     171.0,
+     199.9,
+     189.7
+    ]
+   }
+  ],
+  "nearest_rail": [
+   [
+    2586.2,
+    "Halka_M05.YanHatYolu",
+    [
+     -19000.0,
+     14000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    3551.1,
+    "Baglanti_R_P2_B.RouteSpline",
+    [
+     -20861.3,
+     9691.4,
+     0.0
+    ],
+    [
+     55.5,
+     -83.2,
+     0.0
+    ]
+   ],
+   [
+    14701.3,
+    "Halka_M01.YanHatYolu",
+    [
+     -19000.0,
+     -3000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "SM_MakasciKulubesi_Blueprint2",
+  "class": "SM_MakasciKulubesi_Blueprint_C",
+  "loc": [
+   -17990.0,
+   -12970.0,
+   150.0
+  ],
+  "yaw": 90.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "Kulübe",
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/SM_MakasciKulubesi/StaticMeshes/SM_MakasciKulubesi.SM_MakasciKulubesi",
+    "world": [
+     -17990.0,
+     -12970.0,
+     150.0
+    ],
+    "yaw": 90.0,
+    "bounds_center": [
+     -18004.0,
+     -12970.1,
+     339.7
+    ],
+    "bounds_ext": [
+     171.0,
+     199.9,
+     189.7
+    ]
+   }
+  ],
+  "nearest_rail": [
+   [
+    1835.3,
+    "Halka_M01.YanHatYolu",
+    [
+     -16208.6,
+     -12554.4,
+     0.0
+    ],
+    [
+     22.7,
+     -97.4,
+     0.0
+    ]
+   ],
+   [
+    5623.5,
+    "Baglanti_R_P2_A.RouteSpline",
+    [
+     -19000.0,
+     -18500.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    11222.3,
+    "Halka_M02.YanHatYolu",
+    [
+     -15927.0,
+     -24000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Makas01_AyrimNoktasi",
+  "class": "TargetPoint",
+  "loc": [
+   -19000.0,
+   -4710.0,
+   23.4
+  ],
+  "yaw": 0.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "None",
+  "meshes": [],
+  "nearest_rail": [
+   [
+    44.0,
+    "Halka_M01.YanHatYolu",
+    [
+     -18962.8,
+     -4707.6,
+     0.0
+    ],
+    [
+     6.3,
+     -99.8,
+     0.0
+    ]
+   ],
+   [
+    6710.0,
+    "Baglanti_R_P2_B.RouteSpline",
+    [
+     -19000.0,
+     2000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    13790.0,
+    "Baglanti_R_P2_A.RouteSpline",
+    [
+     -19000.0,
+     -18500.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Makas01_YanHatGiris",
+  "class": "TargetPoint",
+  "loc": [
+   -17014.2,
+   -9254.3,
+   0.0
+  ],
+  "yaw": 0.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "None",
+  "meshes": [],
+  "nearest_rail": [
+   [
+    512.0,
+    "Halka_M01.YanHatYolu",
+    [
+     -17467.2,
+     -9493.0,
+     0.0
+    ],
+    [
+     46.6,
+     -88.5,
+     0.0
+    ]
+   ],
+   [
+    9456.5,
+    "Baglanti_R_P2_A.RouteSpline",
+    [
+     -19000.0,
+     -18500.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    11428.2,
+    "Baglanti_R_P2_B.RouteSpline",
+    [
+     -19000.0,
+     2000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "BP_MakasKolu_Acik",
+  "class": "BP_MakasKolu_Acik_C",
+  "loc": [
+   -17979.0,
+   7762.0,
+   156.0
+  ],
+  "yaw": 90.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "None",
+  "meshes": [
+   {
+    "comp": "Taban",
+    "mesh": "/Game/Makas01/KumandaAcik/SM_MakasKolu_Taban.SM_MakasKolu_Taban",
+    "world": [
+     -17979.0,
+     7762.0,
+     156.0
+    ],
+    "yaw": 90.0,
+    "bounds_center": [
+     -17962.6,
+     7762.0,
+     200.6
+    ],
+    "bounds_ext": [
+     53.6,
+     75.0,
+     44.6
+    ]
+   },
+   {
+    "comp": "Kol",
+    "mesh": "/Game/Makas01/KumandaAcik/SM_MakasKolu_Kol.SM_MakasKolu_Kol",
+    "world": [
+     -17979.0,
+     7762.0,
+     212.0
+    ],
+    "yaw": 90.0,
+    "bounds_center": [
+     -17979.5,
+     7746.5,
+     234.1
+    ],
+    "bounds_ext": [
+     7.1,
+     46.8,
+     59.1
+    ]
+   }
+  ],
+  "nearest_rail": [
+   [
+    1763.2,
+    "Baglanti_R_P2_B.RouteSpline",
+    [
+     -19643.9,
+     7202.9,
+     0.0
+    ],
+    [
+     31.8,
+     -94.8,
+     0.0
+    ]
+   ],
+   [
+    6322.9,
+    "Halka_M05.YanHatYolu",
+    [
+     -19000.0,
+     14000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    10811.4,
+    "Halka_M01.YanHatYolu",
+    [
+     -19000.0,
+     -3000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "P3_Gol_IstasyonSinyali",
+  "class": "SM_IstasyonSinyali_Blueprint_C",
+  "loc": [
+   -15437.0,
+   -43840.0,
+   150.0
+  ],
+  "yaw": -0.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "Halka20261123/03_Peronlar/P3_Gol",
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/SM_IstasyonSinyali_S2/StaticMeshes/SM_IstasyonSinyali_S2.SM_IstasyonSinyali_S2",
+    "world": [
+     -15437.0,
+     -43840.0,
+     150.0
+    ],
+    "yaw": -0.0,
+    "bounds_center": [
+     -15437.0,
+     -43837.5,
+     319.3
+    ],
+    "bounds_ext": [
+     36.2,
+     31.5,
+     169.3
+    ]
+   }
+  ],
+  "nearest_rail": [
+   [
+    1268.1,
+    "Baglanti_R_P3.RouteSpline",
+    [
+     -15927.0,
+     -45000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    4518.6,
+    "Halka_M02.YanHatYolu",
+    [
+     -11754.5,
+     -41225.7,
+     0.0
+    ],
+    [
+     57.9,
+     -81.5,
+     0.0
+    ]
+   ],
+   [
+    16674.6,
+    "Baglanti_R_P2_A.RouteSpline",
+    [
+     -23321.2,
+     -29147.9,
+     0.0
+    ],
+    [
+     -88.1,
+     -47.3,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "P3_Gol_MakasciKulubesi",
+  "class": "SM_MakasciKulubesi_Blueprint_C",
+  "loc": [
+   -14917.0,
+   -40000.0,
+   150.0
+  ],
+  "yaw": 90.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "Halka20261123/03_Peronlar/P3_Gol",
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/SM_MakasciKulubesi/StaticMeshes/SM_MakasciKulubesi.SM_MakasciKulubesi",
+    "world": [
+     -14917.0,
+     -40000.0,
+     150.0
+    ],
+    "yaw": 90.0,
+    "bounds_center": [
+     -14931.0,
+     -40000.1,
+     339.7
+    ],
+    "bounds_ext": [
+     171.0,
+     199.9,
+     189.7
+    ]
+   }
+  ],
+  "nearest_rail": [
+   [
+    2049.7,
+    "Halka_M02.YanHatYolu",
+    [
+     -13116.8,
+     -39031.5,
+     0.0
+    ],
+    [
+     47.4,
+     -88.1,
+     0.0
+    ]
+   ],
+   [
+    5103.2,
+    "Baglanti_R_P3.RouteSpline",
+    [
+     -15927.0,
+     -45000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    13667.4,
+    "Baglanti_R_P2_A.RouteSpline",
+    [
+     -22712.0,
+     -28774.5,
+     0.0
+    ],
+    [
+     -82.1,
+     -57.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "P4_Dag_IstasyonSinyali",
+  "class": "SM_IstasyonSinyali_Blueprint_C",
+  "loc": [
+   55340.0,
+   -51510.0,
+   150.0
+  ],
+  "yaw": 90.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "Halka20261123/03_Peronlar/P4_Dag",
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/SM_IstasyonSinyali_S2/StaticMeshes/SM_IstasyonSinyali_S2.SM_IstasyonSinyali_S2",
+    "world": [
+     55340.0,
+     -51510.0,
+     150.0
+    ],
+    "yaw": 90.0,
+    "bounds_center": [
+     55337.5,
+     -51510.0,
+     319.3
+    ],
+    "bounds_ext": [
+     31.5,
+     36.2,
+     169.3
+    ]
+   }
+  ],
+  "nearest_rail": [
+   [
+    2708.9,
+    "Baglanti_R_P4.RouteSpline",
+    [
+     58000.0,
+     -52000.0,
+     0.0
+    ],
+    [
+     100.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    4276.9,
+    "Halka_M03.YanHatYolu",
+    [
+     53301.7,
+     -47753.0,
+     0.0
+    ],
+    [
+     87.9,
+     47.7,
+     0.0
+    ]
+   ],
+   [
+    35343.7,
+    "Baglanti_R_P3.RouteSpline",
+    [
+     20000.0,
+     -52000.0,
+     0.0
+    ],
+    [
+     100.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "P4_Dag_MakasciKulubesi",
+  "class": "SM_MakasciKulubesi_Blueprint_C",
+  "loc": [
+   51500.0,
+   -50990.0,
+   150.0
+  ],
+  "yaw": 180.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "Halka20261123/03_Peronlar/P4_Dag",
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/SM_MakasciKulubesi/StaticMeshes/SM_MakasciKulubesi.SM_MakasciKulubesi",
+    "world": [
+     51500.0,
+     -50990.0,
+     150.0
+    ],
+    "yaw": 180.0,
+    "bounds_center": [
+     51500.1,
+     -51004.0,
+     339.7
+    ],
+    "bounds_ext": [
+     199.9,
+     171.0,
+     189.7
+    ]
+   }
+  ],
+  "nearest_rail": [
+   [
+    2175.7,
+    "Halka_M03.YanHatYolu",
+    [
+     50688.2,
+     -48977.0,
+     0.0
+    ],
+    [
+     92.7,
+     37.4,
+     0.0
+    ]
+   ],
+   [
+    6579.7,
+    "Baglanti_R_P4.RouteSpline",
+    [
+     58000.0,
+     -52000.0,
+     0.0
+    ],
+    [
+     100.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    31516.5,
+    "Baglanti_R_P3.RouteSpline",
+    [
+     20000.0,
+     -52000.0,
+     0.0
+    ],
+    [
+     100.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "P5_Depo_IstasyonSinyali",
+  "class": "SM_IstasyonSinyali_Blueprint_C",
+  "loc": [
+   62490.0,
+   -12660.0,
+   150.0
+  ],
+  "yaw": -0.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "Halka20261123/03_Peronlar/P5_Depo",
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/SM_IstasyonSinyali_S2/StaticMeshes/SM_IstasyonSinyali_S2.SM_IstasyonSinyali_S2",
+    "world": [
+     62490.0,
+     -12660.0,
+     150.0
+    ],
+    "yaw": -0.0,
+    "bounds_center": [
+     62490.0,
+     -12657.5,
+     319.3
+    ],
+    "bounds_ext": [
+     36.2,
+     31.5,
+     169.3
+    ]
+   }
+  ],
+  "nearest_rail": [
+   [
+    7357.9,
+    "Baglanti_R_P4.RouteSpline",
+    [
+     62000.0,
+     -20000.0,
+     0.0
+    ],
+    [
+     0.0,
+     100.0,
+     0.0
+    ]
+   ],
+   [
+    10672.3,
+    "Halka_M04.YanHatYolu",
+    [
+     62000.0,
+     -2000.0,
+     0.0
+    ],
+    [
+     0.0,
+     100.0,
+     0.0
+    ]
+   ],
+   [
+    17347.6,
+    "Halka_M03.YanHatYolu",
+    [
+     62000.0,
+     -30000.0,
+     0.0
+    ],
+    [
+     0.0,
+     100.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "P5_Depo_MakasciKulubesi",
+  "class": "SM_MakasciKulubesi_Blueprint_C",
+  "loc": [
+   63010.0,
+   -16500.0,
+   150.0
+  ],
+  "yaw": 90.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "Halka20261123/03_Peronlar/P5_Depo",
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/SM_MakasciKulubesi/StaticMeshes/SM_MakasciKulubesi.SM_MakasciKulubesi",
+    "world": [
+     63010.0,
+     -16500.0,
+     150.0
+    ],
+    "yaw": 90.0,
+    "bounds_center": [
+     62996.0,
+     -16500.1,
+     339.7
+    ],
+    "bounds_ext": [
+     171.0,
+     199.9,
+     189.7
+    ]
+   }
+  ],
+  "nearest_rail": [
+   [
+    3645.9,
+    "Baglanti_R_P4.RouteSpline",
+    [
+     62000.0,
+     -20000.0,
+     0.0
+    ],
+    [
+     0.0,
+     100.0,
+     0.0
+    ]
+   ],
+   [
+    13538.6,
+    "Halka_M03.YanHatYolu",
+    [
+     62000.0,
+     -30000.0,
+     0.0
+    ],
+    [
+     0.0,
+     100.0,
+     0.0
+    ]
+   ],
+   [
+    14535.9,
+    "Halka_M04.YanHatYolu",
+    [
+     62000.0,
+     -2000.0,
+     0.0
+    ],
+    [
+     0.0,
+     100.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Halka_M02",
+  "class": "BP_Makas01_YanHat_C",
+  "loc": [
+   -15927.0,
+   -24000.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "Halka20261123/01_Makaslar",
+  "meshes": [],
+  "nearest_rail": [
+   [
+    3539.4,
+    "Baglanti_R_P2_A.RouteSpline",
+    [
+     -19382.9,
+     -23235.6,
+     0.0
+    ],
+    [
+     -21.6,
+     -97.6,
+     0.0
+    ]
+   ],
+   [
+    8000.0,
+    "Halka_M01.YanHatYolu",
+    [
+     -15927.0,
+     -16000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    21000.0,
+    "Baglanti_R_P3.RouteSpline",
+    [
+     -15927.0,
+     -45000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Halka_M01",
+  "class": "BP_Makas01_YanHat_C",
+  "loc": [
+   -19000.0,
+   -3000.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "Halka20261123/01_Makaslar",
+  "meshes": [],
+  "nearest_rail": [
+   [
+    5000.0,
+    "Baglanti_R_P2_B.RouteSpline",
+    [
+     -19000.0,
+     2000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    15500.0,
+    "Baglanti_R_P2_A.RouteSpline",
+    [
+     -19000.0,
+     -18500.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    17000.0,
+    "Halka_M05.YanHatYolu",
+    [
+     -19000.0,
+     14000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Halka_M03",
+  "class": "BP_Makas01_YanHat_C",
+  "loc": [
+   28000.0,
+   -52000.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "Halka20261123/01_Makaslar",
+  "meshes": [],
+  "nearest_rail": [
+   [
+    8000.0,
+    "Baglanti_R_P3.RouteSpline",
+    [
+     20000.0,
+     -52000.0,
+     0.0
+    ],
+    [
+     100.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    12000.0,
+    "Halka_M02.YanHatYolu",
+    [
+     16000.0,
+     -52000.0,
+     0.0
+    ],
+    [
+     100.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    30000.0,
+    "Baglanti_R_P4.RouteSpline",
+    [
+     58000.0,
+     -52000.0,
+     0.0
+    ],
+    [
+     100.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Halka_M04",
+  "class": "BP_Makas01_YanHat_C",
+  "loc": [
+   62000.0,
+   -2000.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "Halka20261123/01_Makaslar",
+  "meshes": [],
+  "nearest_rail": [
+   [
+    14000.0,
+    "Baglanti_R_M04.RouteSpline",
+    [
+     62000.0,
+     12000.0,
+     0.0
+    ],
+    [
+     0.0,
+     100.0,
+     0.0
+    ]
+   ],
+   [
+    18000.0,
+    "Baglanti_R_P4.RouteSpline",
+    [
+     62000.0,
+     -20000.0,
+     0.0
+    ],
+    [
+     0.0,
+     100.0,
+     0.0
+    ]
+   ],
+   [
+    28000.0,
+    "Halka_M03.YanHatYolu",
+    [
+     62000.0,
+     -30000.0,
+     0.0
+    ],
+    [
+     0.0,
+     100.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Halka_M05",
+  "class": "BP_Makas01_YanHat_C",
+  "loc": [
+   -10000.0,
+   23000.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "Halka20261123/01_Makaslar",
+  "meshes": [],
+  "nearest_rail": [
+   [
+    16895.1,
+    "Baglanti_R_P2_B.RouteSpline",
+    [
+     -22055.8,
+     11163.6,
+     0.0
+    ],
+    [
+     70.1,
+     -71.4,
+     0.0
+    ]
+   ],
+   [
+    20000.0,
+    "Baglanti_R_M04.RouteSpline",
+    [
+     10000.0,
+     23000.0,
+     0.0
+    ],
+    [
+     -100.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    20000.0,
+    "Baglanti_R_M05.RouteSpline",
+    [
+     -30000.0,
+     23000.0,
+     0.0
+    ],
+    [
+     -100.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "SM_SonMakas_Raybus_Blueprint",
+  "class": "SM_SonMakas_Raybus_Blueprint_C",
+  "loc": [
+   -19000.0,
+   9463.1,
+   -6.6
+  ],
+  "yaw": -90.0,
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "folder": "None",
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/SM_SonMakas_Raybus/StaticMeshes/SM_SonMakas_Raybus.SM_SonMakas_Raybus",
+    "world": [
+     -18998.0,
+     9460.7,
+     20.2
+    ],
+    "yaw": -90.0,
+    "bounds_center": [
+     -18998.0,
+     9460.7,
+     306.6
+    ],
+    "bounds_ext": [
+     220.0,
+     1191.0,
+     290.6
+    ]
+   }
+  ],
+  "nearest_rail": [
+   [
+    1485.2,
+    "Baglanti_R_P2_B.RouteSpline",
+    [
+     -20314.0,
+     8770.9,
+     0.0
+    ],
+    [
+     46.6,
+     -88.5,
+     0.0
+    ]
+   ],
+   [
+    4537.0,
+    "Halka_M05.YanHatYolu",
+    [
+     -19000.0,
+     14000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ],
+   [
+    12463.1,
+    "Halka_M01.YanHatYolu",
+    [
+     -19000.0,
+     -3000.0,
+     0.0
+    ],
+    [
+     0.0,
+     -100.0,
+     0.0
+    ]
+   ]
+  ]
+ }
+]

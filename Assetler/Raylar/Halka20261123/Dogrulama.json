@@ -1,0 +1,673 @@
+{
+  "map": "/Game/Maps/TrainStatiton_Halka",
+  "curves": [
+    {
+      "name": "M01",
+      "points": 33,
+      "max_position_error_cm": 0,
+      "length_cm": 13556.1103515625,
+      "components": [
+        "SceneComponent",
+        "BillboardComponent",
+        "SplineComponent",
+        "BoxComponent",
+        "TrackSwitchComponent",
+        "SplineInfo",
+        "TrainDetectionComponent"
+      ],
+      "branch_selected": true
+    },
+    {
+      "name": "M02",
+      "points": 33,
+      "max_position_error_cm": 1.8189894035458565e-12,
+      "length_cm": 49103.8359375,
+      "components": [
+        "SceneComponent",
+        "BillboardComponent",
+        "SplineComponent",
+        "BoxComponent",
+        "TrackSwitchComponent",
+        "SplineInfo",
+        "TrainDetectionComponent"
+      ],
+      "branch_selected": true
+    },
+    {
+      "name": "M03",
+      "points": 33,
+      "max_position_error_cm": 0,
+      "length_cm": 46983.13671875,
+      "components": [
+        "SceneComponent",
+        "BillboardComponent",
+        "SplineComponent",
+        "BoxComponent",
+        "TrackSwitchComponent",
+        "SplineInfo",
+        "TrainDetectionComponent"
+      ],
+      "branch_selected": true
+    },
+    {
+      "name": "K04",
+      "points": 33,
+      "max_position_error_cm": 4.547473508864641e-13,
+      "length_cm": 40867.43359375,
+      "components": [
+        "SceneComponent",
+        "BillboardComponent",
+        "SplineComponent",
+        "BoxComponent",
+        "TrackSwitchComponent",
+        "SplineInfo",
+        "TrainDetectionComponent"
+      ],
+      "branch_selected": true
+    },
+    {
+      "name": "K05",
+      "points": 33,
+      "max_position_error_cm": 0,
+      "length_cm": 14712.2763671875,
+      "components": [
+        "SceneComponent",
+        "BillboardComponent",
+        "SplineComponent",
+        "BoxComponent",
+        "TrackSwitchComponent",
+        "SplineInfo",
+        "TrainDetectionComponent"
+      ],
+      "branch_selected": true
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_Halka_M01_01",
+      "triangles": 14904,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M01_02",
+      "triangles": 21420,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L12_01",
+      "triangles": 25332,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M02_01",
+      "triangles": 10036,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M02_02",
+      "triangles": 21472,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M02_03",
+      "triangles": 22208,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M02_04",
+      "triangles": 22208,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M02_05",
+      "triangles": 22208,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M02_06",
+      "triangles": 22208,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M02_07",
+      "triangles": 22116,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L23_01",
+      "triangles": 19020,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L23_02",
+      "triangles": 18928,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M03_01",
+      "triangles": 9720,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M03_02",
+      "triangles": 21044,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M03_03",
+      "triangles": 24828,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M03_04",
+      "triangles": 24828,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M03_05",
+      "triangles": 24828,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_M03_06",
+      "triangles": 24828,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L34_01",
+      "triangles": 22208,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L34_02",
+      "triangles": 22208,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L34_03",
+      "triangles": 22116,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L34_04",
+      "triangles": 22208,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_K04_01",
+      "triangles": 21640,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_K04_02",
+      "triangles": 21548,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_K04_03",
+      "triangles": 21640,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_K04_04",
+      "triangles": 21640,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_K04_05",
+      "triangles": 21548,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_K04_06",
+      "triangles": 21640,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L45_01",
+      "triangles": 24828,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L45_02",
+      "triangles": 24828,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L45_03",
+      "triangles": 24828,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L45_04",
+      "triangles": 24828,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L45_05",
+      "triangles": 24828,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L45_06",
+      "triangles": 24828,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_K05_01",
+      "triangles": 23344,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_K05_02",
+      "triangles": 23252,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L51_01",
+      "triangles": 17948,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L51_02",
+      "triangles": 17948,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_L51_03",
+      "triangles": 17948,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_P2_01",
+      "triangles": 24508,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_P2_02",
+      "triangles": 24544,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_P3_01",
+      "triangles": 22108,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_P3_02",
+      "triangles": 22208,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_P3_03",
+      "triangles": 22116,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_P4_01",
+      "triangles": 23692,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_P4_02",
+      "triangles": 23620,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_P4_03",
+      "triangles": 23692,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    },
+    {
+      "name": "SM_Halka_P4_04",
+      "triangles": 23692,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    }
+  ],
+  "protected_files_unchanged": true,
+  "main_loop_connections": [
+    {
+      "from": "M01",
+      "to": "L12",
+      "gap_cm": 0.0,
+      "direction_dot": 1.0
+    },
+    {
+      "from": "L12",
+      "to": "M02",
+      "gap_cm": 0.0,
+      "direction_dot": 1.0
+    },
+    {
+      "from": "M02",
+      "to": "L23",
+      "gap_cm": 0.0,
+      "direction_dot": 1.0
+    },
+    {
+      "from": "L23",
+      "to": "M03",
+      "gap_cm": 0.0,
+      "direction_dot": 1.0
+    },
+    {
+      "from": "M03",
+      "to": "L34",
+      "gap_cm": 0.0,
+      "direction_dot": 1.0
+    },
+    {
+      "from": "L34",
+      "to": "K04",
+      "gap_cm": 0.0,
+      "direction_dot": 1.0
+    },
+    {
+      "from": "K04",
+      "to": "L45",
+      "gap_cm": 0.0,
+      "direction_dot": 1.0
+    },
+    {
+      "from": "L45",
+      "to": "K05",
+      "gap_cm": 0.0,
+      "direction_dot": 1.0
+    },
+    {
+      "from": "K05",
+      "to": "L51",
+      "gap_cm": 0.0,
+      "direction_dot": 1.0
+    },
+    {
+      "from": "L51",
+      "to": "M01",
+      "gap_cm": 0.0,
+      "direction_dot": 1.0
+    }
+  ],
+  "total_rail_length_m": 3437.227792826921
+}

@@ -1,0 +1,5 @@
+{"loc":[84914,-44518,280],"look":[85063,-42323,450],"out":"dag_guney_agiz_v2.png"}
+{"loc":[87787,-32884,280],"look":[87072,-34964,450],"out":"dag_kuzey_agiz_v2.png"}
+{"loc":[85620,-39015,280],"look":[85990,-37600,280],"out":"dag_tunel_ici_v2.png"}
+{"loc":[85150,-41700,250],"look":[85620,-39015,280],"out":"dag_tunel_ici_v2b.png"}
+{"restore":true}

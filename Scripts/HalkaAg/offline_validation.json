@@ -1,0 +1,136 @@
+{
+  "original_loop_geometry_preserved": true,
+  "open_route_ends": 0,
+  "unintended_centerline_crossings": 0,
+  "joins": [
+    {
+      "from": "M01",
+      "to": "L12",
+      "gap_cm": 1.4326360542327166e-08,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "L12",
+      "to": "M02",
+      "gap_cm": 2.7321220841258764e-09,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "M02",
+      "to": "L23",
+      "gap_cm": 2.148954081349075e-08,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "L23",
+      "to": "M03",
+      "gap_cm": 2.6047928258776665e-09,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "M03",
+      "to": "L34",
+      "gap_cm": 5.014226189814508e-08,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "L34",
+      "to": "K04",
+      "gap_cm": 2.2753283701604232e-09,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "L45",
+      "to": "K05",
+      "gap_cm": 8.185452315956354e-10,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "L51",
+      "to": "M01",
+      "gap_cm": 8.594724931754172e-10,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "P2",
+      "to": "R_P2",
+      "gap_cm": 9.38598532229662e-10,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "P3",
+      "to": "R_P3",
+      "gap_cm": 1.5061232261359692e-09,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "P4",
+      "to": "R_P4",
+      "gap_cm": 1.7971615307033062e-09,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "R_P2",
+      "to": "L51",
+      "gap_cm": 1.2924829206895083e-08,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "R_P3",
+      "to": "L23",
+      "gap_cm": 6.479240255430341e-09,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "R_P4",
+      "to": "L34",
+      "gap_cm": 1.6516423784196377e-09,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "S04",
+      "to": "R_M04",
+      "gap_cm": 1.8208083929494023e-09,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "R_M04",
+      "to": "L45",
+      "gap_cm": 3.067179932259023e-08,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "S05",
+      "to": "R_M05",
+      "gap_cm": 1.69893610291183e-09,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "R_M05",
+      "to": "R_P2",
+      "gap_cm": 7.776179700158536e-10,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "K04",
+      "to": "L45",
+      "gap_cm": 8.416827768087387e-08,
+      "tangent_dot": 1.0
+    },
+    {
+      "from": "K05",
+      "to": "L51",
+      "gap_cm": 3.0442606657743454e-08,
+      "tangent_dot": 1.0
+    }
+  ],
+  "switch_configurations_checked": 32,
+  "all_routes_return_to_M01": true,
+  "shared_west_connector_free_run_cm": 8000,
+  "TrainMover_unchanged": true,
+  "original_map_unchanged": true,
+  "generated_mesh_parts": 70,
+  "new_unique_rail_m": 4735.699404612753,
+  "editor_placement_pending": false,
+  "runtime_gameplay_tested": false
+}

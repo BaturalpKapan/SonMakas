@@ -1,0 +1,3133 @@
+{
+ "train_mesh": {
+  "path": "/Game/SM_SonMakas_Raybus/StaticMeshes/SM_SonMakas_Raybus.SM_SonMakas_Raybus",
+  "sockets": null,
+  "num_sections": 15,
+  "materials": [
+   "VagonYesili",
+   "Fildisi",
+   "Kiremit",
+   "EskitmePirinc",
+   "FircalanmisCelik",
+   "Cati",
+   "Grafit",
+   "D\u00f6kum",
+   "KabinCami",
+   "CamYansima",
+   "AcikCam",
+   "Fener",
+   "Stop",
+   "Tabela",
+   "SalonCami"
+  ]
+ },
+ "train_collision_profile": "BlockAll",
+ "vertical_profile_y9460": [
+  {
+   "x": -19300,
+   "hit": {
+    "loc": [
+     -19300.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -19275,
+   "hit": {
+    "loc": [
+     -19275.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -19250,
+   "hit": {
+    "loc": [
+     -19250.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -19225,
+   "hit": {
+    "loc": [
+     -19225.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -19200,
+   "hit": {
+    "loc": [
+     -19200.0,
+     9460.0,
+     527.3
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -19175,
+   "hit": {
+    "loc": [
+     -19175.0,
+     9460.0,
+     545.4
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -19150,
+   "hit": {
+    "loc": [
+     -19150.0,
+     9460.0,
+     554.8
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -19125,
+   "hit": {
+    "loc": [
+     -19125.0,
+     9460.0,
+     561.1
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -19100,
+   "hit": {
+    "loc": [
+     -19100.0,
+     9460.0,
+     565.7
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -19075,
+   "hit": {
+    "loc": [
+     -19075.0,
+     9460.0,
+     568.8
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -19050,
+   "hit": {
+    "loc": [
+     -19050.0,
+     9460.0,
+     571.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -19025,
+   "hit": {
+    "loc": [
+     -19025.0,
+     9460.0,
+     572.3
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -19000,
+   "hit": {
+    "loc": [
+     -19000.0,
+     9460.0,
+     572.8
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18975,
+   "hit": {
+    "loc": [
+     -18975.0,
+     9460.0,
+     572.4
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18950,
+   "hit": {
+    "loc": [
+     -18950.0,
+     9460.0,
+     571.3
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18925,
+   "hit": {
+    "loc": [
+     -18925.0,
+     9460.0,
+     569.3
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18900,
+   "hit": {
+    "loc": [
+     -18900.0,
+     9460.0,
+     566.2
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18875,
+   "hit": {
+    "loc": [
+     -18875.0,
+     9460.0,
+     562.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18850,
+   "hit": {
+    "loc": [
+     -18850.0,
+     9460.0,
+     556.1
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18825,
+   "hit": {
+    "loc": [
+     -18825.0,
+     9460.0,
+     547.3
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18800,
+   "hit": {
+    "loc": [
+     -18800.0,
+     9460.0,
+     531.6
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18775,
+   "hit": {
+    "loc": [
+     -18775.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -18750,
+   "hit": {
+    "loc": [
+     -18750.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -18725,
+   "hit": {
+    "loc": [
+     -18725.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -18700,
+   "hit": {
+    "loc": [
+     -18700.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -18675,
+   "hit": {
+    "loc": [
+     -18675.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -18650,
+   "hit": {
+    "loc": [
+     -18650.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -18625,
+   "hit": {
+    "loc": [
+     -18625.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -18600,
+   "hit": {
+    "loc": [
+     -18600.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -18575,
+   "hit": {
+    "loc": [
+     -18575.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -18550,
+   "hit": {
+    "loc": [
+     -18550.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_40"
+   }
+  },
+  {
+   "x": -18525,
+   "hit": {
+    "loc": [
+     -18525.0,
+     9460.0,
+     156.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18500,
+   "hit": {
+    "loc": [
+     -18500.0,
+     9460.0,
+     156.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18475,
+   "hit": {
+    "loc": [
+     -18475.0,
+     9460.0,
+     156.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18450,
+   "hit": {
+    "loc": [
+     -18450.0,
+     9460.0,
+     156.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18425,
+   "hit": {
+    "loc": [
+     -18425.0,
+     9460.0,
+     156.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18400,
+   "hit": {
+    "loc": [
+     -18400.0,
+     9460.0,
+     156.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18375,
+   "hit": {
+    "loc": [
+     -18375.0,
+     9460.0,
+     156.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18350,
+   "hit": {
+    "loc": [
+     -18350.0,
+     9460.0,
+     440.3
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18325,
+   "hit": {
+    "loc": [
+     -18325.0,
+     9460.0,
+     445.0
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18300,
+   "hit": {
+    "loc": [
+     -18300.0,
+     9460.0,
+     449.8
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18275,
+   "hit": {
+    "loc": [
+     -18275.0,
+     9460.0,
+     454.5
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18250,
+   "hit": {
+    "loc": [
+     -18250.0,
+     9460.0,
+     459.3
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18225,
+   "hit": {
+    "loc": [
+     -18225.0,
+     9460.0,
+     487.4
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18200,
+   "hit": {
+    "loc": [
+     -18200.0,
+     9460.0,
+     497.5
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18175,
+   "hit": {
+    "loc": [
+     -18175.0,
+     9460.0,
+     510.1
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18150,
+   "hit": {
+    "loc": [
+     -18150.0,
+     9460.0,
+     522.7
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18125,
+   "hit": {
+    "loc": [
+     -18125.0,
+     9460.0,
+     535.4
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18100,
+   "hit": {
+    "loc": [
+     -18100.0,
+     9460.0,
+     545.5
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18075,
+   "hit": {
+    "loc": [
+     -18075.0,
+     9460.0,
+     558.1
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18050,
+   "hit": {
+    "loc": [
+     -18050.0,
+     9460.0,
+     570.7
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18025,
+   "hit": {
+    "loc": [
+     -18025.0,
+     9460.0,
+     582.9
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -18000,
+   "hit": {
+    "loc": [
+     -18000.0,
+     9460.0,
+     602.7
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -17975,
+   "hit": {
+    "loc": [
+     -17975.0,
+     9460.0,
+     583.8
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -17950,
+   "hit": {
+    "loc": [
+     -17950.0,
+     9460.0,
+     570.8
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -17925,
+   "hit": {
+    "loc": [
+     -17925.0,
+     9460.0,
+     557.7
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -17900,
+   "hit": {
+    "loc": [
+     -17900.0,
+     9460.0,
+     545.3
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -17875,
+   "hit": {
+    "loc": [
+     -17875.0,
+     9460.0,
+     536.1
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -17850,
+   "hit": {
+    "loc": [
+     -17850.0,
+     9460.0,
+     523.0
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -17825,
+   "hit": {
+    "loc": [
+     -17825.0,
+     9460.0,
+     509.8
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -17800,
+   "hit": {
+    "loc": [
+     -17800.0,
+     9460.0,
+     497.3
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -17775,
+   "hit": {
+    "loc": [
+     -17775.0,
+     9460.0,
+     488.2
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "x": -17750,
+   "hit": {
+    "loc": [
+     -17750.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_41"
+   }
+  },
+  {
+   "x": -17725,
+   "hit": {
+    "loc": [
+     -17725.0,
+     9460.0,
+     0.0
+    ],
+    "actor": "Landscape2",
+    "comp": "LandscapeHeightfieldCollisionComponent_41"
+   }
+  }
+ ],
+ "side_traces": [
+  {
+   "y": 8700,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.6,
+     8700.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m6",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8700,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.6,
+     8700.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m6",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8700,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     8700.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m6",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8700,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18787.5,
+     8700.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8700,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18787.5,
+     8700.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8700,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18787.5,
+     8700.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8700,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18787.5,
+     8700.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8800,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.6,
+     8800.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m6",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8800,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.6,
+     8800.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m6",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8800,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     8800.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m6",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8800,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18791.0,
+     8800.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8800,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18791.0,
+     8800.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8800,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18791.0,
+     8800.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8800,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18791.0,
+     8800.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8900,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.6,
+     8900.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8900,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.6,
+     8900.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8900,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     8900.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8900,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18791.0,
+     8900.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8900,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18791.0,
+     8900.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8900,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18791.0,
+     8900.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8900,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18786.2,
+     8900.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9000,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.0,
+     9000.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9000,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.0,
+     9000.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9000,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     9000.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9000,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9000.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9000,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9000.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9000,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9000.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9000,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18786.2,
+     9000.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9100,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9100.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9100,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9100.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9100,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     9100.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9100,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9100.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9100,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9100.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9100,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9100.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9100,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18786.2,
+     9100.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9200,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9200.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9200,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9200.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9200,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     9200.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9200,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18342.3,
+     9200.0,
+     160.0
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9200,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18346.3,
+     9200.0,
+     200.0
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9200,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18346.3,
+     9200.0,
+     260.0
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9200,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18346.3,
+     9200.0,
+     320.0
+    ],
+    "actor": "SM_YolcuBinasi_UzunSacak",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9300,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9300.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9300,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9300.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9300,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     9300.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9300,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18786.8,
+     9300.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9300,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9300.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9300,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9300.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9300,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18786.2,
+     9300.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9400,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9400.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9400,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9400.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9400,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     9400.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9400,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18786.8,
+     9400.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9400,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9400.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9400,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9400.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9400,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18786.2,
+     9400.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9500,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9500.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9500,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9500.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9500,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     9500.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9500,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18786.8,
+     9500.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9500,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9500.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9500,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9500.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9500,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18786.2,
+     9500.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9600,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.0,
+     9600.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9600,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.0,
+     9600.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9600,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     9600.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9600,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18786.8,
+     9600.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9600,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9600.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9600,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9600.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9600,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18783.3,
+     9600.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9700,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9700.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9700,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9700.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9700,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     9700.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9700,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9700.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9700,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9700.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9700,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9700.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9700,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18786.2,
+     9700.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9800,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9800.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9800,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9800.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9800,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     9800.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9800,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9800.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9800,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9800.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9800,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9800.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9800,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18786.2,
+     9800.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9900,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9900.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9900,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.6,
+     9900.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9900,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     9900.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9900,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9900.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9900,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9900.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9900,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18791.0,
+     9900.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9900,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18787.3,
+     9900.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10000,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.6,
+     10000.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10000,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.6,
+     10000.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10000,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     10000.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m2",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10000,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18791.0,
+     10000.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10000,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18791.0,
+     10000.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10000,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18791.0,
+     10000.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10000,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18786.2,
+     10000.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10100,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.6,
+     10100.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m3",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10100,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.6,
+     10100.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m3",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10100,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     10100.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m3",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10100,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18791.0,
+     10100.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10100,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18791.0,
+     10100.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10100,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18791.0,
+     10100.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10100,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18791.0,
+     10100.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10200,
+   "z": 40,
+   "hit": {
+    "loc": [
+     -18545.0,
+     10200.0,
+     40.0
+    ],
+    "actor": "SM_Peron_6m3",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10200,
+   "z": 80,
+   "hit": {
+    "loc": [
+     -18545.0,
+     10200.0,
+     80.0
+    ],
+    "actor": "SM_Peron_6m3",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10200,
+   "z": 120,
+   "hit": {
+    "loc": [
+     -18545.2,
+     10200.0,
+     120.0
+    ],
+    "actor": "SM_Peron_6m3",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10200,
+   "z": 160,
+   "hit": {
+    "loc": [
+     -18787.6,
+     10200.0,
+     160.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10200,
+   "z": 200,
+   "hit": {
+    "loc": [
+     -18785.3,
+     10200.0,
+     200.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10200,
+   "z": 260,
+   "hit": {
+    "loc": [
+     -18787.6,
+     10200.0,
+     260.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10200,
+   "z": 320,
+   "hit": {
+    "loc": [
+     -18785.3,
+     10200.0,
+     320.0
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  }
+ ],
+ "train_floor": [
+  {
+   "y": 8600,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     8600.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     8600.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8650,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     8650.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     8650.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8700,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     8700.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     8700.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8750,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     8750.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     8750.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8800,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     8800.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     8800.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8850,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     8850.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     8850.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8900,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     8900.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     8900.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 8950,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     8950.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     8950.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9000,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9000.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9000.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9050,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9050.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9050.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9100,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9100.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9100.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9150,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9150.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9150.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9200,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9200.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9200.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9250,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9250.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9250.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9300,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9300.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9300.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9350,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9350.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9350.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9400,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9400.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9400.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9450,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9450.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9450.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9500,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9500.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9500.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9550,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9550.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9550.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9600,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9600.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9600.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9650,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9650.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9650.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9700,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9700.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9700.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9750,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9750.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9750.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9800,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9800.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9800.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9850,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9850.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9850.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9900,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9900.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9900.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 9950,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     9950.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     9950.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10000,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     10000.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     10000.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10050,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     10050.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     10050.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10100,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     10100.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     10100.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10150,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     10150.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     10150.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10200,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     10200.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     10200.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10250,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     10250.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     10250.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10300,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     10300.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     10300.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  },
+  {
+   "y": 10350,
+   "from_inside_down": {
+    "loc": [
+     -19000.0,
+     10350.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   },
+   "x_offset_down": {
+    "loc": [
+     -18900.0,
+     10350.0,
+     155.5
+    ],
+    "actor": "SM_SonMakas_Raybus_Blueprint",
+    "comp": "StaticMeshComponent0"
+   }
+  }
+ ],
+ "platform_groups": {
+  "S1_Peron(+Y)": {
+   "bbox_min": [
+    -18550.000000000004,
+    7670.0
+   ],
+   "bbox_max": [
+    -17749.999999999996,
+    12470.0
+   ],
+   "top_z": 156.0000000000001,
+   "length_cm": 4800.0,
+   "width_cm": 800.0000000000073,
+   "long_axis": "y",
+   "nearest_track_centerline": {
+    "dist_from_edge_cm": 1275.2,
+    "spline": "Baglanti_R_P2_B.RouteSpline",
+    "pt": [
+     -19825.2,
+     7701.7,
+     0.0
+    ]
+   },
+   "gap_to_train_side_cm(assuming half-width 146.7)": 1128.5
+  },
+  "S2_Peron(-Y)": {
+   "bbox_min": [
+    -18550.0,
+    -16870.0
+   ],
+   "bbox_max": [
+    -17750.0,
+    -12070.0
+   ],
+   "top_z": 156.0,
+   "length_cm": 4800.0,
+   "width_cm": 800.0,
+   "long_axis": "y",
+   "nearest_track_centerline": {
+    "dist_from_edge_cm": 1416.7,
+    "spline": "Halka_M01.YanHatYolu",
+    "pt": [
+     -16333.3,
+     -12079.9,
+     0.0
+    ]
+   },
+   "gap_to_train_side_cm(assuming half-width 146.7)": 1270.0
+  },
+  "P3_Gol": {
+   "bbox_min": [
+    -15477.0,
+    -43900.0
+   ],
+   "bbox_max": [
+    -14677.0,
+    -39100.0
+   ],
+   "top_z": 156.0,
+   "length_cm": 4800.0,
+   "width_cm": 800.0,
+   "long_axis": "y",
+   "nearest_track_centerline": {
+    "dist_from_edge_cm": 1598.2,
+    "spline": "Halka_M02.YanHatYolu",
+    "pt": [
+     -13078.8,
+     -39101.8,
+     0.0
+    ]
+   },
+   "gap_to_train_side_cm(assuming half-width 146.7)": 1451.5
+  },
+  "P4_Dag": {
+   "bbox_min": [
+    50600.0,
+    -51550.0
+   ],
+   "bbox_max": [
+    55400.0,
+    -50750.0
+   ],
+   "top_z": 156.0,
+   "length_cm": 4800.0,
+   "width_cm": 800.0,
+   "long_axis": "x",
+   "nearest_track_centerline": {
+    "dist_from_edge_cm": 1741.6,
+    "spline": "Halka_M03.YanHatYolu",
+    "pt": [
+     50610.2,
+     -49008.4,
+     0.0
+    ]
+   },
+   "gap_to_train_side_cm(assuming half-width 146.7)": 1594.9
+  },
+  "P5_Depo": {
+   "bbox_min": [
+    62450.0,
+    -17400.0
+   ],
+   "bbox_max": [
+    63250.0,
+    -12600.0
+   ],
+   "top_z": 156.0,
+   "length_cm": 4800.0,
+   "width_cm": 800.0,
+   "long_axis": "y",
+   "nearest_track_centerline": {
+    "dist_from_edge_cm": 78377.0,
+    "spline": "Halka_M01.YanHatYolu",
+    "pt": [
+     -15927.0,
+     -15993.9,
+     0.0
+    ]
+   },
+   "gap_to_train_side_cm(assuming half-width 146.7)": 78230.3
+  }
+ }
+}

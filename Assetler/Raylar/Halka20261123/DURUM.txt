@@ -1,0 +1,5 @@
+﻿TAMAMLANDI - 23 Kasim 2026
+Harita: /Game/Maps/TrainStatiton_Halka
+5 makas Blueprint ornegi, her birinde 33 nokta spline; 48 ray modeli; P3/P4/P5 peronlari; cevre rezervleri.
+Harita yeniden acildi; spline konumlari, tegetler, modeller ve malzemeler dogrulandi. Source ve orijinal harita SHA256 degismedi.
+PIE oynanis testi yapilmadi; QTE, yeni hedef sinyalleri ve gorev baglantilari sonraki asama.

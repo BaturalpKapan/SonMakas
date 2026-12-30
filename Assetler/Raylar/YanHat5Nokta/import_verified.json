@@ -1,0 +1,165 @@
+{
+  "blueprint": "/Game/Raylar/YanHat5Nokta/BP_YanHat5Nokta_Raylar.BP_YanHat5Nokta_Raylar",
+  "meshes": [
+    {
+      "name": "SM_YanHat5Nokta_01",
+      "bounds_match": true,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ],
+      "world_location": [
+        -15940.0,
+        -21530.0,
+        9.997434495900848e-05
+      ]
+    },
+    {
+      "name": "SM_YanHat5Nokta_02",
+      "bounds_match": true,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ],
+      "world_location": [
+        -15089.008405435627,
+        -26091.15262392089,
+        3.811388459635431
+      ]
+    },
+    {
+      "name": "SM_YanHat5Nokta_03",
+      "bounds_match": true,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ],
+      "world_location": [
+        -13200.971618569141,
+        -30341.811481121556,
+        4.535145132322917
+      ]
+    },
+    {
+      "name": "SM_YanHat5Nokta_04",
+      "bounds_match": true,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ],
+      "world_location": [
+        -10830.014287371232,
+        -34348.08329771811,
+        0.5015842821269842
+      ]
+    },
+    {
+      "name": "SM_YanHat5Nokta_05",
+      "bounds_match": true,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ],
+      "world_location": [
+        -8011.875115745217,
+        -38051.195646309985,
+        5.782973268984152
+      ]
+    },
+    {
+      "name": "SM_YanHat5Nokta_06",
+      "bounds_match": true,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ],
+      "world_location": [
+        -4847.112070494157,
+        -41466.66766529897,
+        14.841551157349187
+      ]
+    },
+    {
+      "name": "SM_YanHat5Nokta_07",
+      "bounds_match": true,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ],
+      "world_location": [
+        -1348.8190078122043,
+        -44535.18891419914,
+        36.06670897141679
+      ]
+    },
+    {
+      "name": "SM_YanHat5Nokta_08",
+      "bounds_match": true,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ],
+      "world_location": [
+        2622.1323633268803,
+        -46951.66730708025,
+        92.85872566104561
+      ]
+    },
+    {
+      "name": "SM_YanHat5Nokta_09",
+      "bounds_match": true,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ],
+      "world_location": [
+        6948.436986147535,
+        -48668.35647255462,
+        169.05745990660586
+      ]
+    },
+    {
+      "name": "SM_YanHat5Nokta_10",
+      "bounds_match": true,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ],
+      "world_location": [
+        11397.227623207003,
+        -50039.985648534304,
+        261.26002535680664
+      ]
+    }
+  ]
+}

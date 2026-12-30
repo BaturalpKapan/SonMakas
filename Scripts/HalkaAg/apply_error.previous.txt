@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:/Users/TR/Desktop/UnrealProjects/SonMakas/Scripts/HalkaAg/apply_map.py", line 99, in <module>
+    setprop(component(a,'TrainDetectionComponent'),['automatic_route','b_automatic_route','bAutomaticRoute'],False)
+  File "C:/Users/TR/Desktop/UnrealProjects/SonMakas/Scripts/HalkaAg/apply_map.py", line 17, in setprop
+    raise RuntimeError('Property missing: '+str(names)+' on '+c.get_name())
+RuntimeError: Property missing: ['automatic_route', 'b_automatic_route', 'bAutomaticRoute'] on TrainDetection

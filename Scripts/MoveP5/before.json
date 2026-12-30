@@ -1,0 +1,200 @@
+{
+ "track_x": 62000.0,
+ "actors": [
+  {
+   "label": "P5_Depo_Peron_01",
+   "cls": "StaticMeshActor",
+   "folder": "Halka20261123/03_Peronlar/P5_Depo",
+   "loc": [
+    61150.0,
+    -12900.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    -90.00000000000001,
+    0.0
+   ]
+  },
+  {
+   "label": "P5_Depo_Peron_02",
+   "cls": "StaticMeshActor",
+   "folder": "Halka20261123/03_Peronlar/P5_Depo",
+   "loc": [
+    61150.0,
+    -13500.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    -90.00000000000001,
+    0.0
+   ]
+  },
+  {
+   "label": "P5_Depo_Peron_03",
+   "cls": "StaticMeshActor",
+   "folder": "Halka20261123/03_Peronlar/P5_Depo",
+   "loc": [
+    61150.0,
+    -14100.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    -90.00000000000001,
+    0.0
+   ]
+  },
+  {
+   "label": "P5_Depo_Peron_04",
+   "cls": "StaticMeshActor",
+   "folder": "Halka20261123/03_Peronlar/P5_Depo",
+   "loc": [
+    61150.0,
+    -14700.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    -90.00000000000001,
+    0.0
+   ]
+  },
+  {
+   "label": "P5_Depo_Peron_05",
+   "cls": "StaticMeshActor",
+   "folder": "Halka20261123/03_Peronlar/P5_Depo",
+   "loc": [
+    61150.0,
+    -15300.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    -90.00000000000001,
+    0.0
+   ]
+  },
+  {
+   "label": "P5_Depo_Peron_06",
+   "cls": "StaticMeshActor",
+   "folder": "Halka20261123/03_Peronlar/P5_Depo",
+   "loc": [
+    61150.0,
+    -15900.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    -90.00000000000001,
+    0.0
+   ]
+  },
+  {
+   "label": "P5_Depo_Peron_07",
+   "cls": "StaticMeshActor",
+   "folder": "Halka20261123/03_Peronlar/P5_Depo",
+   "loc": [
+    61150.0,
+    -16500.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    -90.00000000000001,
+    0.0
+   ]
+  },
+  {
+   "label": "P5_Depo_Peron_08",
+   "cls": "StaticMeshActor",
+   "folder": "Halka20261123/03_Peronlar/P5_Depo",
+   "loc": [
+    61150.0,
+    -17100.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    -90.00000000000001,
+    0.0
+   ]
+  },
+  {
+   "label": "P5_Depo_YolcuBinasi_01",
+   "cls": "StaticMeshActor",
+   "folder": "Halka20261123/03_Peronlar/P5_Depo",
+   "loc": [
+    61000.0,
+    -15480.0,
+    156.487584
+   ],
+   "rot": [
+    0.0,
+    -90.00000000000001,
+    0.0
+   ]
+  },
+  {
+   "label": "P5_Depo_YolcuBinasi_02",
+   "cls": "StaticMeshActor",
+   "folder": "Halka20261123/03_Peronlar/P5_Depo",
+   "loc": [
+    61000.0,
+    -14560.0,
+    156.487584
+   ],
+   "rot": [
+    0.0,
+    -90.00000000000001,
+    0.0
+   ]
+  },
+  {
+   "label": "P5_Depo_IstasyonSinyali",
+   "cls": "SM_IstasyonSinyali_Blueprint_C",
+   "folder": "Halka20261123/03_Peronlar/P5_Depo",
+   "loc": [
+    61510.0,
+    -12660.0,
+    150.0
+   ],
+   "rot": [
+    8.370964037500597e-15,
+    180.0,
+    1.1954974736669197e-14
+   ]
+  },
+  {
+   "label": "P5_Depo_MakasciKulubesi",
+   "cls": "SM_MakasciKulubesi_Blueprint_C",
+   "folder": "Halka20261123/03_Peronlar/P5_Depo",
+   "loc": [
+    60990.0,
+    -16500.0,
+    150.0
+   ],
+   "rot": [
+    1.272221887435805e-14,
+    -90.00000000000001,
+    -0.0
+   ]
+  },
+  {
+   "label": "P5_Depo_OyuncuVarisNoktasi",
+   "cls": "TargetPoint",
+   "folder": "Halka20261123/03_Peronlar/P5_Depo",
+   "loc": [
+    61300.0,
+    -16460.0,
+    156.4876030517553
+   ],
+   "rot": [
+    2.5444437748716082e-14,
+    89.99999999999999,
+    2.544443774871609e-14
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1521 @@
+{
+ "/Game/UI/WBP_TrackSwitchQTE": {
+  "Decor_TimerPanel": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.013,
+    0.0242,
+    0.0307,
+    1.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 9.0,
+   "outline": [
+    0.0782,
+    0.1022,
+    0.0953,
+    1.0
+   ],
+   "ow": 1.0,
+   "slot": [
+    0.5,
+    1.0,
+    332.0,
+    -372.0,
+    160.0,
+    70.0
+   ]
+  },
+  "Label_Title": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "Bir yol seç!",
+   "size": 29.0,
+   "face": "Bold",
+   "ls": 0,
+   "color": [
+    0.8879,
+    0.8469,
+    0.7605,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025549EC88A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.5,
+    1.0,
+    -476.0,
+    -347.0,
+    650.0,
+    48.0
+   ]
+  },
+  "Label_Station": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "SON MAKAS  /  SEVK KONTROLÜ",
+   "size": 11.0,
+   "face": "Bold",
+   "ls": 120,
+   "color": [
+    0.5841,
+    0.402,
+    0.1812,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025549EC58A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.5,
+    1.0,
+    -474.0,
+    -371.0,
+    650.0,
+    22.0
+   ]
+  },
+  "Decor_HeaderAccent": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.7835,
+    0.4851,
+    0.1529,
+    1.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 2.0,
+   "outline": [
+    0.7835,
+    0.4851,
+    0.1529,
+    1.0
+   ],
+   "ow": 0.0,
+   "slot": [
+    0.5,
+    1.0,
+    -492.0,
+    -368.0,
+    4.0,
+    45.0
+   ]
+  },
+  "Decor_Panel": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0056,
+    0.0123,
+    0.0176,
+    0.97
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 16.0,
+   "outline": [
+    0.0865,
+    0.117,
+    0.1119,
+    1.0
+   ],
+   "ow": 1.0,
+   "slot": [
+    0.5,
+    1.0,
+    -520.0,
+    -390.0,
+    1040.0,
+    346.0
+   ]
+  },
+  "Decor_PanelShadow": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.35
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 20.0,
+   "outline": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "ow": 0.0,
+   "slot": [
+    0.5,
+    1.0,
+    -525.0,
+    -382.0,
+    1050.0,
+    354.0
+   ]
+  },
+  "RemainingTime": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.VISIBLE: 0>",
+   "text": "4,0",
+   "size": 29.0,
+   "face": "Bold",
+   "ls": 0,
+   "color": [
+    0.8963,
+    0.5972,
+    0.2462,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025549EC5EA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.5,
+    1.0,
+    346.0,
+    -346.0,
+    84.0,
+    40.0
+   ]
+  },
+  "RemainingTimeouts": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "Kalan hata hakkı: 3",
+   "size": 13.0,
+   "face": "Bold",
+   "ls": 0,
+   "color": [
+    0.8963,
+    0.5972,
+    0.2462,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025549EC64A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.5,
+    1.0,
+    80.0,
+    -91.0,
+    220.0,
+    26.0
+   ]
+  },
+  "Label_Signature": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "GECE VARDİYASI",
+   "size": 9.0,
+   "face": "Bold",
+   "ls": 120,
+   "color": [
+    0.2423,
+    0.3185,
+    0.2918,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025549EC6AA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.5,
+    1.0,
+    317.0,
+    -87.0,
+    180.0,
+    20.0
+   ]
+  },
+  "Label_Hint": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "Devam etmek istediğin hattı seç.",
+   "size": 13.0,
+   "face": "Regular",
+   "ls": 0,
+   "color": [
+    0.4508,
+    0.521,
+    0.5029,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025549EC70A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.5,
+    1.0,
+    -492.0,
+    -91.0,
+    540.0,
+    26.0
+   ]
+  },
+  "Decor_Btn_Ayrim_branch": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.2747,
+    0.5711,
+    0.5029,
+    1.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.2747,
+    0.5711,
+    0.5029,
+    1.0
+   ],
+   "ow": 0.0,
+   "slot": [
+    0.5,
+    1.0,
+    443.0,
+    -250.0,
+    2.0,
+    16.0
+   ]
+  },
+  "Decor_Btn_Ayrim_rail": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.2747,
+    0.5711,
+    0.5029,
+    1.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.2747,
+    0.5711,
+    0.5029,
+    1.0
+   ],
+   "ow": 0.0,
+   "slot": [
+    0.5,
+    1.0,
+    437.0,
+    -250.0,
+    2.0,
+    22.0
+   ]
+  },
+  "Label_Btn_Ayrim": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "YAN HAT",
+   "size": 12.0,
+   "face": "Bold",
+   "ls": 110,
+   "color": [
+    0.2747,
+    0.5711,
+    0.5029,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025549EC10A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.5,
+    1.0,
+    36.0,
+    -250.0,
+    360.0,
+    22.0
+   ]
+  },
+  "Decor_Btn_DuzYol_rail2": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.7157,
+    0.5395,
+    0.2664,
+    1.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.7157,
+    0.5395,
+    0.2664,
+    1.0
+   ],
+   "ow": 0.0,
+   "slot": [
+    0.5,
+    1.0,
+    -57.0,
+    -250.0,
+    2.0,
+    22.0
+   ]
+  },
+  "Decor_Btn_DuzYol_rail": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.7157,
+    0.5395,
+    0.2664,
+    1.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.7157,
+    0.5395,
+    0.2664,
+    1.0
+   ],
+   "ow": 0.0,
+   "slot": [
+    0.5,
+    1.0,
+    -65.0,
+    -250.0,
+    2.0,
+    22.0
+   ]
+  },
+  "Label_Btn_DuzYol": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "DÜZ HAT",
+   "size": 12.0,
+   "face": "Bold",
+   "ls": 110,
+   "color": [
+    0.7157,
+    0.5395,
+    0.2664,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025549EC16A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.5,
+    1.0,
+    -466.0,
+    -250.0,
+    360.0,
+    22.0
+   ]
+  },
+  "Decor_Separator": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0343,
+    0.0561,
+    0.0685,
+    1.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.0343,
+    0.0561,
+    0.0685,
+    1.0
+   ],
+   "ow": 0.0,
+   "slot": [
+    0.5,
+    1.0,
+    -492.0,
+    -288.0,
+    984.0,
+    1.0
+   ]
+  },
+  "Label_Seconds": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "sn",
+   "size": 13.0,
+   "face": "Regular",
+   "ls": 0,
+   "color": [
+    0.4564,
+    0.5271,
+    0.5029,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025549EC1CA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.5,
+    1.0,
+    438.0,
+    -332.0,
+    36.0,
+    22.0
+   ]
+  },
+  "Label_Timer": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "KALAN SÜRE",
+   "size": 10.0,
+   "face": "Bold",
+   "ls": 90,
+   "color": [
+    0.4179,
+    0.4851,
+    0.4621,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025549EC22A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.5,
+    1.0,
+    348.0,
+    -364.0,
+    130.0,
+    18.0
+   ]
+  },
+  "RemainingTimeProgressBar": {
+   "class": "ProgressBar",
+   "vis": "<SlateVisibility.VISIBLE: 0>",
+   "slot": [
+    0.5,
+    1.0,
+    -492.0,
+    -114.0,
+    984.0,
+    6.0
+   ]
+  },
+  "Txt_DuzYol": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.VISIBLE: 0>",
+   "text": "P2 — İstasyon Peronu",
+   "size": 21.0,
+   "face": "Medium",
+   "ls": 0,
+   "color": [
+    0.8963,
+    0.8632,
+    0.7913,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x00000255516B16A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0
+  },
+  "Txt_Ayrim": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.VISIBLE: 0>",
+   "text": "P3 / P4 / P5 — Halka Hattı",
+   "size": 21.0,
+   "face": "Medium",
+   "ls": 0,
+   "color": [
+    0.8963,
+    0.8632,
+    0.7913,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x00000255516B4CA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0
+  },
+  "CanvasPanel_130": {
+   "class": "CanvasPanel",
+   "vis": "<SlateVisibility.SELF_HIT_TEST_INVISIBLE: 4>"
+  },
+  "Btn_DuzYol": {
+   "class": "Button",
+   "vis": "<SlateVisibility.VISIBLE: 0>",
+   "slot": [
+    0.5,
+    1.0,
+    -492.0,
+    -268.0,
+    482.0,
+    132.0
+   ]
+  },
+  "Btn_Ayrim": {
+   "class": "Button",
+   "vis": "<SlateVisibility.VISIBLE: 0>",
+   "slot": [
+    0.5,
+    1.0,
+    10.0,
+    -268.0,
+    482.0,
+    132.0
+   ]
+  }
+ },
+ "/Game/UI/WBP_Kovuldun": {
+  "Txt_Reason": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "Uyarı sınırı aşıldı. Makas kontrolü zamanında yapılmadı.",
+   "size": 21.0,
+   "face": "Medium",
+   "ls": 0,
+   "color": [
+    0.8963,
+    0.8632,
+    0.7913,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x00000255516BF4A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.0,
+    0.0,
+    28.0,
+    152.0,
+    824.0,
+    62.0
+   ]
+  },
+  "Decor_Separator": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.075,
+    0.018,
+    0.016,
+    1.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.075,
+    0.018,
+    0.016,
+    1.0
+   ],
+   "ow": 0.0,
+   "slot": [
+    0.0,
+    0.0,
+    28.0,
+    132.0,
+    824.0,
+    1.0
+   ]
+  },
+  "Txt_Uyari": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "3 / 3",
+   "size": 29.0,
+   "face": "Bold",
+   "ls": 0,
+   "color": [
+    0.578,
+    0.0052,
+    0.0273,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x00000255516BFAA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.0,
+    0.0,
+    708.0,
+    50.0,
+    136.0,
+    40.0
+   ]
+  },
+  "Label_Uyari": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "UYARI SINIRI",
+   "size": 10.0,
+   "face": "Bold",
+   "ls": 90,
+   "color": [
+    0.4508,
+    0.46,
+    0.45,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x00000255516BD6A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.0,
+    0.0,
+    708.0,
+    32.0,
+    136.0,
+    18.0
+   ]
+  },
+  "Decor_UyariPanel": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.03,
+    0.01,
+    0.01,
+    1.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 9.0,
+   "outline": [
+    0.11,
+    0.025,
+    0.022,
+    1.0
+   ],
+   "ow": 1.0,
+   "slot": [
+    0.0,
+    0.0,
+    692.0,
+    24.0,
+    160.0,
+    70.0
+   ]
+  },
+  "Txt_Title": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "KOVULDUN",
+   "size": 58.0,
+   "face": "Bold",
+   "ls": 60,
+   "color": [
+    0.578,
+    0.0052,
+    0.0273,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x00000255516BEEA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.0,
+    0.0,
+    44.0,
+    38.0,
+    600.0,
+    78.0
+   ]
+  },
+  "Label_Station": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "GECE VARDİYASI  /  AMİR'DEN TEBLİGAT",
+   "size": 11.0,
+   "face": "Bold",
+   "ls": 120,
+   "color": [
+    0.42,
+    0.045,
+    0.035,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x00000255516BD0A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.0,
+    0.0,
+    46.0,
+    19.0,
+    600.0,
+    22.0
+   ]
+  },
+  "Decor_HeaderAccent": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.578,
+    0.0052,
+    0.0273,
+    1.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 2.0,
+   "outline": [
+    0.578,
+    0.0052,
+    0.0273,
+    1.0
+   ],
+   "ow": 0.0,
+   "slot": [
+    0.0,
+    0.0,
+    28.0,
+    22.0,
+    4.0,
+    45.0
+   ]
+  },
+  "Label_Signature": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "GECE VARDİYASI",
+   "size": 9.0,
+   "face": "Bold",
+   "ls": 120,
+   "color": [
+    0.3,
+    0.085,
+    0.075,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025548E8CAA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.0,
+    0.0,
+    677.0,
+    240.0,
+    180.0,
+    20.0
+   ]
+  },
+  "Label_Hint": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "text": "Vardiyan sona erdi. Kulübenin anahtarını teslim et.",
+   "size": 13.0,
+   "face": "Regular",
+   "ls": 0,
+   "color": [
+    0.4508,
+    0.46,
+    0.45,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025548E8C4A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0,
+   "slot": [
+    0.0,
+    0.0,
+    28.0,
+    236.0,
+    600.0,
+    26.0
+   ]
+  },
+  "Decor_TimeTrack": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.045,
+    0.014,
+    0.012,
+    1.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 3.0,
+   "outline": [
+    0.045,
+    0.014,
+    0.012,
+    1.0
+   ],
+   "ow": 0.0,
+   "slot": [
+    0.0,
+    0.0,
+    28.0,
+    214.0,
+    824.0,
+    6.0
+   ]
+  },
+  "Decor_Panel": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0075,
+    0.0035,
+    0.0035,
+    0.97
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 16.0,
+   "outline": [
+    0.16,
+    0.022,
+    0.02,
+    1.0
+   ],
+   "ow": 1.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    880.0,
+    282.0
+   ]
+  },
+  "Decor_PanelShadow": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.35
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 20.0,
+   "outline": [
+    0.0,
+    0.0,
+    0.0,
+    0.35
+   ],
+   "ow": 0.0,
+   "slot": [
+    0.0,
+    0.0,
+    -5.0,
+    8.0,
+    890.0,
+    282.0
+   ]
+  },
+  "Decor_Vignette_08": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 112.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_07": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 98.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_06": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 84.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_05": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 70.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_04": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 56.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_03": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 42.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_02": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 28.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Img_Fade": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "ow": 0.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_01": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 14.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_16": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 224.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_15": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 210.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_14": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 196.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_13": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 182.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_12": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 168.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_11": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 154.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_10": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 140.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Decor_Vignette_09": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.3,
+    0.0,
+    0.012,
+    0.022
+   ],
+   "ow": 126.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Img_Overlay": {
+   "class": "Image",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "tint": [
+    0.0,
+    0.0,
+    0.0,
+    0.75
+   ],
+   "draw": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+   "radius": 0.0,
+   "outline": [
+    0.0,
+    0.0,
+    0.0,
+    0.75
+   ],
+   "ow": 0.0,
+   "slot": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Grp_Panel": {
+   "class": "CanvasPanel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+   "slot": [
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    880.0,
+    282.0
+   ]
+  },
+  "Ekran": {
+   "class": "CanvasPanel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  }
+ },
+ "/Game/UI/WBP_PeronGecis": {
+  "GecisMetni": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.VISIBLE: 0>",
+   "text": "Diğer perona geç",
+   "size": 15.0,
+   "face": "Regular",
+   "ls": 18,
+   "color": [
+    0.8469,
+    0.7379,
+    0.5711,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025549C7D0A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0
+  },
+  "TusMetni": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.VISIBLE: 0>",
+   "text": "E",
+   "size": 13.0,
+   "face": "Bold",
+   "ls": 15,
+   "color": [
+    0.7758,
+    0.5776,
+    0.305,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025549C7BEA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0
+  },
+  "Satir": {
+   "class": "HorizontalBox",
+   "vis": "<SlateVisibility.SELF_HIT_TEST_INVISIBLE: 4>"
+  },
+  "Ekran": {
+   "class": "CanvasPanel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "SolPercin": {
+   "class": "SizeBox",
+   "vis": "<SlateVisibility.SELF_HIT_TEST_INVISIBLE: 4>"
+  },
+  "SagPercin": {
+   "class": "SizeBox",
+   "vis": "<SlateVisibility.SELF_HIT_TEST_INVISIBLE: 4>"
+  },
+  "TusCercevesi": {
+   "class": "Border",
+   "vis": "<SlateVisibility.VISIBLE: 0>"
+  },
+  "Tabela": {
+   "class": "Border",
+   "vis": "<SlateVisibility.VISIBLE: 0>",
+   "slot": [
+    0.5,
+    1.0,
+    0.0,
+    -52.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SolPercinBasi": {
+   "class": "Border",
+   "vis": "<SlateVisibility.VISIBLE: 0>"
+  },
+  "SagPercinBasi": {
+   "class": "Border",
+   "vis": "<SlateVisibility.VISIBLE: 0>"
+  }
+ },
+ "/Game/UI/WBP_IlkSeferTamamlandi": {
+  "GecisMetni": {
+   "class": "TextBlock",
+   "vis": "<SlateVisibility.VISIBLE: 0>",
+   "text": "İlk sefer tamamlandı",
+   "size": 20.0,
+   "face": "Bold",
+   "ls": 18,
+   "color": [
+    0.8469,
+    0.7379,
+    0.5711,
+    1.0
+   ],
+   "shadow": "<Struct 'LinearColor' (0x0000025549B36AA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+   "outline_size": 0
+  },
+  "Satir": {
+   "class": "HorizontalBox",
+   "vis": "<SlateVisibility.SELF_HIT_TEST_INVISIBLE: 4>"
+  },
+  "Ekran": {
+   "class": "CanvasPanel",
+   "vis": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>"
+  },
+  "SolPercin": {
+   "class": "SizeBox",
+   "vis": "<SlateVisibility.SELF_HIT_TEST_INVISIBLE: 4>"
+  },
+  "SagPercin": {
+   "class": "SizeBox",
+   "vis": "<SlateVisibility.SELF_HIT_TEST_INVISIBLE: 4>"
+  },
+  "Tabela": {
+   "class": "Border",
+   "vis": "<SlateVisibility.VISIBLE: 0>",
+   "slot": [
+    0.5,
+    0.0,
+    0.0,
+    52.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SolPercinBasi": {
+   "class": "Border",
+   "vis": "<SlateVisibility.VISIBLE: 0>"
+  },
+  "SagPercinBasi": {
+   "class": "Border",
+   "vis": "<SlateVisibility.VISIBLE: 0>"
+  }
+ }
+}

@@ -1,0 +1,1536 @@
+[
+{
+"label": "Landscape",
+"cls": "Landscape",
+"folder": "None",
+"o": [
+370.0,
+-50412.02786904956,
+-753.125
+],
+"e": [
+25200.0,
+25200.0,
+853.125
+],
+"comps": {
+"LandscapeComponent": 64,
+"LandscapeHeightfieldCollisionComponent": 64
+}
+},
+{
+"label": "SM_SkySphere",
+"cls": "StaticMeshActor",
+"folder": "None",
+"o": [
+25580.0,
+-24810.0,
+0.0
+],
+"e": [
+114544.63743972778,
+114544.63743972778,
+114544.63743972778
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "Landscape2",
+"cls": "Landscape",
+"folder": "None",
+"o": [
+370.0,
+-10.0,
+0.0
+],
+"e": [
+25200.0,
+25200.0,
+100.0
+],
+"comps": {
+"LandscapeComponent": 64,
+"LandscapeHeightfieldCollisionComponent": 64
+}
+},
+{
+"label": "Landscape3",
+"cls": "Landscape",
+"folder": "None",
+"o": [
+50770.0,
+-50405.863612,
+3108.59375
+],
+"e": [
+25200.0,
+25200.0,
+3551.5625
+],
+"comps": {
+"LandscapeComponent": 64,
+"LandscapeHeightfieldCollisionComponent": 64,
+"GrassInstancedStaticMeshComponent": 24
+}
+},
+{
+"label": "Landscape4",
+"cls": "Landscape",
+"folder": "None",
+"o": [
+50770.0,
+-10.0,
+0.0
+],
+"e": [
+25200.0,
+25200.0,
+100.0
+],
+"comps": {
+"LandscapeComponent": 64,
+"LandscapeHeightfieldCollisionComponent": 64
+}
+},
+{
+"label": "SM_Halka_L23_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L23",
+"o": [
+25000.0,
+-52000.0,
+11.66249942779541
+],
+"e": [
+3000.0,
+187.5,
+11.66249942779541
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Halka_M03_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M03",
+"o": [
+33581.487548828125,
+-51915.98501586914,
+17.624999046325684
+],
+"e": [
+2253.249267578125,
+185.0391845703125,
+5.699999809265137
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Halka_M03_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M03",
+"o": [
+39723.77811837619,
+-51386.11711727648,
+11.66249942779541
+],
+"e": [
+3902.2160980701447,
+591.5271530151367,
+11.66249942779541
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Halka_M03_03",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M03",
+"o": [
+47370.09894851383,
+-49897.10683233802,
+11.66249942779541
+],
+"e": [
+3789.107970237732,
+1256.6476745605469,
+11.66249942779541
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Halka_M03_04",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M03",
+"o": [
+54402.952226315036,
+-46706.357638606714,
+11.66249942779541
+],
+"e": [
+3342.2993507385254,
+2259.1325073242188,
+11.66249942779541
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Halka_M03_05",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M03",
+"o": [
+59524.6632537056,
+-41213.748119219315,
+11.66249942779541
+],
+"e": [
+2009.963924407959,
+3458.989814758301,
+11.66249942779541
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Halka_M03_06",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M03",
+"o": [
+61685.149201917,
+-33906.67356421105,
+11.66249942779541
+],
+"e": [
+502.35072326660156,
+3906.673776626587,
+11.66249942779541
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Halka_L34_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L34",
+"o": [
+62000.0,
+-26500.0,
+11.66249942779541
+],
+"e": [
+187.5,
+3500.0,
+11.66249942779541
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Halka_P4_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/P4",
+"o": [
+31750.0,
+-51937.41456604004,
+11.66249942779541
+],
+"e": [
+3750.0,
+250.08543395996094,
+11.66249942779541
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Halka_P4_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/P4",
+"o": [
+39250.00000178814,
+-51793.32730102539,
+11.66249942779541
+],
+"e": [
+3753.7499982118607,
+394.1726989746094,
+11.66249942779541
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Halka_P4_03",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/P4",
+"o": [
+46750.0,
+-52000.0,
+11.66249942779541
+],
+"e": [
+3750.0,
+187.5,
+11.66249942779541
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Halka_P4_04",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/P4",
+"o": [
+54250.0,
+-52000.0,
+11.66249942779541
+],
+"e": [
+3750.0,
+187.5,
+11.66249942779541
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "REZERV_Dis_Dag_Sirti",
+"cls": "TargetPoint",
+"folder": "Halka20261123/04_Cevre_Rezervleri",
+"o": [
+73000.0,
+-41000.0,
+0.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1,
+"ArrowComponent": 1
+}
+},
+{
+"label": "Baglanti_R_P4",
+"cls": "TrackSplineConnector",
+"folder": "HalkaAg20261123/01_Otomatik_Baglantilar",
+"o": [
+71225.0,
+-36760.12804701992,
+250.0
+],
+"e": [
+16775.0,
+16760.12804701992,
+300.0
+],
+"comps": {
+"SplineComponent": 1,
+"BoxComponent": 1
+}
+},
+{
+"label": "SM_Ag_R_P4_01",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+61863.502685546875,
+-52188.21401977539,
+7.89304256439209
+],
+"e": [
+3864.262451171875,
+382.5599670410156,
+16.090679168701172
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Ag_R_P4_02",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+69502.00750444469,
+-52837.73884662409,
+7.876131534576416
+],
+"e": [
+3835.011474609375,
+643.20068359375,
+16.16421127319336
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Ag_R_P4_03",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+77178.04398661325,
+-53295.76568339702,
+8.028621673583984
+],
+"e": [
+3868.8115234375,
+418.93792724609375,
+16.226184844970703
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Ag_R_P4_04",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+83043.04408314428,
+-50201.720855009204,
+7.898918628692627
+],
+"e": [
+2106.85888671875,
+3034.072265625,
+16.11210060119629
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Ag_R_P4_05",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+85222.12026165007,
+-43318.20018930131,
+8.080087661743164
+],
+"e": [
+457.8145751953125,
+3866.876953125,
+16.290485382080078
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Ag_R_P4_06",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+86636.2707136769,
+-35856.13034547892,
+8.040230751037598
+],
+"e": [
+1323.38671875,
+3693.093505859375,
+16.250850677490234
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Ag_R_P4_07",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+87808.67697454471,
+-28328.887802256257,
+7.9673895835876465
+],
+"e": [
+385.67596435546875,
+3875.308349609375,
+16.177631378173828
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Ag_R_P4_10",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+69520.24500433051,
+-25018.886680264604,
+7.930914878845215
+],
+"e": [
+3811.5361328125,
+766.7907104492188,
+16.142845153808594
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "SM_Ag_R_P4_11",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+63766.83071567974,
+-22879.25152101063,
+7.590689182281494
+],
+"e": [
+1962.8209228515625,
+2879.88037109375,
+15.801218032836914
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "Ag_Zemin_0_-2",
+"cls": "Landscape",
+"folder": "HalkaAg20261123/03_Zemin",
+"o": [
+370.0,
+-100810.0,
+0.0
+],
+"e": [
+25200.0,
+25200.0,
+100.0
+],
+"comps": {
+"LandscapeComponent": 64,
+"LandscapeHeightfieldCollisionComponent": 64
+}
+},
+{
+"label": "Ag_Zemin_2_-1",
+"cls": "Landscape",
+"folder": "HalkaAg20261123/03_Zemin",
+"o": [
+101170.0,
+-50410.0,
+2491.015625
+],
+"e": [
+25200.0,
+25200.0,
+2591.015625
+],
+"comps": {
+"LandscapeComponent": 64,
+"LandscapeHeightfieldCollisionComponent": 64
+}
+},
+{
+"label": "Ag_Zemin_2_0",
+"cls": "Landscape",
+"folder": "HalkaAg20261123/03_Zemin",
+"o": [
+101170.0,
+-10.0,
+0.0
+],
+"e": [
+25200.0,
+25200.0,
+100.0
+],
+"comps": {
+"LandscapeComponent": 64,
+"LandscapeHeightfieldCollisionComponent": 64
+}
+},
+{
+"label": "P4_Dag_Peron_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+55100.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "P4_Dag_Peron_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+54500.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "P4_Dag_Peron_03",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+53900.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "P4_Dag_Peron_04",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+53300.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "P4_Dag_Peron_05",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+52700.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "P4_Dag_Peron_06",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+52100.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "P4_Dag_Peron_07",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+51500.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "P4_Dag_Peron_08",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+50900.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "P4_Dag_YolcuBinasi_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+52520.0,
+-51068.104919433594,
+409.73758399999997
+],
+"e": [
+467.25,
+303.14508056640625,
+253.25
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "P4_Dag_YolcuBinasi_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+53440.0,
+-51068.104919433594,
+409.73758399999997
+],
+"e": [
+467.25,
+303.14508056640625,
+253.25
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "P4_Dag_MakasciKulubesi",
+"cls": "Actor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+51500.085708618164,
+-51035.5,
+339.6999969482422
+],
+"e": [
+199.91429138183594,
+202.5,
+189.69999694824222
+],
+"comps": {
+"StaticMeshComponent": 1,
+"BoxComponent": 1
+}
+},
+{
+"label": "P4_Dag_OyuncuVarisNoktasi",
+"cls": "TargetPoint",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+51540.0,
+-51300.0,
+156.4876030517553
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1,
+"ArrowComponent": 1
+}
+},
+{
+"label": "Halka_M03",
+"cls": "Actor",
+"folder": "Halka20261123/01_Makaslar",
+"o": [
+43383.265625,
+-41116.0,
+205.00000000000034
+],
+"e": [
+18616.734375,
+11116.0,
+333.00000000000034
+],
+"comps": {
+"BillboardComponent": 1,
+"SplineComponent": 1,
+"BoxComponent": 1
+}
+},
+{
+"label": "WaterZone",
+"cls": "WaterZone",
+"folder": "None",
+"o": [
+370.0,
+-70063.20003778115,
+0.0
+],
+"e": [
+4025200.0,
+4025200.0,
+25200.0
+],
+"comps": {
+"WaterMeshComponent": 1,
+"BoxComponent": 1,
+"BillboardComponent": 1
+}
+},
+{
+"label": "P4_Dag_IstasyonSinyali",
+"cls": "StationSignal",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+55154.26280046353,
+-51510.0,
+300.0
+],
+"e": [
+369.81730052456624,
+297.4399933516979,
+620.1593281534374
+],
+"comps": {
+"StaticMeshComponent": 2,
+"SphereComponent": 1
+}
+},
+{
+"label": "DAG_A_Zirve",
+"cls": "TargetPoint",
+"folder": "Dag/01_Hedefler",
+"o": [
+72500.0,
+-40500.0,
+7000.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1,
+"ArrowComponent": 1
+}
+},
+{
+"label": "DAG_B_DoguOmzu",
+"cls": "TargetPoint",
+"folder": "Dag/01_Hedefler",
+"o": [
+81500.0,
+-36000.0,
+5000.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1,
+"ArrowComponent": 1
+}
+},
+{
+"label": "DAG_C_TunelUstu",
+"cls": "TargetPoint",
+"folder": "Dag/01_Hedefler",
+"o": [
+88000.0,
+-39500.0,
+3500.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1,
+"ArrowComponent": 1
+}
+},
+{
+"label": "DAG_D_KBSirti",
+"cls": "TargetPoint",
+"folder": "Dag/01_Hedefler",
+"o": [
+67000.0,
+-32500.0,
+2000.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1,
+"ArrowComponent": 1
+}
+},
+{
+"label": "DAG_E_GuneyEtek",
+"cls": "TargetPoint",
+"folder": "Dag/01_Hedefler",
+"o": [
+66500.0,
+-45500.0,
+1500.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1,
+"ArrowComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Agzi_Kuzey",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+87272.77678243881,
+-34463.540968636546,
+564.5
+],
+"e": [
+1382.4905190860009,
+1025.531932800608,
+610.5
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Agzi_Guney",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85026.50530087034,
+-42862.04109937907,
+569.5
+],
+"e": [
+1277.088376700136,
+742.5058507749418,
+610.5
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Tup_13",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+86930.8255153319,
+-35359.66860221355,
+405.5000305175781
+],
+"e": [
+534.6432173768553,
+456.6895148708063,
+446.5000305175781
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Tup_12",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+86853.32409979153,
+-35571.673760861,
+405.5000305175781
+],
+"e": [
+535.7076761337376,
+458.96274467189505,
+446.5000305175781
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Tup_11",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+86641.42192599749,
+-36132.99713637982,
+405.5000305175781
+],
+"e": [
+537.4608141012723,
+462.7899297848853,
+446.5000305175781
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Tup_10",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+86425.57039988306,
+-36692.82712339806,
+405.5000305175781
+],
+"e": [
+537.6943827782961,
+463.30829450269084,
+446.5000305175781
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Tup_09",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+86211.80515055546,
+-37253.440559586634,
+405.5000305175781
+],
+"e": [
+536.4187344403035,
+460.50195237340085,
+446.5000305175781
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Tup_08",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+86006.0143136599,
+-37817.00041097009,
+405.5000305175781
+],
+"e": [
+533.5857525769388,
+454.46551239171094,
+446.5000305175781
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Tup_07",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85813.54304751431,
+-38385.202971342085,
+405.5000305175781
+],
+"e": [
+529.1376126839168,
+445.4337378865239,
+446.5000305175781
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Tup_06",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85638.81990088233,
+-38959.07287913969,
+405.5000305175781
+],
+"e": [
+523.0862128698209,
+433.816742606723,
+446.5000305175781
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Tup_05",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85485.07968123455,
+-39538.886279522274,
+405.5000305175781
+],
+"e": [
+515.5820197313005,
+420.2071352370185,
+446.5000305175781
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Tup_04",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85354.20870042495,
+-40124.2734111602,
+405.5000305175781
+],
+"e": [
+506.9400444112689,
+405.3437628423417,
+446.5000305175781
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Tup_03",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85246.7503760675,
+-40714.4173887525,
+405.5000305175781
+],
+"e": [
+497.6066428486811,
+390.0266461776846,
+446.5000305175781
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Tup_02",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85162.05408417329,
+-41308.272585296116,
+405.5000305175781
+],
+"e": [
+488.0930408070417,
+375.02581898689823,
+446.5000305175781
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Tup_01",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85098.50128082807,
+-41904.78819127456,
+405.5000305175781
+],
+"e": [
+478.9073846976826,
+361.0149463980706,
+446.5000305175781
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_TunelLamba_01",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+84737.46621523662,
+-41892.56195428091,
+320.5
+],
+"e": [
+21.212388930784073,
+12.767126430480857,
+16.5
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_TunelIsik_01",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+84747.11504784416,
+-41893.42561609882,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1
+}
+},
+{
+"label": "DAG_TunelLamba_02",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85567.69051282601,
+-40989.1845832282,
+320.5
+],
+"e": [
+21.808108813042054,
+14.10158278713061,
+16.5
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_TunelIsik_02",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85558.12733847366,
+-40987.63811023117,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1
+}
+},
+{
+"label": "DAG_TunelLamba_03",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85036.44262262648,
+-39876.2598469623,
+320.5
+],
+"e": [
+22.092410197190475,
+14.814528093127592,
+16.5
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_TunelIsik_03",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85045.93711170087,
+-39878.18353083453,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1
+}
+},
+{
+"label": "DAG_TunelLamba_04",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85980.11990785468,
+-39077.43808082459,
+320.5
+],
+"e": [
+22.553439299634192,
+16.158593796651985,
+16.5
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_TunelIsik_04",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85970.80547970813,
+-39074.77588047024,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1
+}
+},
+{
+"label": "DAG_TunelLamba_05",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85592.56153906409,
+-37903.91554504557,
+320.5
+],
+"e": [
+22.81997787684668,
+17.152174181464943,
+16.5
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_TunelIsik_05",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85601.69274134251,
+-37907.1508236077,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1
+}
+},
+{
+"label": "DAG_TunelLamba_06",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+86612.76746199926,
+-37211.935287049564,
+320.5
+],
+"e": [
+22.8846461494104,
+17.446323200281768,
+16.5
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_TunelIsik_06",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+86603.70011322822,
+-37208.52514501609,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1
+}
+},
+{
+"label": "DAG_TunelLamba_07",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+86297.59450851577,
+-36022.19064074388,
+320.5
+],
+"e": [
+22.90738064389734,
+17.558307978360972,
+16.5
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_TunelIsik_07",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+86306.6362756043,
+-36025.66804355938,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Balast_Ek_01",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+84622.91128754008,
+-42092.79675149069,
+-21.0
+],
+"e": [
+110.20005821299856,
+86.95906149766233,
+20.0
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_Tunel_Balast_Ek_02",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85530.80228975021,
+-42154.71547326269,
+-21.0
+],
+"e": [
+110.20005821299856,
+86.95906149766233,
+20.0
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_TunelLamba_08",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+87276.30663533637,
+-35464.961247037434,
+320.5
+],
+"e": [
+22.844572456073365,
+17.260335648454202,
+16.5
+],
+"comps": {
+"StaticMeshComponent": 1
+}
+},
+{
+"label": "DAG_TunelIsik_08",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+87267.1983623577,
+-35461.661967453925,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"comps": {
+"BillboardComponent": 1
+}
+}
+]

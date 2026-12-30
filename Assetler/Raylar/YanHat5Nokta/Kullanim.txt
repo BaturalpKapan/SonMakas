@@ -1,0 +1,44 @@
+﻿SON MAKAS — 5 NOKTALI YAN HAT
+
+Kaynak: TrainStatiton haritası, BP_Makas01_YanHat2 → YanHatYolu.
+5 kontrol noktası; yaklaşık 465,72 metre. Son kayıtla şekil ve konum doğrulandı.
+
+KULLANIM
+1. Content Browser → Raylar → YanHat5Nokta klasörünü aç.
+2. BP_YanHat5Nokta_Raylar Blueprint'ini sahneye sürükle.
+3. Details → Transform:
+   Location: X=-15940, Y=-21530, Z=20.0001555156
+   Rotation: X=0, Y=0, Z=0
+   Scale: X=1, Y=1, Z=1
+   Bu transform mevcut BP_Makas01_YanHat2 aktörünün transformuyla aynıdır.
+4. Oynatmadan önce rayların spline çizgisini takip ettiğini kontrol et.
+
+ÖNEMLİ
+Mevcut raylarda kullandığın 1.5 / 1.5 / 0.75 ölçeği model geometrisine işlendi.
+Bu yeni Blueprint'e tekrar o ölçeği verme; 1 / 1 / 1 kullan.
+Spline ve hareket bileşenleri mevcut BP_Makas01_YanHat2'de kalır.
+Yeni Blueprint yalnızca ray görünümünü içerir; oyun kodu, QTE veya collision içermez.
+Haritaya otomatik yerleştirilmedi. Mevcut raylar veya spline değiştirilmedi.
+
+GÖRÜNÜM
+SM_DuzRay_6m kaynağının traversleri, bağlantı parçaları ve metal ray kesitleri kullanıldı.
+Unreal'da aynı beş mevcut materyal bağlandı: TraversKoyu, Baglanti, Travers,
+RayGovdesi ve RayBasi. Önizleme ışığı oyun sahnesinden farklıdır.
+10 static mesh, 517 travers, toplam 167804 üçgen.
+
+HİZALAMA NOTU
+Model kaydedilmiş spline'a uyar. Spline'ın başlangıcı, gelen SM_DuzRay_6m42'nin
+uç merkezine göre X'te +21.430584 cm, Y'de +21.863156 cm kayıktır.
+Bu mevcut yerleşim farkı kendiliğinden düzeltilmedi. Geçişte rayları birleştirmek
+istersen spline aktörünü ve ray Blueprint'ini aynı miktarda birlikte taşımalısın.
+Ray tabanı mevcut rayın yüksekliğini korumak için spline'ın 7 cm üzerindedir.
+Spline'ın sonu başından yaklaşık 417.53 cm yüksektir; ray bu yükselmeyi takip eder.
+
+DOSYALAR
+Bu proje içine Unreal assetleri zaten eklendi; GLB'leri tekrar import etmen gerekmez.
+ZIP içindeki Content klasörü Unreal assetlerini ve kullanılan mevcut materyalleri içerir.
+Kaynak GLB'ler, Blender dosyası, önizlemeler ve Yerlesim.json ayrıca bulunur.
+
+DOĞRULAMA
+Unreal içe aktarımı, materyal atamaları, parça boyutları ve Blueprint yerleşimleri doğrulandı.
+Parça birleşimleri ve travers aralıkları kontrol edildi. Haritada trenle sürüş testi yapılmadı.

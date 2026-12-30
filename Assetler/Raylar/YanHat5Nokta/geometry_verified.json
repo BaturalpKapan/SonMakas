@@ -1,0 +1,8 @@
+{
+  "max_endpoint_profile_error_cm": 0.00021655990989214832,
+  "UE_sample_to_curve_max_cm": 0.3036681715132993,
+  "min_sleeper_clearance_cm": 46.83806492532767,
+  "mesh_count": 10,
+  "sleeper_count": 517,
+  "materials_preserved": true
+}

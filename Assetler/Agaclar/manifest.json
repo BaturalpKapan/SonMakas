@@ -1,0 +1,143 @@
+[
+ {
+  "name": "SM_Agac_Genel_Karacam",
+  "aciklama": "Karacam — her yerde gorulebilen, bos govde + kumeli igne tacı",
+  "ucgen": 4662,
+  "malzeme": [
+   "Kabuk_Kizil",
+   "Igne_Koyu",
+   "Igne_Orta",
+   "Igne_Acik"
+  ],
+  "boyut_m": {
+   "genislik_x": 9.28,
+   "derinlik": 8.28,
+   "yukseklik": 12.96
+  }
+ },
+ {
+  "name": "SM_Agac_Genel_Mese",
+  "aciklama": "Mese — her yerde, genis yuvarlak tac",
+  "ucgen": 2810,
+  "malzeme": [
+   "Kabuk_Koyu",
+   "Yaprak_Yesil2",
+   "Yaprak_Yesil1",
+   "Yaprak_Sari"
+  ],
+  "boyut_m": {
+   "genislik_x": 9.21,
+   "derinlik": 9.91,
+   "yukseklik": 9.32
+  }
+ },
+ {
+  "name": "SM_Agac_Genel_Kavak",
+  "aciklama": "Kavak — her yerde (yol kenari, dere), ince uzun sutun",
+  "ucgen": 3183,
+  "malzeme": [
+   "Kabuk_Acik",
+   "Yaprak_Yesil1",
+   "Yaprak_Yesil2",
+   "Yaprak_Sari"
+  ],
+  "boyut_m": {
+   "genislik_x": 4.0,
+   "derinlik": 4.34,
+   "yukseklik": 14.35
+  }
+ },
+ {
+  "name": "SM_Agac_Kiyi_Palmiye",
+  "aciklama": "Palmiye — kiyi seridi, ince uzun govde + sapka gibi yaprak tacı",
+  "ucgen": 3182,
+  "malzeme": [
+   "Kabuk_Palmiye",
+   "Palmiye_Yaprak1",
+   "Palmiye_Yaprak2",
+   "Palmiye_Kuru",
+   "Hurma"
+  ],
+  "boyut_m": {
+   "genislik_x": 8.18,
+   "derinlik": 8.05,
+   "yukseklik": 11.44
+  }
+ },
+ {
+  "name": "SM_Agac_Kiyi_FistikCami",
+  "aciklama": "Fistik cami — Akdeniz/Ege kiyisi, semsiye tac",
+  "ucgen": 2268,
+  "malzeme": [
+   "Kabuk_Kizil",
+   "Igne_Orta",
+   "Igne_Koyu",
+   "Igne_Acik"
+  ],
+  "boyut_m": {
+   "genislik_x": 10.73,
+   "derinlik": 10.2,
+   "yukseklik": 10.22
+  }
+ },
+ {
+  "name": "SM_Agac_Kiyi_Zeytin",
+  "aciklama": "Zeytin — Ege kiyisi, bogumlu kisa govde, gumus-yesil tac",
+  "ucgen": 2282,
+  "malzeme": [
+   "Kabuk_Gri",
+   "Zeytin_Gumus1",
+   "Zeytin_Gumus2"
+  ],
+  "boyut_m": {
+   "genislik_x": 6.11,
+   "derinlik": 5.91,
+   "yukseklik": 5.0
+  }
+ },
+ {
+  "name": "SM_Agac_Yuksek_Goknar",
+  "aciklama": "Goknar (Koknar) — yuksek rakim, sik dar konik",
+  "ucgen": 1305,
+  "malzeme": [
+   "Kabuk_Koyu",
+   "Igne_Koyu",
+   "Igne_Orta"
+  ],
+  "boyut_m": {
+   "genislik_x": 6.08,
+   "derinlik": 7.01,
+   "yukseklik": 15.9
+  }
+ },
+ {
+  "name": "SM_Agac_Yuksek_Ardic",
+  "aciklama": "Ardic — yuksek rakim / kayalik, ruzgarla egilmis bodur",
+  "ucgen": 3127,
+  "malzeme": [
+   "Kabuk_Kizil",
+   "Ardic_Koyu",
+   "Ardic_Mavi"
+  ],
+  "boyut_m": {
+   "genislik_x": 4.74,
+   "derinlik": 4.92,
+   "yukseklik": 4.89
+  }
+ },
+ {
+  "name": "SM_Agac_Yuksek_Sedir",
+  "aciklama": "Toros sediri — yuksek rakim (Toroslar), yassi yatay katmanlar",
+  "ucgen": 6110,
+  "malzeme": [
+   "Kabuk_Gri",
+   "Sedir_Mavi1",
+   "Sedir_Mavi2"
+  ],
+  "boyut_m": {
+   "genislik_x": 14.64,
+   "derinlik": 12.97,
+   "yukseklik": 14.05
+  }
+ }
+]

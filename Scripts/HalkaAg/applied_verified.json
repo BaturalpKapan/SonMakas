@@ -1,0 +1,42 @@
+{
+  "map": "/Game/Maps/TrainStatiton_Halka",
+  "backup": "C:\\Users\\TR\\Desktop\\UnrealProjects\\SonMakas\\Saved\\HalkaAg20261123_Backup\\20261124_125621",
+  "five_switches": true,
+  "original_loop_preserved": true,
+  "automatic_connectors": [
+    {
+      "actor": "Baglanti_R_P2_A",
+      "length_cm": 44832.4375,
+      "no_qte": true
+    },
+    {
+      "actor": "Baglanti_R_P2_B",
+      "length_cm": 34501.16015625,
+      "no_qte": true
+    },
+    {
+      "actor": "Baglanti_R_P3",
+      "length_cm": 100332.75,
+      "no_qte": true
+    },
+    {
+      "actor": "Baglanti_R_P4",
+      "length_cm": 84657.0,
+      "no_qte": true
+    },
+    {
+      "actor": "Baglanti_R_M04",
+      "length_cm": 92783.8203125,
+      "no_qte": true
+    },
+    {
+      "actor": "Baglanti_R_M05",
+      "length_cm": 74462.7578125,
+      "no_qte": true
+    }
+  ],
+  "new_mesh_parts": 70,
+  "source_and_original_map_unchanged_by_placement": true,
+  "reloaded_from_disk": true,
+  "runtime_gameplay_tested": false
+}

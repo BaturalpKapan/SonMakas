@@ -1,0 +1,147 @@
+{
+ "Btn_Ayrim": {
+  "normal": "<Struct 'SlateBrush' (0x0000023E4BA270E0) {tint_color: {specified_color: {r: 0.014444, g: 0.040915, b: 0.042311, a: 1.000000}, color_use_rule: UseColor_Specified}, draw_as: RoundedBox, tiling: NoTile, mirroring: NoMirror, image_size: {}, margin: {left: 0.000000, top: 0.000000, right: 0.000000, bottom: 0.000000}, resource_object: None, outline_settings: {corner_radii: {x: 10.000000, y: 10.000000, z: 10.000000, w: 10.000000}, color: {specified_color: {r: 0.099899, g: 0.135633, b: 0.124772, a: 1.000000}, color_use_rule: UseColor_Specified}, width: 1.000000, rounding_type: FixedRadius, use_brush_transparency: False}}>",
+  "hovered": "<Struct 'SlateBrush' (0x0000023E4BA271B0) {tint_color: {specified_color: {r: 0.026241, g: 0.070360, b: 0.072272, a: 1.000000}, color_use_rule: UseColor_Specified}, draw_as: RoundedBox, tiling: NoTile, mirroring: NoMirror, image_size: {}, margin: {left: 0.000000, top: 0.000000, right: 0.000000, bottom: 0.000000}, resource_object: None, outline_settings: {corner_radii: {x: 10.000000, y: 10.000000, z: 10.000000, w: 10.000000}, color: {specified_color: {r: 0.274677, g: 0.571125, b: 0.502886, a: 1.000000}, color_use_rule: UseColor_Specified}, width: 1.000000, rounding_type: FixedRadius, use_brush_transparency: False}}>"
+ },
+ "Btn_DuzYol": {
+  "normal": "<Struct 'SlateBrush' (0x0000023E4BA234E0) {tint_color: {specified_color: {r: 0.019382, g: 0.034340, b: 0.043735, a: 1.000000}, color_use_rule: UseColor_Specified}, draw_as: RoundedBox, tiling: NoTile, mirroring: NoMirror, image_size: {}, margin: {left: 0.000000, top: 0.000000, right: 0.000000, bottom: 0.000000}, resource_object: None, outline_settings: {corner_radii: {x: 10.000000, y: 10.000000, z: 10.000000, w: 10.000000}, color: {specified_color: {r: 0.099899, g: 0.135633, b: 0.124772, a: 1.000000}, color_use_rule: UseColor_Specified}, width: 1.000000, rounding_type: FixedRadius, use_brush_transparency: False}}>",
+  "hovered": "<Struct 'SlateBrush' (0x0000023E4BA235B0) {tint_color: {specified_color: {r: 0.035601, g: 0.061246, b: 0.080220, a: 1.000000}, color_use_rule: UseColor_Specified}, draw_as: RoundedBox, tiling: NoTile, mirroring: NoMirror, image_size: {}, margin: {left: 0.000000, top: 0.000000, right: 0.000000, bottom: 0.000000}, resource_object: None, outline_settings: {corner_radii: {x: 10.000000, y: 10.000000, z: 10.000000, w: 10.000000}, color: {specified_color: {r: 0.715693, g: 0.539479, b: 0.266356, a: 1.000000}, color_use_rule: UseColor_Specified}, width: 1.000000, rounding_type: FixedRadius, use_brush_transparency: False}}>"
+ },
+ "CanvasPanel_130": {},
+ "Txt_Ayrim": {
+  "letter_spacing": 0,
+  "font_obj": "/Engine/EngineFonts/Roboto.Roboto",
+  "shadow": "<Struct 'LinearColor' (0x0000023F6F37ACA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+  "shadow_off": "<Struct 'Vector2D' (0x0000023F6F37AC90) {x: 0.000000, y: 0.000000}>"
+ },
+ "Txt_DuzYol": {
+  "letter_spacing": 0,
+  "font_obj": "/Engine/EngineFonts/Roboto.Roboto",
+  "shadow": "<Struct 'LinearColor' (0x0000023F6F37DCA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+  "shadow_off": "<Struct 'Vector2D' (0x0000023F6F37DC90) {x: 0.000000, y: 0.000000}>"
+ },
+ "RemainingTimeProgressBar": {},
+ "Label_Timer": {
+  "letter_spacing": 90,
+  "font_obj": "/Engine/EngineFonts/Roboto.Roboto",
+  "shadow": "<Struct 'LinearColor' (0x0000023F6F37F4A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+  "shadow_off": "<Struct 'Vector2D' (0x0000023F6F37F490) {x: 0.000000, y: 0.000000}>"
+ },
+ "Label_Seconds": {
+  "letter_spacing": 0,
+  "font_obj": "/Engine/EngineFonts/Roboto.Roboto",
+  "shadow": "<Struct 'LinearColor' (0x0000023F6F37FAA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+  "shadow_off": "<Struct 'Vector2D' (0x0000023F6F37FA90) {x: 0.000000, y: 0.000000}>"
+ },
+ "Decor_Separator": {
+  "tint": "<Struct 'SlateColor' (0x0000023F6D702FC8) {specified_color: {r: 0.034340, g: 0.056128, b: 0.068478, a: 1.000000}, color_use_rule: UseColor_Specified}>",
+  "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+  "outline": "<Struct 'SlateBrushOutlineSettings' (0x0000023F6D703010) {corner_radii: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}, color: {specified_color: {r: 0.034340, g: 0.056128, b: 0.068478, a: 1.000000}, color_use_rule: UseColor_Specified}, width: 0.000000, rounding_type: FixedRadius, use_brush_transparency: False}>",
+  "res": "None",
+  "color": "<Struct 'LinearColor' (0x0000023F6D7030B0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+ },
+ "Label_Btn_DuzYol": {
+  "letter_spacing": 110,
+  "font_obj": "/Engine/EngineFonts/Roboto.Roboto",
+  "shadow": "<Struct 'LinearColor' (0x0000023F6FF9BEA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+  "shadow_off": "<Struct 'Vector2D' (0x0000023F6FF9BE90) {x: 0.000000, y: 0.000000}>"
+ },
+ "Decor_Btn_DuzYol_rail": {
+  "tint": "<Struct 'SlateColor' (0x0000023EAA7C89C8) {specified_color: {r: 0.715693, g: 0.539479, b: 0.266356, a: 1.000000}, color_use_rule: UseColor_Specified}>",
+  "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+  "outline": "<Struct 'SlateBrushOutlineSettings' (0x0000023EAA7C8A10) {corner_radii: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}, color: {specified_color: {r: 0.715693, g: 0.539479, b: 0.266356, a: 1.000000}, color_use_rule: UseColor_Specified}, width: 0.000000, rounding_type: FixedRadius, use_brush_transparency: False}>",
+  "res": "None",
+  "color": "<Struct 'LinearColor' (0x0000023EAA7C8AB0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+ },
+ "Decor_Btn_DuzYol_rail2": {
+  "tint": "<Struct 'SlateColor' (0x0000023EAA7C8EC8) {specified_color: {r: 0.715693, g: 0.539479, b: 0.266356, a: 1.000000}, color_use_rule: UseColor_Specified}>",
+  "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+  "outline": "<Struct 'SlateBrushOutlineSettings' (0x0000023EAA7C8F10) {corner_radii: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}, color: {specified_color: {r: 0.715693, g: 0.539479, b: 0.266356, a: 1.000000}, color_use_rule: UseColor_Specified}, width: 0.000000, rounding_type: FixedRadius, use_brush_transparency: False}>",
+  "res": "None",
+  "color": "<Struct 'LinearColor' (0x0000023EAA7C8FB0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+ },
+ "Label_Btn_Ayrim": {
+  "letter_spacing": 110,
+  "font_obj": "/Engine/EngineFonts/Roboto.Roboto",
+  "shadow": "<Struct 'LinearColor' (0x0000023F6FF9EEA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+  "shadow_off": "<Struct 'Vector2D' (0x0000023F6FF9EE90) {x: 0.000000, y: 0.000000}>"
+ },
+ "Decor_Btn_Ayrim_rail": {
+  "tint": "<Struct 'SlateColor' (0x0000023EAA7C84C8) {specified_color: {r: 0.274677, g: 0.571125, b: 0.502886, a: 1.000000}, color_use_rule: UseColor_Specified}>",
+  "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+  "outline": "<Struct 'SlateBrushOutlineSettings' (0x0000023EAA7C8510) {corner_radii: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}, color: {specified_color: {r: 0.274677, g: 0.571125, b: 0.502886, a: 1.000000}, color_use_rule: UseColor_Specified}, width: 0.000000, rounding_type: FixedRadius, use_brush_transparency: False}>",
+  "res": "None",
+  "color": "<Struct 'LinearColor' (0x0000023EAA7C85B0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+ },
+ "Decor_Btn_Ayrim_branch": {
+  "tint": "<Struct 'SlateColor' (0x0000023EAA7C93C8) {specified_color: {r: 0.274677, g: 0.571125, b: 0.502886, a: 1.000000}, color_use_rule: UseColor_Specified}>",
+  "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+  "outline": "<Struct 'SlateBrushOutlineSettings' (0x0000023EAA7C9410) {corner_radii: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}, color: {specified_color: {r: 0.274677, g: 0.571125, b: 0.502886, a: 1.000000}, color_use_rule: UseColor_Specified}, width: 0.000000, rounding_type: FixedRadius, use_brush_transparency: False}>",
+  "res": "None",
+  "color": "<Struct 'LinearColor' (0x0000023EAA7C94B0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+ },
+ "Label_Hint": {
+  "letter_spacing": 0,
+  "font_obj": "/Engine/EngineFonts/Roboto.Roboto",
+  "shadow": "<Struct 'LinearColor' (0x0000023F6FF9B2A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+  "shadow_off": "<Struct 'Vector2D' (0x0000023F6FF9B290) {x: 0.000000, y: 0.000000}>"
+ },
+ "Label_Signature": {
+  "letter_spacing": 120,
+  "font_obj": "/Engine/EngineFonts/Roboto.Roboto",
+  "shadow": "<Struct 'LinearColor' (0x0000023F6FF9FAA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+  "shadow_off": "<Struct 'Vector2D' (0x0000023F6FF9FA90) {x: 0.000000, y: 0.000000}>"
+ },
+ "RemainingTimeouts": {
+  "letter_spacing": 0,
+  "font_obj": "/Engine/EngineFonts/Roboto.Roboto",
+  "shadow": "<Struct 'LinearColor' (0x0000023F6FF9B8A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+  "shadow_off": "<Struct 'Vector2D' (0x0000023F6FF9B890) {x: 1.000000, y: 1.000000}>"
+ },
+ "RemainingTime": {
+  "letter_spacing": 0,
+  "font_obj": "/Engine/EngineFonts/Roboto.Roboto",
+  "shadow": "<Struct 'LinearColor' (0x0000023F6FF9DCA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+  "shadow_off": "<Struct 'Vector2D' (0x0000023F6FF9DC90) {x: 0.000000, y: 0.000000}>"
+ },
+ "Decor_PanelShadow": {
+  "tint": "<Struct 'SlateColor' (0x0000023EA2080CC8) {specified_color: {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.350000}, color_use_rule: UseColor_Specified}>",
+  "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+  "outline": "<Struct 'SlateBrushOutlineSettings' (0x0000023EA2080D10) {corner_radii: {x: 20.000000, y: 20.000000, z: 20.000000, w: 20.000000}, color: {specified_color: {r: 0.000000, g: 0.000000, b: 0.000000, a: 1.000000}, color_use_rule: UseColor_Specified}, width: 0.000000, rounding_type: FixedRadius, use_brush_transparency: False}>",
+  "res": "None",
+  "color": "<Struct 'LinearColor' (0x0000023EA2080DB0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+ },
+ "Decor_Panel": {
+  "tint": "<Struct 'SlateColor' (0x0000023EA2087AC8) {specified_color: {r: 0.005605, g: 0.012286, b: 0.017642, a: 0.970000}, color_use_rule: UseColor_Specified}>",
+  "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+  "outline": "<Struct 'SlateBrushOutlineSettings' (0x0000023EA2087B10) {corner_radii: {x: 16.000000, y: 16.000000, z: 16.000000, w: 16.000000}, color: {specified_color: {r: 0.086500, g: 0.116971, b: 0.111932, a: 1.000000}, color_use_rule: UseColor_Specified}, width: 1.000000, rounding_type: FixedRadius, use_brush_transparency: False}>",
+  "res": "None",
+  "color": "<Struct 'LinearColor' (0x0000023EA2087BB0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+ },
+ "Decor_HeaderAccent": {
+  "tint": "<Struct 'SlateColor' (0x0000023F6FECEDC8) {specified_color: {r: 0.783538, g: 0.485150, b: 0.152926, a: 1.000000}, color_use_rule: UseColor_Specified}>",
+  "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+  "outline": "<Struct 'SlateBrushOutlineSettings' (0x0000023F6FECEE10) {corner_radii: {x: 2.000000, y: 2.000000, z: 2.000000, w: 2.000000}, color: {specified_color: {r: 0.783538, g: 0.485150, b: 0.152926, a: 1.000000}, color_use_rule: UseColor_Specified}, width: 0.000000, rounding_type: FixedRadius, use_brush_transparency: False}>",
+  "res": "None",
+  "color": "<Struct 'LinearColor' (0x0000023F6FECEEB0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+ },
+ "Label_Station": {
+  "letter_spacing": 120,
+  "font_obj": "/Engine/EngineFonts/Roboto.Roboto",
+  "shadow": "<Struct 'LinearColor' (0x0000023F6F19BEA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+  "shadow_off": "<Struct 'Vector2D' (0x0000023F6F19BE90) {x: 0.000000, y: 0.000000}>"
+ },
+ "Label_Title": {
+  "letter_spacing": 0,
+  "font_obj": "/Engine/EngineFonts/Roboto.Roboto",
+  "shadow": "<Struct 'LinearColor' (0x0000023F6F19B8A0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+  "shadow_off": "<Struct 'Vector2D' (0x0000023F6F19B890) {x: 0.000000, y: 0.000000}>"
+ },
+ "Decor_TimerPanel": {
+  "tint": "<Struct 'SlateColor' (0x0000023F6FEC20C8) {specified_color: {r: 0.012983, g: 0.024158, b: 0.030713, a: 1.000000}, color_use_rule: UseColor_Specified}>",
+  "draw_as": "<SlateBrushDrawType.ROUNDED_BOX: 4>",
+  "outline": "<Struct 'SlateBrushOutlineSettings' (0x0000023F6FEC2110) {corner_radii: {x: 9.000000, y: 9.000000, z: 9.000000, w: 9.000000}, color: {specified_color: {r: 0.078187, g: 0.102242, b: 0.095307, a: 1.000000}, color_use_rule: UseColor_Specified}, width: 1.000000, rounding_type: FixedRadius, use_brush_transparency: False}>",
+  "res": "None",
+  "color": "<Struct 'LinearColor' (0x0000023F6FEC21B0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+ }
+}

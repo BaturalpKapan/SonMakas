@@ -1,0 +1,15 @@
+{
+ "tag": "once",
+ "frames": 200,
+ "wall": 66.66501212120056,
+ "dt_med": 0.125,
+ "gpu_med": {
+  "Stat_GPU_Total": 0.0,
+  "STAT_GPU_Total": 0.0,
+  "Stat_GPU_Foliage": 0.0,
+  "Stat_GPU_BasePass": 0.0,
+  "Stat_GPU_Prepass": 0.0,
+  "Stat_GPU_ShadowDepths": 0.0,
+  "Stat_GPU_Nanite": 0.0
+ }
+}

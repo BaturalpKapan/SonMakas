@@ -1,0 +1,692 @@
+[
+ {
+  "label": "SM_IstasyonSinyali_Blueprint",
+  "name": "SM_IstasyonSinyali_Blueprint_C_0",
+  "class": "/Game/SM_IstasyonSinyali_Blueprint.SM_IstasyonSinyali_Blueprint_C",
+  "loc": [
+   -18520.0,
+   7750.0,
+   150.0
+  ],
+  "rot": [
+   1.1954975056709359e-14,
+   8.370963653816903e-15,
+   -3.979039320256559e-13
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "parent": null,
+  "comps": [
+   {
+    "name": "BoardingMarker",
+    "cls": "BoardingMarkerComponent",
+    "tags": []
+   },
+   {
+    "name": "StaticMeshComponent0",
+    "cls": "StaticMeshComponent",
+    "tags": [
+     "StationSignal"
+    ],
+    "rel_loc": [
+     -18520.0,
+     7750.0,
+     150.0
+    ],
+    "rel_rot": [
+     1.1954975056709365e-14,
+     8.37096365381691e-15,
+     -3.979039320256561e-13
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": null,
+    "world": [
+     -18520.0,
+     7750.0,
+     150.0
+    ],
+    "mesh": "/Game/SM_IstasyonSinyali/StaticMeshes/SM_IstasyonSinyali.SM_IstasyonSinyali",
+    "hidden_in_game": false
+   },
+   {
+    "name": "InteractionArea",
+    "cls": "SphereComponent",
+    "tags": [],
+    "rel_loc": [
+     9.43426522171015e-30,
+     10.0,
+     150.0
+    ],
+    "rel_rot": [
+     0.0,
+     3.030548158024726e-29,
+     0.0
+    ],
+    "rel_scale": [
+     9.29499979224056,
+     6.065003155878019,
+     19.379979004794915
+    ],
+    "attach": "StaticMeshComponent0",
+    "world": [
+     -18520.0,
+     7760.0,
+     300.0
+    ]
+   },
+   {
+    "name": "Scene",
+    "cls": "SceneComponent",
+    "tags": [
+     "TrainLeavingPoint"
+    ],
+    "rel_loc": [
+     88.50658416748017,
+     566.4235000610357,
+     1.9990327988901004e-14
+    ],
+    "rel_rot": [
+     0.0,
+     2.9203464068235836e-28,
+     0.0
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": "StaticMeshComponent0",
+    "world": [
+     -18431.493415832516,
+     8316.423500061035,
+     149.99999999999991
+    ]
+   },
+   {
+    "name": "StaticMesh",
+    "cls": "StaticMeshComponent",
+    "tags": [
+     "BoardingMarker"
+    ],
+    "rel_loc": [
+     5.63388568030269e-13,
+     -80.86939680576324,
+     12.129571778867087
+    ],
+    "rel_rot": [
+     0.0,
+     -1.030386373728303e-28,
+     0.0
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": "Scene",
+    "world": [
+     -18431.493415832516,
+     8235.554103255272,
+     162.12957177886702
+    ],
+    "mesh": "/Game/Isaretler/Binis/SM_TrenBinisIsareti.SM_TrenBinisIsareti",
+    "hidden_in_game": false
+   }
+  ]
+ },
+ {
+  "label": "SM_IstasyonSinyali_Blueprint2",
+  "name": "SM_IstasyonSinyali_Blueprint_C_1",
+  "class": "/Game/SM_IstasyonSinyali_Blueprint.SM_IstasyonSinyali_Blueprint_C",
+  "loc": [
+   -18510.0,
+   -16810.0,
+   150.0
+  ],
+  "rot": [
+   1.1954975056709359e-14,
+   8.370963653816903e-15,
+   -3.979039320256559e-13
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "parent": null,
+  "comps": [
+   {
+    "name": "StaticMeshComponent0",
+    "cls": "StaticMeshComponent",
+    "tags": [
+     "StationSignal"
+    ],
+    "rel_loc": [
+     -18510.0,
+     -16810.0,
+     150.0
+    ],
+    "rel_rot": [
+     1.1954975056709365e-14,
+     8.37096365381691e-15,
+     -3.979039320256561e-13
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": null,
+    "world": [
+     -18510.0,
+     -16810.0,
+     150.0
+    ],
+    "mesh": "/Game/SM_IstasyonSinyali_S2/StaticMeshes/SM_IstasyonSinyali_S2.SM_IstasyonSinyali_S2",
+    "hidden_in_game": false
+   },
+   {
+    "name": "InteractionArea",
+    "cls": "SphereComponent",
+    "tags": [],
+    "rel_loc": [
+     9.43426522171015e-30,
+     10.0,
+     150.0
+    ],
+    "rel_rot": [
+     0.0,
+     3.030548158024726e-29,
+     0.0
+    ],
+    "rel_scale": [
+     9.29499979224056,
+     6.065003155878019,
+     19.379979004794915
+    ],
+    "attach": "StaticMeshComponent0",
+    "world": [
+     -18510.0,
+     -16800.0,
+     300.0
+    ]
+   },
+   {
+    "name": "Scene",
+    "cls": "SceneComponent",
+    "tags": [
+     "TrainLeavingPoint"
+    ],
+    "rel_loc": [
+     -27.25214195251502,
+     577.6114273071287,
+     1.0815472157445808e-14
+    ],
+    "rel_rot": [
+     0.0,
+     2.000161784296209e-28,
+     0.0
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": "StaticMeshComponent0",
+    "world": [
+     -18537.25214195251,
+     -16232.388572692871,
+     149.9999999999999
+    ]
+   },
+   {
+    "name": "StaticMesh",
+    "cls": "StaticMeshComponent",
+    "tags": [
+     "BoardingMarker"
+    ],
+    "rel_loc": [
+     1.5112763125102011e-30,
+     -81.99166536331177,
+     -1.5609800298370347e-30
+    ],
+    "rel_rot": [
+     0.0,
+     -1.3775218900111328e-28,
+     0.0
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": "Scene",
+    "world": [
+     -18537.25214195251,
+     -16314.380238056183,
+     149.99999999999991
+    ],
+    "mesh": "/Game/Isaretler/Binis/SM_TrenBinisIsareti.SM_TrenBinisIsareti",
+    "hidden_in_game": false
+   }
+  ]
+ },
+ {
+  "label": "P3_Gol_IstasyonSinyali",
+  "name": "SM_IstasyonSinyali_Blueprint_C_2",
+  "class": "/Game/SM_IstasyonSinyali_Blueprint.SM_IstasyonSinyali_Blueprint_C",
+  "loc": [
+   -15437.0,
+   -43840.0,
+   150.0
+  ],
+  "rot": [
+   1.1954975056709359e-14,
+   8.370963653816903e-15,
+   -3.979039320256559e-13
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "parent": null,
+  "comps": [
+   {
+    "name": "StaticMeshComponent0",
+    "cls": "StaticMeshComponent",
+    "tags": [
+     "StationSignal"
+    ],
+    "rel_loc": [
+     -15437.0,
+     -43840.0,
+     150.0
+    ],
+    "rel_rot": [
+     1.1954975056709365e-14,
+     8.37096365381691e-15,
+     -3.979039320256561e-13
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": null,
+    "world": [
+     -15437.0,
+     -43840.0,
+     150.0
+    ],
+    "mesh": "/Game/SM_IstasyonSinyali_S2/StaticMeshes/SM_IstasyonSinyali_S2.SM_IstasyonSinyali_S2",
+    "hidden_in_game": false
+   },
+   {
+    "name": "InteractionArea",
+    "cls": "SphereComponent",
+    "tags": [],
+    "rel_loc": [
+     9.43426522171015e-30,
+     10.0,
+     150.0
+    ],
+    "rel_rot": [
+     0.0,
+     3.030548158024726e-29,
+     0.0
+    ],
+    "rel_scale": [
+     9.29499979224056,
+     6.065003155878019,
+     19.379979004794915
+    ],
+    "attach": "StaticMeshComponent0",
+    "world": [
+     -15437.0,
+     -43830.0,
+     300.0
+    ]
+   },
+   {
+    "name": "Scene",
+    "cls": "SceneComponent",
+    "tags": [
+     "TrainLeavingPoint"
+    ],
+    "rel_loc": [
+     8.447219848632812,
+     577.6114273071289,
+     3.103136356661751e-29
+    ],
+    "rel_rot": [
+     0.0,
+     2.000161784296209e-28,
+     0.0
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": "StaticMeshComponent0",
+    "world": [
+     -15428.552780151364,
+     -43262.38857269287,
+     149.9999999999999
+    ]
+   },
+   {
+    "name": "StaticMesh",
+    "cls": "StaticMeshComponent",
+    "tags": [
+     "BoardingMarker"
+    ],
+    "rel_loc": [
+     1.5112763125102011e-30,
+     -81.99166536331177,
+     -1.5609800298370347e-30
+    ],
+    "rel_rot": [
+     0.0,
+     -1.3775218900111328e-28,
+     0.0
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": "Scene",
+    "world": [
+     -15428.552780151364,
+     -43344.38023805618,
+     149.99999999999991
+    ],
+    "mesh": "/Game/Isaretler/Binis/SM_TrenBinisIsareti.SM_TrenBinisIsareti",
+    "hidden_in_game": false
+   }
+  ]
+ },
+ {
+  "label": "P4_Dag_IstasyonSinyali",
+  "name": "SM_IstasyonSinyali_Blueprint_C_3",
+  "class": "/Game/SM_IstasyonSinyali_Blueprint.SM_IstasyonSinyali_Blueprint_C",
+  "loc": [
+   55340.0,
+   -51510.0,
+   150.0
+  ],
+  "rot": [
+   1.1954974736669241e-14,
+   8.37096403750063e-15,
+   89.99999999999993
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "parent": null,
+  "comps": [
+   {
+    "name": "StaticMeshComponent0",
+    "cls": "StaticMeshComponent",
+    "tags": [
+     "StationSignal"
+    ],
+    "rel_loc": [
+     55340.0,
+     -51510.0,
+     150.0
+    ],
+    "rel_rot": [
+     1.1954974736669243e-14,
+     8.370964037500633e-15,
+     89.99999999999996
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": null,
+    "world": [
+     55340.0,
+     -51510.0,
+     150.0
+    ],
+    "mesh": "/Game/SM_IstasyonSinyali_S2/StaticMeshes/SM_IstasyonSinyali_S2.SM_IstasyonSinyali_S2",
+    "hidden_in_game": false
+   },
+   {
+    "name": "InteractionArea",
+    "cls": "SphereComponent",
+    "tags": [],
+    "rel_loc": [
+     9.43426522171015e-30,
+     10.0,
+     150.0
+    ],
+    "rel_rot": [
+     0.0,
+     3.030548158024726e-29,
+     0.0
+    ],
+    "rel_scale": [
+     9.29499979224056,
+     6.065003155878019,
+     19.379979004794915
+    ],
+    "attach": "StaticMeshComponent0",
+    "world": [
+     55330.0,
+     -51510.0,
+     300.0
+    ]
+   },
+   {
+    "name": "Scene",
+    "cls": "SceneComponent",
+    "tags": [
+     "TrainLeavingPoint"
+    ],
+    "rel_loc": [
+     8.447219848632812,
+     577.6114273071289,
+     3.103136356661751e-29
+    ],
+    "rel_rot": [
+     0.0,
+     2.000161784296209e-28,
+     0.0
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": "StaticMeshComponent0",
+    "world": [
+     54762.38857269287,
+     -51501.55278015137,
+     149.9999999999999
+    ]
+   },
+   {
+    "name": "StaticMesh",
+    "cls": "StaticMeshComponent",
+    "tags": [
+     "BoardingMarker"
+    ],
+    "rel_loc": [
+     1.5112763125102011e-30,
+     -81.99166536331177,
+     -1.5609800298370347e-30
+    ],
+    "rel_rot": [
+     0.0,
+     -1.3775218900111328e-28,
+     0.0
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": "Scene",
+    "world": [
+     54844.38023805618,
+     -51501.55278015137,
+     149.99999999999991
+    ],
+    "mesh": "/Game/Isaretler/Binis/SM_TrenBinisIsareti.SM_TrenBinisIsareti",
+    "hidden_in_game": false
+   }
+  ]
+ },
+ {
+  "label": "P5_Depo_IstasyonSinyali",
+  "name": "SM_IstasyonSinyali_Blueprint_C_4",
+  "class": "/Game/SM_IstasyonSinyali_Blueprint.SM_IstasyonSinyali_Blueprint_C",
+  "loc": [
+   62490.0,
+   -12660.0,
+   150.0
+  ],
+  "rot": [
+   1.1954975056709359e-14,
+   8.370963653816903e-15,
+   -3.979039320256559e-13
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "parent": null,
+  "comps": [
+   {
+    "name": "StaticMeshComponent0",
+    "cls": "StaticMeshComponent",
+    "tags": [
+     "StationSignal"
+    ],
+    "rel_loc": [
+     62490.0,
+     -12660.0,
+     150.0
+    ],
+    "rel_rot": [
+     1.1954975056709365e-14,
+     8.37096365381691e-15,
+     -3.979039320256561e-13
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": null,
+    "world": [
+     62490.0,
+     -12660.0,
+     150.0
+    ],
+    "mesh": "/Game/SM_IstasyonSinyali_S2/StaticMeshes/SM_IstasyonSinyali_S2.SM_IstasyonSinyali_S2",
+    "hidden_in_game": false
+   },
+   {
+    "name": "InteractionArea",
+    "cls": "SphereComponent",
+    "tags": [],
+    "rel_loc": [
+     9.43426522171015e-30,
+     10.0,
+     150.0
+    ],
+    "rel_rot": [
+     0.0,
+     3.030548158024726e-29,
+     0.0
+    ],
+    "rel_scale": [
+     9.29499979224056,
+     6.065003155878019,
+     19.379979004794915
+    ],
+    "attach": "StaticMeshComponent0",
+    "world": [
+     62490.0,
+     -12650.0,
+     300.0
+    ]
+   },
+   {
+    "name": "Scene",
+    "cls": "SceneComponent",
+    "tags": [
+     "TrainLeavingPoint"
+    ],
+    "rel_loc": [
+     8.447219848632812,
+     577.6114273071289,
+     3.103136356661751e-29
+    ],
+    "rel_rot": [
+     0.0,
+     2.000161784296209e-28,
+     0.0
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": "StaticMeshComponent0",
+    "world": [
+     62498.44721984864,
+     -12082.388572692871,
+     149.9999999999999
+    ]
+   },
+   {
+    "name": "StaticMesh",
+    "cls": "StaticMeshComponent",
+    "tags": [
+     "BoardingMarker"
+    ],
+    "rel_loc": [
+     1.5112763125102011e-30,
+     -81.99166536331177,
+     -1.5609800298370347e-30
+    ],
+    "rel_rot": [
+     0.0,
+     -1.3775218900111328e-28,
+     0.0
+    ],
+    "rel_scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "attach": "Scene",
+    "world": [
+     62498.44721984864,
+     -12164.380238056183,
+     149.99999999999991
+    ],
+    "mesh": "/Game/Isaretler/Binis/SM_TrenBinisIsareti.SM_TrenBinisIsareti",
+    "hidden_in_game": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,66 @@
+{
+ "pawn": "BP_TopDownCharacter_C_0",
+ "pawn_class": "/Game/TopDown/Blueprints/BP_TopDownCharacter.BP_TopDownCharacter_C",
+ "pawn_loc": [
+  -18260.0,
+  11580.0,
+  254.6
+ ],
+ "view_target": "BP_TopDownCharacter_C_0",
+ "cam_loc": [
+  -18983.6,
+  13520.6,
+  1473.7
+ ],
+ "cam_rot": [
+  -30.54,
+  -68.81,
+  1.74
+ ],
+ "fov": 55.0,
+ "SpringArm": {
+  "world_loc": [
+   -18260.0,
+   11580.0,
+   254.6
+  ],
+  "world_rot": [
+   -45.0,
+   0.0,
+   -0.0
+  ],
+  "active": true,
+  "attach": "CollisionCylinder",
+  "arm": 1400.0
+ },
+ "Camera": {
+  "world_loc": [
+   -18983.6,
+   13520.6,
+   1473.7
+  ],
+  "world_rot": [
+   -30.54,
+   -68.81,
+   1.74
+  ],
+  "active": true,
+  "attach": "SpringArm",
+  "fov": 55.0
+ },
+ "train_runtime": [
+  [
+   "SM_SonMakas_Raybus_Blueprint_C_0",
+   [
+    -19000.0,
+    9463.1,
+    -6.6
+   ],
+   [
+    0.0,
+    -90.0,
+    0.0
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,6 @@
+import sys; sys.path.insert(0, r'C:/Users/TR/Desktop/UnrealProjects/SonMakas/Scripts/Dag/boya3')
+import importlib, bo3; importlib.reload(bo3)
+lab, d = open(bo3.B3 + '/p7_arg.txt').read().strip().split('|')
+import os; os.makedirs(d, exist_ok=True)
+for i in range(2): bo3.export_all(bo3.LS[lab], d, bo3.key(lab))
+print('exported', lab, d)

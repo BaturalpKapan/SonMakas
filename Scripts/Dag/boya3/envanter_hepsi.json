@@ -1,0 +1,6085 @@
+[
+{
+"label": "Landscape",
+"cls": "Landscape",
+"folder": "None",
+"o": [
+370.0,
+-50412.02786904956,
+-753.125
+],
+"e": [
+25200.0,
+25200.0,
+853.125
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SkyAtmosphere",
+"cls": "SkyAtmosphere",
+"folder": "None",
+"o": [
+-3234.0,
+8550.0,
+1390.0
+],
+"e": [
+184.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+9170.0,
+78.0
+],
+"e": [
+400.00000000000364,
+300.00000000000364,
+78.00000000000011
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m2",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+9770.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m3",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+10370.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m4",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+10970.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_YolcuBinasi_UzunSacak",
+"cls": "StaticMeshActor",
+"folder": "YolcuBinas\u0131",
+"o": [
+-18068.104919433594,
+9630.0,
+409.7375835014318
+],
+"e": [
+303.1450805664099,
+467.25000000000364,
+253.2500000000001
+],
+"meshes": [
+"SM_YolcuBinasi_UzunSacak"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_YolcuBinasi_UzunSacak2",
+"cls": "StaticMeshActor",
+"folder": "YolcuBinas\u0131",
+"o": [
+-18068.104919433594,
+10550.0,
+409.7375835014318
+],
+"e": [
+303.14508056640625,
+467.25,
+253.25
+],
+"meshes": [
+"SM_YolcuBinasi_UzunSacak"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m5",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+11570.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m6",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+8570.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m7",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+7970.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SkyLight",
+"cls": "SkyLight",
+"folder": "None",
+"o": [
+-362.5,
+6357.5,
+672.5
+],
+"e": [
+363.5,
+6358.5,
+673.5
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m67",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+12170.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_SkySphere",
+"cls": "StaticMeshActor",
+"folder": "None",
+"o": [
+25580.0,
+-24810.0,
+0.0
+],
+"e": [
+114544.63743972778,
+114544.63743972778,
+114544.63743972778
+],
+"meshes": [
+"SM_SkySphere"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m8",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+-16570.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m9",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+-15970.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m10",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+-15370.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m11",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+-14770.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m12",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+-14170.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m13",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+-13570.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m14",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+-12970.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Peron_6m68",
+"cls": "StaticMeshActor",
+"folder": "Peron",
+"o": [
+-18150.0,
+-12370.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_YolcuBinasi_UzunSacak3",
+"cls": "StaticMeshActor",
+"folder": "YolcuBinas\u0131",
+"o": [
+-18068.104919433594,
+-13990.0,
+409.73758399999997
+],
+"e": [
+303.14508056640625,
+467.25,
+253.25
+],
+"meshes": [
+"SM_YolcuBinasi_UzunSacak"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_YolcuBinasi_UzunSacak4",
+"cls": "StaticMeshActor",
+"folder": "YolcuBinas\u0131",
+"o": [
+-18068.104919433594,
+-14910.0,
+409.73758399999997
+],
+"e": [
+303.14508056640625,
+467.25,
+253.25
+],
+"meshes": [
+"SM_YolcuBinasi_UzunSacak"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "S2_OyuncuVarisNoktasi",
+"cls": "TargetPoint",
+"folder": "None",
+"o": [
+-18300.0,
+-13010.0,
+156.4876030517553
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_MakasciKulubesi_Blueprint",
+"cls": "Actor",
+"folder": "Kul\u00fcbe",
+"o": [
+-17955.5,
+11659.914291381836,
+346.18755837935896
+],
+"e": [
+202.5,
+199.91429138183776,
+189.69999694824222
+],
+"meshes": [
+"SM_MakasciKulubesi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_MakasciKulubesi_Blueprint2",
+"cls": "Actor",
+"folder": "Kul\u00fcbe",
+"o": [
+-18035.5,
+-12970.085708618164,
+339.6999969482422
+],
+"e": [
+202.5,
+199.91429138183776,
+189.69999694824222
+],
+"meshes": [
+"SM_MakasciKulubesi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "S1_OyuncuVarisNoktasi",
+"cls": "TargetPoint",
+"folder": "None",
+"o": [
+-18330.0,
+11570.0,
+156.48759923705802
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Makas01_AyrimNoktasi",
+"cls": "TargetPoint",
+"folder": "None",
+"o": [
+-19000.0,
+-4710.0,
+23.400201525873854
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Makas01_YanHatGiris",
+"cls": "TargetPoint",
+"folder": "None",
+"o": [
+-17014.245452101102,
+-9254.337097167969,
+0.00010020251212949915
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "BP_MakasKolu_Acik",
+"cls": "Actor",
+"folder": "None",
+"o": [
+-17979.0,
+7762.0,
+207.0
+],
+"e": [
+160.0,
+160.0000000000009,
+179.0
+],
+"meshes": [
+"SM_MakasKolu_Kol",
+"SM_MakasKolu_Taban"
+],
+"nmesh": 2,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Landscape2",
+"cls": "Landscape",
+"folder": "None",
+"o": [
+370.0,
+-10.0,
+0.0
+],
+"e": [
+25200.0,
+25200.0,
+100.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Landscape3",
+"cls": "Landscape",
+"folder": "None",
+"o": [
+50770.0,
+-50405.863612,
+3108.59375
+],
+"e": [
+25200.0,
+25200.0,
+3551.5625
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Landscape4",
+"cls": "Landscape",
+"folder": "None",
+"o": [
+50770.0,
+-10.0,
+0.0
+],
+"e": [
+25200.0,
+25200.0,
+100.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M01_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M01",
+"o": [
+-18211.953464508057,
+-6856.213684082031,
+11.66249942779541
+],
+"e": [
+889.0253639221191,
+2701.3766479492188,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_M01_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M01_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M01",
+"o": [
+-16684.860900878914,
+-12705.494003295882,
+11.66249942779541
+],
+"e": [
+945.3561401367188,
+3294.5059967041016,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_M01_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L12_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L12",
+"o": [
+-15927.000000000002,
+-20000.0,
+11.66249942779541
+],
+"e": [
+187.5,
+4000.0,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L12_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M02_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M02",
+"o": [
+-15757.998542785646,
+-28648.246337890625,
+17.624999046325684
+],
+"e": [
+270.01847076416016,
+2370.030029296875,
+5.699999809265137
+],
+"meshes": [
+"SM_Halka_M02_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M02_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M02",
+"o": [
+-14661.781733964508,
+-34394.682101300365,
+11.66249942779541
+],
+"e": [
+1071.1882019042969,
+3408.2441596984863,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_M02_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M02_03",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M02",
+"o": [
+-11820.167012321142,
+-40672.59563196531,
+11.66249942779541
+],
+"e": [
+2090.380058288574,
+2983.0432453155518,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_M02_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M02_04",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M02",
+"o": [
+-7117.121633660943,
+-45721.00363975268,
+11.66249942779541
+],
+"e": [
+2849.2610092163086,
+2284.665069580078,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_M02_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M02_05",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M02",
+"o": [
+-1135.399293085674,
+-49219.21135974295,
+11.66249942779541
+],
+"e": [
+3283.095184326172,
+1512.3979949951172,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_M02_05"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M02_06",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M02",
+"o": [
+5537.186271145851,
+-51178.94496724834,
+11.66249942779541
+],
+"e": [
+3474.719003677368,
+793.570182800293,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_M02_06"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M02_07",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M02",
+"o": [
+12490.084004878841,
+-51895.45811962229,
+11.66249942779541
+],
+"e": [
+3509.916039466858,
+292.0414047241211,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_M02_07"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L23_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L23",
+"o": [
+19001.875,
+-52000.0,
+11.66249942779541
+],
+"e": [
+3001.875,
+187.5,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L23_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L23_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L23",
+"o": [
+25000.0,
+-52000.0,
+11.66249942779541
+],
+"e": [
+3000.0,
+187.5,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L23_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M03_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M03",
+"o": [
+33581.487548828125,
+-51915.98501586914,
+17.624999046325684
+],
+"e": [
+2253.249267578125,
+185.0391845703125,
+5.699999809265137
+],
+"meshes": [
+"SM_Halka_M03_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M03_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M03",
+"o": [
+39723.77811837619,
+-51386.11711727648,
+11.66249942779541
+],
+"e": [
+3902.2160980701447,
+591.5271530151367,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_M03_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M03_03",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M03",
+"o": [
+47370.09894851383,
+-49897.10683233802,
+11.66249942779541
+],
+"e": [
+3789.107970237732,
+1256.6476745605469,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_M03_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M03_04",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M03",
+"o": [
+54402.952226315036,
+-46706.357638606714,
+11.66249942779541
+],
+"e": [
+3342.2993507385254,
+2259.1325073242188,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_M03_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M03_05",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M03",
+"o": [
+59524.6632537056,
+-41213.748119219315,
+11.66249942779541
+],
+"e": [
+2009.963924407959,
+3458.989814758301,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_M03_05"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_M03_06",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/M03",
+"o": [
+61685.149201917,
+-33906.67356421105,
+11.66249942779541
+],
+"e": [
+502.35072326660156,
+3906.673776626587,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_M03_06"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L34_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L34",
+"o": [
+62000.0,
+-26500.0,
+11.66249942779541
+],
+"e": [
+187.5,
+3500.0,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L34_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L34_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L34",
+"o": [
+62000.0,
+-19493.125244140625,
+11.66249942779541
+],
+"e": [
+187.5,
+3506.874755859375,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L34_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L34_03",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L34",
+"o": [
+62000.0,
+-12500.000000000005,
+11.66249942779541
+],
+"e": [
+187.5,
+3500.0,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L34_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L34_04",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L34",
+"o": [
+62000.0,
+-5501.874998211855,
+11.66249942779541
+],
+"e": [
+187.5,
+3501.8749982118607,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L34_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L45_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L45",
+"o": [
+33083.333251953125,
+23000.0,
+11.66249942779541
+],
+"e": [
+3916.666748046875,
+187.5,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L45_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L45_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L45",
+"o": [
+25249.999918619793,
+23000.0,
+11.66249942779541
+],
+"e": [
+3916.666748046875,
+187.5,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L45_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L45_03",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L45",
+"o": [
+17416.66658528646,
+23000.0,
+11.66249942779541
+],
+"e": [
+3916.666748046875,
+187.5,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L45_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L45_04",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L45",
+"o": [
+9583.333251953125,
+23000.0,
+11.66249942779541
+],
+"e": [
+3916.666748046875,
+187.5,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L45_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L45_05",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L45",
+"o": [
+1749.9999186198093,
+23000.0,
+11.66249942779541
+],
+"e": [
+3916.666748046875,
+187.5,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L45_05"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L45_06",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L45",
+"o": [
+-6083.333414713521,
+23000.0,
+11.66249942779541
+],
+"e": [
+3916.666748046875,
+187.5,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L45_06"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L51_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L51",
+"o": [
+-19000.0,
+11166.66650390625,
+11.66249942779541
+],
+"e": [
+187.5,
+2833.33349609375,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L51_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L51_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L51",
+"o": [
+-18999.999999999996,
+5499.999837239584,
+11.66249942779541
+],
+"e": [
+187.5,
+2833.33349609375,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L51_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_L51_03",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/L51",
+"o": [
+-19000.0,
+-166.66682942707803,
+11.66249942779541
+],
+"e": [
+187.5,
+2833.33349609375,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_L51_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_P2_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/P2",
+"o": [
+-18797.573822021484,
+-6875.0,
+11.66249942779541
+],
+"e": [
+389.9261779785156,
+3875.0,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_P2_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_P2_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/P2",
+"o": [
+-19000.0,
+-14625.0,
+11.66249942779541
+],
+"e": [
+187.5,
+3875.0,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_P2_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_P3_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/P3",
+"o": [
+-15770.50866699219,
+-27500.0,
+11.66249942779541
+],
+"e": [
+343.9913330078125,
+3500.0,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_P3_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_P3_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/P3",
+"o": [
+-15719.509857177736,
+-34506.87475585938,
+11.66249942779541
+],
+"e": [
+394.9901428222656,
+3506.874755859375,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_P3_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_P3_03",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/P3",
+"o": [
+-15927.000000000002,
+-41500.00000000001,
+11.66249942779541
+],
+"e": [
+187.5,
+3500.0,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_P3_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_P4_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/P4",
+"o": [
+31750.0,
+-51937.41456604004,
+11.66249942779541
+],
+"e": [
+3750.0,
+250.08543395996094,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_P4_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_P4_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/P4",
+"o": [
+39250.00000178814,
+-51793.32730102539,
+11.66249942779541
+],
+"e": [
+3753.7499982118607,
+394.1726989746094,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_P4_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_P4_03",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/P4",
+"o": [
+46750.0,
+-52000.0,
+11.66249942779541
+],
+"e": [
+3750.0,
+187.5,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_P4_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Halka_P4_04",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/02_Raylar/P4",
+"o": [
+54250.0,
+-52000.0,
+11.66249942779541
+],
+"e": [
+3750.0,
+187.5,
+11.66249942779541
+],
+"meshes": [
+"SM_Halka_P4_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "REZERV_Merkez_Dag",
+"cls": "TargetPoint",
+"folder": "Halka20261123/04_Cevre_Rezervleri",
+"o": [
+20000.0,
+-10000.0,
+0.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "REZERV_Gol_Rezervi",
+"cls": "TargetPoint",
+"folder": "Halka20261123/04_Cevre_Rezervleri",
+"o": [
+-13000.0,
+-59000.0,
+0.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "REZERV_Dis_Dag_Sirti",
+"cls": "TargetPoint",
+"folder": "Halka20261123/04_Cevre_Rezervleri",
+"o": [
+73000.0,
+-41000.0,
+0.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Baglanti_R_P2_A",
+"cls": "TrackSplineConnector",
+"folder": "HalkaAg20261123/01_Otomatik_Baglantilar",
+"o": [
+-28380.0,
+-19000.0,
+250.0
+],
+"e": [
+9620.0,
+11000.0,
+300.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 1,
+"hidden": false
+},
+{
+"label": "Baglanti_R_P2_B",
+"cls": "TrackSplineConnector",
+"folder": "HalkaAg20261123/01_Otomatik_Baglantilar",
+"o": [
+-28620.0,
+5225.0,
+250.0
+],
+"e": [
+9620.0,
+8775.0,
+300.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 1,
+"hidden": false
+},
+{
+"label": "Baglanti_R_P3",
+"cls": "TrackSplineConnector",
+"folder": "HalkaAg20261123/01_Otomatik_Baglantilar",
+"o": [
+-4000.0,
+-60240.06227254928,
+250.0
+],
+"e": [
+24000.0,
+18790.06227254928,
+300.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 1,
+"hidden": false
+},
+{
+"label": "Baglanti_R_P4",
+"cls": "TrackSplineConnector",
+"folder": "HalkaAg20261123/01_Otomatik_Baglantilar",
+"o": [
+71225.0,
+-36760.12804701992,
+250.0
+],
+"e": [
+16775.0,
+16760.12804701992,
+300.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 1,
+"hidden": false
+},
+{
+"label": "Baglanti_R_M04",
+"cls": "TrackSplineConnector",
+"folder": "HalkaAg20261123/01_Otomatik_Baglantilar",
+"o": [
+37726.27615580721,
+24225.0,
+250.0
+],
+"e": [
+27726.27615580721,
+15775.0,
+300.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 1,
+"hidden": false
+},
+{
+"label": "Baglanti_R_M05",
+"cls": "TrackSplineConnector",
+"folder": "HalkaAg20261123/01_Otomatik_Baglantilar",
+"o": [
+-39725.0,
+3620.0,
+250.0
+],
+"e": [
+13275.0,
+19620.0,
+300.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 1,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P2_01",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P2",
+"o": [
+-19714.73614501953,
+-22385.30224609375,
+7.648748874664307
+],
+"e": [
+909.0816040039062,
+3885.80126953125,
+15.859123229980469
+],
+"meshes": [
+"SM_Ag_R_P2_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P2_02",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P2",
+"o": [
+-23642.335609517344,
+-28149.47463770448,
+7.957347869873047
+],
+"e": [
+3340.1015625,
+2032.993408203125,
+16.155839920043945
+],
+"meshes": [
+"SM_Ag_R_P2_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P2_03",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P2",
+"o": [
+-30782.647790226343,
+-29091.990191660898,
+7.669316291809082
+],
+"e": [
+3829.670654296877,
+1102.8572998046875,
+15.879834175109863
+],
+"meshes": [
+"SM_Ag_R_P2_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P2_04",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P2",
+"o": [
+-36147.80223946326,
+-24644.12239556438,
+8.010232925415039
+],
+"e": [
+1767.5394287109375,
+3604.84130859375,
+16.220735549926758
+],
+"meshes": [
+"SM_Ag_R_P2_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P2_05",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P2",
+"o": [
+-37866.74065950642,
+-17106.963687006664,
+7.843825340270996
+],
+"e": [
+329.70306396484375,
+3973.5634765625,
+16.027976989746094
+],
+"meshes": [
+"SM_Ag_R_P2_05"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P2_06",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P2",
+"o": [
+-38000.03504180908,
+-9166.026512706225,
+8.65835189819336
+],
+"e": [
+194.28948974609375,
+3971.3759765625,
+14.732074737548828
+],
+"meshes": [
+"SM_Ag_R_P2_06"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P2_07",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P2",
+"o": [
+-37990.37358856201,
+-1216.0812461078276,
+8.740816116333008
+],
+"e": [
+206.03549194335938,
+3987.269775390625,
+15.195138931274414
+],
+"meshes": [
+"SM_Ag_R_P2_07"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P2_08",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P2",
+"o": [
+-37315.22691362915,
+6669.742625703962,
+8.067026138305664
+],
+"e": [
+856.0810546875,
+3930.9638671875,
+16.27754020690918
+],
+"meshes": [
+"SM_Ag_R_P2_08"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P2_09",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P2",
+"o": [
+-33459.613111315775,
+12327.937160483772,
+7.971388339996338
+],
+"e": [
+3336.007568359375,
+1866.1883544921875,
+16.183475494384766
+],
+"meshes": [
+"SM_Ag_R_P2_09"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P3_01",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P3",
+"o": [
+-16989.615234375,
+-48648.59814453125,
+10.07254409790039
+],
+"e": [
+1256.959716796875,
+3649.3466796875,
+18.26980209350586
+],
+"meshes": [
+"SM_Ag_R_P3_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P3_02",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P3",
+"o": [
+-21263.748315753943,
+-54414.60128313889,
+7.821106433868408
+],
+"e": [
+3269.72314453125,
+2355.894775390625,
+16.031522750854492
+],
+"meshes": [
+"SM_Ag_R_P3_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P3_03",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P3",
+"o": [
+-26238.22367251014,
+-59804.35956395282,
+7.911137104034424
+],
+"e": [
+1913.6817626953125,
+3318.66357421875,
+16.121845245361328
+],
+"meshes": [
+"SM_Ag_R_P3_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P3_04",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P3",
+"o": [
+-27679.425773510564,
+-66955.31515800944,
+7.766292572021484
+],
+"e": [
+514.9978637695312,
+3850.243896484375,
+15.974458694458008
+],
+"meshes": [
+"SM_Ag_R_P3_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P3_05",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P3",
+"o": [
+-25019.140924652853,
+-73779.61018151543,
+8.01597785949707
+],
+"e": [
+2499.98291015625,
+3057.024169921875,
+16.22645378112793
+],
+"meshes": [
+"SM_Ag_R_P3_05"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P3_06",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P3",
+"o": [
+-18983.832615561667,
+-77816.1513233368,
+7.890931129455566
+],
+"e": [
+3706.31591796875,
+1288.477294921875,
+16.10146713256836
+],
+"meshes": [
+"SM_Ag_R_P3_06"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P3_07",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P3",
+"o": [
+-11461.247285278429,
+-78967.45558031434,
+8.754348754882812
+],
+"e": [
+3864.65625,
+247.37548828125,
+15.209257125854492
+],
+"meshes": [
+"SM_Ag_R_P3_07"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P3_08",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P3",
+"o": [
+-3740.4857012978755,
+-78892.46295389265,
+8.34557056427002
+],
+"e": [
+3864.6083984375,
+332.0442199707031,
+16.54894256591797
+],
+"meshes": [
+"SM_Ag_R_P3_08"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P3_09",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P3",
+"o": [
+3572.283079343581,
+-77205.95043391925,
+10.717461585998535
+],
+"e": [
+3479.177490234375,
+1728.9439697265625,
+18.924148559570312
+],
+"meshes": [
+"SM_Ag_R_P3_09"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P3_10",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P3",
+"o": [
+7475.987314053989,
+-71850.51767626902,
+7.938802719116211
+],
+"e": [
+726.555419921875,
+3808.51123046875,
+16.14922523498535
+],
+"meshes": [
+"SM_Ag_R_P3_10"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P3_11",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P3",
+"o": [
+8439.845720918125,
+-64228.00317521265,
+8.079924583435059
+],
+"e": [
+624.0655517578125,
+3842.3359375,
+16.29041290283203
+],
+"meshes": [
+"SM_Ag_R_P3_11"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P3_12",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P3",
+"o": [
+10739.688707407406,
+-57092.034485471035,
+7.936685562133789
+],
+"e": [
+2041.38330078125,
+3382.059326171875,
+16.148500442504883
+],
+"meshes": [
+"SM_Ag_R_P3_12"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P3_13",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P3",
+"o": [
+16284.369152678766,
+-52896.42479403947,
+7.936126708984375
+],
+"e": [
+3716.071777343751,
+1091.8380126953125,
+16.1480712890625
+],
+"meshes": [
+"SM_Ag_R_P3_13"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P4_01",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+61863.502685546875,
+-52188.21401977539,
+7.89304256439209
+],
+"e": [
+3864.262451171875,
+382.5599670410156,
+16.090679168701172
+],
+"meshes": [
+"SM_Ag_R_P4_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P4_02",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+69502.00750444469,
+-52837.73884662409,
+7.876131534576416
+],
+"e": [
+3835.011474609375,
+643.20068359375,
+16.16421127319336
+],
+"meshes": [
+"SM_Ag_R_P4_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P4_03",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+77178.04398661325,
+-53295.76568339702,
+8.028621673583984
+],
+"e": [
+3868.8115234375,
+418.93792724609375,
+16.226184844970703
+],
+"meshes": [
+"SM_Ag_R_P4_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P4_04",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+83043.04408314428,
+-50201.720855009204,
+7.898918628692627
+],
+"e": [
+2106.85888671875,
+3034.072265625,
+16.11210060119629
+],
+"meshes": [
+"SM_Ag_R_P4_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P4_05",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+85222.12026165007,
+-43318.20018930131,
+8.080087661743164
+],
+"e": [
+457.8145751953125,
+3866.876953125,
+16.290485382080078
+],
+"meshes": [
+"SM_Ag_R_P4_05"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P4_06",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+86636.2707136769,
+-35856.13034547892,
+8.040230751037598
+],
+"e": [
+1323.38671875,
+3693.093505859375,
+16.250850677490234
+],
+"meshes": [
+"SM_Ag_R_P4_06"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P4_07",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+87808.67697454471,
+-28328.887802256257,
+7.9673895835876465
+],
+"e": [
+385.67596435546875,
+3875.308349609375,
+16.177631378173828
+],
+"meshes": [
+"SM_Ag_R_P4_07"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P4_08",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+84273.51615957648,
+-23399.44487846004,
+8.05044174194336
+],
+"e": [
+3497.992919921875,
+1183.8863525390625,
+16.260866165161133
+],
+"meshes": [
+"SM_Ag_R_P4_08"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P4_09",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+77033.14799998405,
+-23557.770911457133,
+7.900790214538574
+],
+"e": [
+3784.891845703125,
+1062.762451171875,
+16.18103790283203
+],
+"meshes": [
+"SM_Ag_R_P4_09"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P4_10",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+69520.24500433051,
+-25018.886680264604,
+7.930914878845215
+],
+"e": [
+3811.5361328125,
+766.7907104492188,
+16.142845153808594
+],
+"meshes": [
+"SM_Ag_R_P4_10"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_P4_11",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P4",
+"o": [
+63766.83071567974,
+-22879.25152101063,
+7.590689182281494
+],
+"e": [
+1962.8209228515625,
+2879.88037109375,
+15.801218032836914
+],
+"meshes": [
+"SM_Ag_R_P4_11"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_S04_01",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/S04",
+"o": [
+61814.774963378906,
+1499.399658203125,
+8.532958984375
+],
+"e": [
+379.6236572265625,
+3501.326904296875,
+14.852983474731445
+],
+"meshes": [
+"SM_Ag_S04_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_S04_02",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/S04",
+"o": [
+61793.901306152344,
+8501.453857421879,
+8.494220733642578
+],
+"e": [
+400.50775146484375,
+3502.896728515625,
+14.887405395507812
+],
+"meshes": [
+"SM_Ag_S04_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M04_01",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M04",
+"o": [
+62293.77746582031,
+15859.12646484375,
+11.421080589294434
+],
+"e": [
+488.12310791015625,
+3860.27734375,
+19.632755279541016
+],
+"meshes": [
+"SM_Ag_R_M04_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M04_02",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M04",
+"o": [
+63435.17004645865,
+23479.511072541776,
+9.711174011230469
+],
+"e": [
+1021.5106201171875,
+3806.0380859375,
+18.00311851501465
+],
+"meshes": [
+"SM_Ag_R_M04_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M04_03",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M04",
+"o": [
+64867.15753934259,
+31045.536458795403,
+8.154030799865723
+],
+"e": [
+779.8873901367224,
+3828.869140625,
+16.35262680053711
+],
+"meshes": [
+"SM_Ag_R_M04_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M04_04",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M04",
+"o": [
+63208.704662913166,
+37482.063149374524,
+7.937376499176025
+],
+"e": [
+2433.5131835937464,
+2617.677490234375,
+16.14922523498535
+],
+"meshes": [
+"SM_Ag_R_M04_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M04_05",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M04",
+"o": [
+56939.42953577325,
+39955.561726924774,
+8.76621150970459
+],
+"e": [
+3882.05126953125,
+238.70254516601562,
+15.21945858001709
+],
+"meshes": [
+"SM_Ag_R_M04_05"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M04_06",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M04",
+"o": [
+49212.24881753613,
+39999.96499633789,
+9.76546859741211
+],
+"e": [
+3867.809814453125,
+194.2894287109375,
+15.839027404785156
+],
+"meshes": [
+"SM_Ag_R_M04_06"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M04_07",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M04",
+"o": [
+41490.07518875658,
+39999.96495819092,
+8.658880233764648
+],
+"e": [
+3878.568115234375,
+194.28948974609375,
+14.732498168945312
+],
+"meshes": [
+"SM_Ag_R_M04_07"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M04_08",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M04",
+"o": [
+33754.454540626924,
+39999.7434463501,
+8.499937057495117
+],
+"e": [
+3874.1923828125,
+194.51101684570312,
+14.890167236328125
+],
+"meshes": [
+"SM_Ag_R_M04_08"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M04_09",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M04",
+"o": [
+26012.469858485172,
+39901.61057281494,
+7.549942493438721
+],
+"e": [
+3876.17724609375,
+292.6477966308594,
+15.841896057128906
+],
+"meshes": [
+"SM_Ag_R_M04_09"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M04_10",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M04",
+"o": [
+19977.07462084374,
+36926.721036235314,
+10.101069450378418
+],
+"e": [
+2230.2451171875,
+3050.982421875,
+18.300750732421875
+],
+"meshes": [
+"SM_Ag_R_M04_10"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M04_11",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M04",
+"o": [
+17116.402659433745,
+30120.219048577426,
+7.964073657989502
+],
+"e": [
+1003.4252319335938,
+3810.6494140625,
+16.174659729003906
+],
+"meshes": [
+"SM_Ag_R_M04_11"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M04_12",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M04",
+"o": [
+13228.659146152051,
+24611.952075272504,
+7.840606212615967
+],
+"e": [
+3229.276855468749,
+1806.966552734375,
+16.051097869873047
+],
+"meshes": [
+"SM_Ag_R_M04_12"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_S05_01",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/S05",
+"o": [
+-13333.366943359375,
+22796.79359436035,
+8.665372848510742
+],
+"e": [
+3334.761474609375,
+397.614501953125,
+14.997650146484375
+],
+"meshes": [
+"SM_Ag_S05_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_S05_02",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/S05",
+"o": [
+-20001.42862955729,
+22999.961303710938,
+8.793182373046875
+],
+"e": [
+3336.346923828125,
+194.28579711914062,
+14.868131637573242
+],
+"meshes": [
+"SM_Ag_S05_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_S05_03",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/S05",
+"o": [
+-26665.191243489586,
+22999.961280822754,
+8.659001350402832
+],
+"e": [
+3336.3955078125,
+194.28582763671875,
+14.733922004699707
+],
+"meshes": [
+"SM_Ag_S05_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M05_01",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M05",
+"o": [
+-33729.274658203125,
+22922.960037231445,
+10.457033157348633
+],
+"e": [
+3730.011474609375,
+271.4345703125,
+18.65378189086914
+],
+"meshes": [
+"SM_Ag_R_M05_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M05_02",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M05",
+"o": [
+-41129.70392204755,
+22296.996845353093,
+7.919804096221924
+],
+"e": [
+3694.05224609375,
+742.0147094726562,
+16.131681442260742
+],
+"meshes": [
+"SM_Ag_R_M05_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M05_03",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M05",
+"o": [
+-47965.17041438944,
+19900.078952956683,
+7.921169281005859
+],
+"e": [
+3251.1123046875,
+2006.4144287109375,
+16.11990737915039
+],
+"meshes": [
+"SM_Ag_R_M05_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M05_04",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M05",
+"o": [
+-52063.83076474847,
+14519.306736973194,
+7.590821266174316
+],
+"e": [
+1127.3175048828125,
+3583.698486328125,
+15.80109691619873
+],
+"meshes": [
+"SM_Ag_R_M05_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M05_05",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M05",
+"o": [
+-52998.53669008998,
+7211.739524897193,
+7.476171493530273
+],
+"e": [
+195.7075958251953,
+3728.96337890625,
+15.908573150634766
+],
+"meshes": [
+"SM_Ag_R_M05_05"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M05_06",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M05",
+"o": [
+-52999.95993041992,
+-231.24736969723517,
+8.65988540649414
+],
+"e": [
+194.28439331054688,
+3724.76708984375,
+14.732963562011719
+],
+"meshes": [
+"SM_Ag_R_M05_06"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M05_07",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M05",
+"o": [
+-52974.211906433105,
+-7674.604271089189,
+8.469585418701172
+],
+"e": [
+220.03240966796875,
+3738.5463867187495,
+14.923809051513672
+],
+"meshes": [
+"SM_Ag_R_M05_07"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M05_08",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M05",
+"o": [
+-50463.66230455664,
+-13749.511347964422,
+7.863773345947266
+],
+"e": [
+2666.5888671875,
+2368.600830078125,
+16.074302673339844
+],
+"meshes": [
+"SM_Ag_R_M05_08"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M05_09",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M05",
+"o": [
+-44177.53329710544,
+-15328.493433541063,
+7.587352275848389
+],
+"e": [
+3650.650390625,
+865.94189453125,
+15.80461311340332
+],
+"meshes": [
+"SM_Ag_R_M05_09"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_R_M05_10",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_M05",
+"o": [
+-39266.36247237719,
+-11373.30638236912,
+7.900420188903809
+],
+"e": [
+1462.6455078125,
+3374.356201171875,
+16.202621459960938
+],
+"meshes": [
+"SM_Ag_R_M05_10"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_K04_01",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/K04",
+"o": [
+61816.93980407715,
+2474.47021484375,
+17.697568893432617
+],
+"e": [
+284.075439453125,
+2339.4501953125,
+9.133186340332031
+],
+"meshes": [
+"SM_Ag_K04_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_K04_02",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/K04",
+"o": [
+60689.37098056769,
+8069.94992113843,
+8.273387908935547
+],
+"e": [
+1093.3702392578125,
+3291.150634765625,
+16.483858108520508
+],
+"meshes": [
+"SM_Ag_K04_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_K04_03",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/K04",
+"o": [
+57832.782191457365,
+14093.196242002297,
+7.851706504821777
+],
+"e": [
+2098.668701171875,
+2880.581298828124,
+16.062007904052734
+],
+"meshes": [
+"SM_Ag_K04_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_K04_04",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/K04",
+"o": [
+53099.2996942541,
+18827.292980386996,
+10.654248237609863
+],
+"e": [
+2878.818359375,
+2101.3125,
+18.852893829345703
+],
+"meshes": [
+"SM_Ag_K04_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_K04_05",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/K04",
+"o": [
+47070.42817559597,
+21717.596583547238,
+8.017864227294922
+],
+"e": [
+3292.972900390625,
+1124.0009765625,
+16.228466033935547
+],
+"meshes": [
+"SM_Ag_K04_05"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_K04_06",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/K04",
+"o": [
+40419.253876216506,
+22828.72034580207,
+8.119868278503418
+],
+"e": [
+3419.89892578125,
+365.6629638671875,
+16.32675552368164
+],
+"meshes": [
+"SM_Ag_K04_06"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_K05_01",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/K05",
+"o": [
+-14006.5654296875,
+21873.471069335938,
+9.130374908447266
+],
+"e": [
+2920.20849609375,
+1227.5010986328125,
+17.5107421875
+],
+"meshes": [
+"SM_Ag_K05_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_Ag_K05_02",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/K05",
+"o": [
+-17936.695712197085,
+17445.475741494018,
+10.850154876708984
+],
+"e": [
+1258.188720703125,
+3446.14501953125,
+19.060791015625
+],
+"meshes": [
+"SM_Ag_K05_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Ag_Zemin_-1_-1",
+"cls": "Landscape",
+"folder": "HalkaAg20261123/03_Zemin",
+"o": [
+-50030.0,
+-50410.0,
+0.0
+],
+"e": [
+25200.0,
+25200.0,
+100.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Ag_Zemin_-1_0",
+"cls": "Landscape",
+"folder": "HalkaAg20261123/03_Zemin",
+"o": [
+-50030.0,
+-10.0,
+0.0
+],
+"e": [
+25200.0,
+25200.0,
+100.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Ag_Zemin_0_-2",
+"cls": "Landscape",
+"folder": "HalkaAg20261123/03_Zemin",
+"o": [
+370.0,
+-100810.0,
+0.0
+],
+"e": [
+25200.0,
+25200.0,
+100.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Ag_Zemin_0_1",
+"cls": "Landscape",
+"folder": "HalkaAg20261123/03_Zemin",
+"o": [
+370.0,
+50390.0,
+0.0
+],
+"e": [
+25200.0,
+25200.0,
+100.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Ag_Zemin_1_1",
+"cls": "Landscape",
+"folder": "HalkaAg20261123/03_Zemin",
+"o": [
+50770.0,
+50390.0,
+0.0
+],
+"e": [
+25200.0,
+25200.0,
+100.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Ag_Zemin_2_-1",
+"cls": "Landscape",
+"folder": "HalkaAg20261123/03_Zemin",
+"o": [
+101170.0,
+-50410.0,
+2491.015625
+],
+"e": [
+25200.0,
+25200.0,
+2591.015625
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Ag_Zemin_2_0",
+"cls": "Landscape",
+"folder": "HalkaAg20261123/03_Zemin",
+"o": [
+101170.0,
+-10.0,
+0.0
+],
+"e": [
+25200.0,
+25200.0,
+100.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_P1_Donus_01",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P2",
+"o": [
+-27071.83000480855,
+13398.239389232938,
+11.66249942779541
+],
+"e": [
+3053.040493387729,
+789.2607498168945,
+11.66249942779541
+],
+"meshes": [
+"SM_P1_Donus_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_P1_Donus_02",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P2",
+"o": [
+-22016.04753690208,
+10492.297069577888,
+11.66249942779541
+],
+"e": [
+2173.383674621582,
+2416.427001953125,
+11.66249942779541
+],
+"meshes": [
+"SM_P1_Donus_02"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_P1_Donus_03",
+"cls": "StaticMeshActor",
+"folder": "HalkaAg20261123/02_Raylar/R_P2",
+"o": [
+-19488.399052364854,
+5089.856398147795,
+11.66249942779541
+],
+"e": [
+675.8960494995117,
+3089.8563137054443,
+11.66249942779541
+],
+"meshes": [
+"SM_P1_Donus_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P3_Gol_Peron_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P3_Gol",
+"o": [
+-15077.0,
+-43600.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P3_Gol_Peron_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P3_Gol",
+"o": [
+-15077.0,
+-43000.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P3_Gol_Peron_03",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P3_Gol",
+"o": [
+-15077.0,
+-42400.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P3_Gol_Peron_04",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P3_Gol",
+"o": [
+-15077.0,
+-41800.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P3_Gol_Peron_05",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P3_Gol",
+"o": [
+-15077.0,
+-41200.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P3_Gol_Peron_06",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P3_Gol",
+"o": [
+-15077.0,
+-40600.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P3_Gol_Peron_07",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P3_Gol",
+"o": [
+-15077.0,
+-40000.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P3_Gol_Peron_08",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P3_Gol",
+"o": [
+-15077.0,
+-39400.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P3_Gol_YolcuBinasi_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P3_Gol",
+"o": [
+-14995.104919433594,
+-41020.0,
+409.73758399999997
+],
+"e": [
+303.14508056640625,
+467.25,
+253.25
+],
+"meshes": [
+"SM_YolcuBinasi_UzunSacak"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P3_Gol_YolcuBinasi_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P3_Gol",
+"o": [
+-14995.104919433594,
+-41940.0,
+409.73758399999997
+],
+"e": [
+303.14508056640625,
+467.25,
+253.25
+],
+"meshes": [
+"SM_YolcuBinasi_UzunSacak"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P3_Gol_MakasciKulubesi",
+"cls": "Actor",
+"folder": "Halka20261123/03_Peronlar/P3_Gol",
+"o": [
+-14962.5,
+-40000.085708618164,
+339.6999969482422
+],
+"e": [
+202.5000000000009,
+199.91429138183594,
+189.69999694824222
+],
+"meshes": [
+"SM_MakasciKulubesi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P3_Gol_OyuncuVarisNoktasi",
+"cls": "TargetPoint",
+"folder": "Halka20261123/03_Peronlar/P3_Gol",
+"o": [
+-15227.0,
+-40040.0,
+156.4876030517553
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P4_Dag_Peron_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+55100.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P4_Dag_Peron_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+54500.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P4_Dag_Peron_03",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+53900.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P4_Dag_Peron_04",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+53300.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P4_Dag_Peron_05",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+52700.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P4_Dag_Peron_06",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+52100.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P4_Dag_Peron_07",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+51500.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P4_Dag_Peron_08",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+50900.0,
+-51150.0,
+78.0
+],
+"e": [
+300.0,
+400.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P4_Dag_YolcuBinasi_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+52520.0,
+-51068.104919433594,
+409.73758399999997
+],
+"e": [
+467.25,
+303.14508056640625,
+253.25
+],
+"meshes": [
+"SM_YolcuBinasi_UzunSacak"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P4_Dag_YolcuBinasi_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+53440.0,
+-51068.104919433594,
+409.73758399999997
+],
+"e": [
+467.25,
+303.14508056640625,
+253.25
+],
+"meshes": [
+"SM_YolcuBinasi_UzunSacak"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P4_Dag_MakasciKulubesi",
+"cls": "Actor",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+51500.085708618164,
+-51035.5,
+339.6999969482422
+],
+"e": [
+199.91429138183594,
+202.5,
+189.69999694824222
+],
+"meshes": [
+"SM_MakasciKulubesi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P4_Dag_OyuncuVarisNoktasi",
+"cls": "TargetPoint",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+51540.0,
+-51300.0,
+156.4876030517553
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P5_Depo_Peron_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P5_Depo",
+"o": [
+62850.0,
+-12900.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P5_Depo_Peron_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P5_Depo",
+"o": [
+62850.0,
+-13500.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P5_Depo_Peron_03",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P5_Depo",
+"o": [
+62850.0,
+-14100.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P5_Depo_Peron_04",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P5_Depo",
+"o": [
+62850.0,
+-14700.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P5_Depo_Peron_05",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P5_Depo",
+"o": [
+62850.0,
+-15300.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P5_Depo_Peron_06",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P5_Depo",
+"o": [
+62850.0,
+-15900.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P5_Depo_Peron_07",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P5_Depo",
+"o": [
+62850.0,
+-16500.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P5_Depo_Peron_08",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P5_Depo",
+"o": [
+62850.0,
+-17100.0,
+78.0
+],
+"e": [
+400.0,
+300.0,
+78.0
+],
+"meshes": [
+"SM_Peron_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P5_Depo_YolcuBinasi_01",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P5_Depo",
+"o": [
+62931.895080566406,
+-15480.0,
+409.73758399999997
+],
+"e": [
+303.14508056640625,
+467.25,
+253.25
+],
+"meshes": [
+"SM_YolcuBinasi_UzunSacak"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P5_Depo_YolcuBinasi_02",
+"cls": "StaticMeshActor",
+"folder": "Halka20261123/03_Peronlar/P5_Depo",
+"o": [
+62931.895080566406,
+-14560.0,
+409.73758399999997
+],
+"e": [
+303.14508056640625,
+467.25,
+253.25
+],
+"meshes": [
+"SM_YolcuBinasi_UzunSacak"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P5_Depo_MakasciKulubesi",
+"cls": "Actor",
+"folder": "Halka20261123/03_Peronlar/P5_Depo",
+"o": [
+62964.5,
+-16500.085708618164,
+339.6999969482422
+],
+"e": [
+202.5,
+199.91429138183685,
+189.69999694824222
+],
+"meshes": [
+"SM_MakasciKulubesi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P5_Depo_OyuncuVarisNoktasi",
+"cls": "TargetPoint",
+"folder": "Halka20261123/03_Peronlar/P5_Depo",
+"o": [
+62700.0,
+-16460.0,
+156.4876030517553
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Halka_M02",
+"cls": "Actor",
+"folder": "Halka20261123/01_Makaslar",
+"o": [
+-79.5,
+-36383.265625,
+205.00000000000034
+],
+"e": [
+16079.5,
+15616.734375,
+333.00000000000034
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 1,
+"hidden": false
+},
+{
+"label": "Halka_M01",
+"cls": "Actor",
+"folder": "Halka20261123/01_Makaslar",
+"o": [
+-17579.5,
+-7883.265625,
+205.00000000000034
+],
+"e": [
+1652.5,
+8116.734375,
+333.00000000000034
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 1,
+"hidden": false
+},
+{
+"label": "Halka_M03",
+"cls": "Actor",
+"folder": "Halka20261123/01_Makaslar",
+"o": [
+43383.265625,
+-41116.0,
+205.00000000000034
+],
+"e": [
+18616.734375,
+11116.0,
+333.00000000000034
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 1,
+"hidden": false
+},
+{
+"label": "Halka_M04",
+"cls": "Actor",
+"folder": "Halka20261123/01_Makaslar",
+"o": [
+49620.0,
+8725.0,
+211.0
+],
+"e": [
+12620.0,
+14275.0,
+339.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 1,
+"hidden": false
+},
+{
+"label": "Halka_M05",
+"cls": "Actor",
+"folder": "Halka20261123/01_Makaslar",
+"o": [
+-12725.0,
+18620.0,
+211.0
+],
+"e": [
+6275.0,
+4620.0,
+339.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 1,
+"hidden": false
+},
+{
+"label": "Landscape_WaterBrushManager",
+"cls": "WaterBrushManager",
+"folder": "None",
+"o": [
+720.0,
+-50062.02786904956,
+25409.5
+],
+"e": [
+1000.0,
+1000.0,
+25590.5
+],
+"meshes": [
+"MatineeCam_SM"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "WaterZone",
+"cls": "WaterZone",
+"folder": "None",
+"o": [
+370.0,
+-70063.20003778115,
+0.0
+],
+"e": [
+4025200.0,
+4025200.0,
+25200.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "WaterBodyLake",
+"cls": "WaterBodyLake",
+"folder": "None",
+"o": [
+-8389.720135043422,
+-61591.91384603255,
+-704.9562789502411
+],
+"e": [
+16149.931652646232,
+13922.08145341315,
+953.0000000497589
+],
+"meshes": [
+"LakeMesh",
+"WaterInfoDilatedMesh_507",
+"WaterInfoMesh_507"
+],
+"nmesh": 3,
+"nspl": 1,
+"hidden": false
+},
+{
+"label": "Ag_Zemin_-1_-1_WaterBrushManager",
+"cls": "WaterBrushManager",
+"folder": "None",
+"o": [
+-49680.0,
+-50060.0,
+25409.5
+],
+"e": [
+1000.0,
+1000.0,
+25590.5
+],
+"meshes": [
+"MatineeCam_SM"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "Ag_Zemin_0_-2_WaterBrushManager",
+"cls": "WaterBrushManager",
+"folder": "None",
+"o": [
+720.0,
+-100460.0,
+25409.5
+],
+"e": [
+1000.0,
+1000.0,
+25590.5
+],
+"meshes": [
+"MatineeCam_SM"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "InstancedFoliageActor0",
+"cls": "InstancedFoliageActor",
+"folder": "None",
+"o": [
+-16993.697709767883,
+-59795.149715790016,
+225.04690144233552
+],
+"e": [
+35962.44110805225,
+27768.32389124371,
+535.2875982050256
+],
+"meshes": [
+"SM_GolKamisi",
+"SM_GolKamisi_A",
+"SM_GolKamisi_B",
+"SM_GolKamisi_C",
+"SM_GolKayasi",
+"SM_GolKayasi_Buyuk"
+],
+"nmesh": 15,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "PlayerStart",
+"cls": "PlayerStart",
+"folder": "None",
+"o": [
+-18316.0,
+11580.0,
+252.0
+],
+"e": [
+184.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "PlayerStart2",
+"cls": "PlayerStart",
+"folder": "None",
+"o": [
+-18259.567104516012,
+11442.710198969124,
+211.742769424892
+],
+"e": [
+184.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_2",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-3991.450453505294,
+-51323.44034056143,
+-2.1582200133361766
+],
+"e": [
+136.36169737000478,
+136.50097032656777,
+5.798058986663818
+],
+"meshes": [
+"SM_GolNiluferi_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_03",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-3746.394460972858,
+-51325.16201740454,
+4.8042600548706105
+],
+"e": [
+302.3931884765625,
+228.50039672851562,
+12.760539054870605
+],
+"meshes": [
+"SM_GolNiluferi_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_04",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-4096.5791947596745,
+-51036.6315642356,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_4",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-3991.450454,
+-51323.440341,
+-2.158220013336182
+],
+"e": [
+136.36169737000455,
+136.50097032656777,
+5.798058986663818
+],
+"meshes": [
+"SM_GolNiluferi_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_6",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-3746.394461,
+-51325.162017,
+4.804260054870605
+],
+"e": [
+302.3931884765625,
+228.50039672851562,
+12.760539054870605
+],
+"meshes": [
+"SM_GolNiluferi_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_7",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-4096.579195,
+-51036.631564,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_5",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-3723.5611417168066,
+-51044.367549957184,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_3",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-8728.085097554687,
+-51323.440341,
+-2.158220013336182
+],
+"e": [
+136.36169737000455,
+136.50097032656777,
+5.798058986663818
+],
+"meshes": [
+"SM_GolNiluferi_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_8",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-8483.029104554687,
+-51325.162017,
+4.804260054870605
+],
+"e": [
+302.3931884765625,
+228.50039672851562,
+12.760539054870605
+],
+"meshes": [
+"SM_GolNiluferi_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_9",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-8728.085097554687,
+-51323.440341,
+-2.158220013336182
+],
+"e": [
+136.36169737000455,
+136.50097032656777,
+5.798058986663818
+],
+"meshes": [
+"SM_GolNiluferi_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_10",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-8833.213838554688,
+-51036.631564,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_11",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-8460.195785554688,
+-51044.36755,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_12",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-8483.029104554687,
+-51325.162017,
+4.804260054870605
+],
+"e": [
+302.3931884765625,
+228.50039672851562,
+12.760539054870605
+],
+"meshes": [
+"SM_GolNiluferi_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_13",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-8833.213838554688,
+-51036.631564,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_14",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-2609.3138577656246,
+-72321.63907146876,
+-2.158220013336182
+],
+"e": [
+136.36169737000455,
+136.50097032656777,
+5.798058986663818
+],
+"meshes": [
+"SM_GolNiluferi_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_15",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-2364.2578647656246,
+-72323.36074746875,
+4.804260054870605
+],
+"e": [
+302.3931884765625,
+228.50039672851562,
+12.760539054870605
+],
+"meshes": [
+"SM_GolNiluferi_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_16",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-2609.3138577656246,
+-72321.63907146876,
+-2.158220013336182
+],
+"e": [
+136.36169737000455,
+136.50097032656777,
+5.798058986663818
+],
+"meshes": [
+"SM_GolNiluferi_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_17",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-2714.442598765625,
+-72034.83029446876,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_18",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-2341.424545765625,
+-72042.56628046875,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_19",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-2364.2578647656246,
+-72323.36074746875,
+4.804260054870605
+],
+"e": [
+302.3931884765625,
+228.50039672851562,
+12.760539054870605
+],
+"meshes": [
+"SM_GolNiluferi_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_20",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-2714.442598765625,
+-72034.83029446876,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_21",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-19532.1097564375,
+-70228.6712975625,
+-2.158220013336182
+],
+"e": [
+136.36169737000455,
+136.50097032656777,
+5.798058986663818
+],
+"meshes": [
+"SM_GolNiluferi_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_22",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-19287.0537634375,
+-70230.3929735625,
+4.804260054870605
+],
+"e": [
+302.3931884765625,
+228.50039672851562,
+12.760539054870605
+],
+"meshes": [
+"SM_GolNiluferi_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_23",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-19532.1097564375,
+-70228.6712975625,
+-2.158220013336182
+],
+"e": [
+136.36169737000455,
+136.50097032656777,
+5.798058986663818
+],
+"meshes": [
+"SM_GolNiluferi_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_24",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-19637.2384974375,
+-69941.8625205625,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_25",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-19264.220444437502,
+-69949.5985065625,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_26",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-19287.0537634375,
+-70230.3929735625,
+4.804260054870605
+],
+"e": [
+302.3931884765625,
+228.50039672851562,
+12.760539054870605
+],
+"meshes": [
+"SM_GolNiluferi_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_27",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+-19637.2384974375,
+-69941.8625205625,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_28",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+4725.236435406248,
+-60790.115878078126,
+-2.158220013336182
+],
+"e": [
+136.36169737000455,
+136.50097032656777,
+5.798058986663818
+],
+"meshes": [
+"SM_GolNiluferi_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_29",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+4970.29242840625,
+-60791.83755407813,
+4.804260054870605
+],
+"e": [
+302.3931884765625,
+228.50039672851562,
+12.760539054870605
+],
+"meshes": [
+"SM_GolNiluferi_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_30",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+4725.236435406248,
+-60790.115878078126,
+-2.158220013336182
+],
+"e": [
+136.36169737000455,
+136.50097032656777,
+5.798058986663818
+],
+"meshes": [
+"SM_GolNiluferi_01"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_31",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+4620.1076944062515,
+-60503.30710107813,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_32",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+4993.125747406251,
+-60511.04308707813,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_33",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+4970.29242840625,
+-60791.83755407813,
+4.804260054870605
+],
+"e": [
+302.3931884765625,
+228.50039672851562,
+12.760539054870605
+],
+"meshes": [
+"SM_GolNiluferi_03"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_GolNiluferi_34",
+"cls": "StaticMeshActor",
+"folder": "Nil\u00dcferGroup1",
+"o": [
+4620.1076944062515,
+-60503.30710107813,
+25.14371947412109
+],
+"e": [
+196.14404296875,
+183.94264221191406,
+33.099998474121094
+],
+"meshes": [
+"SM_GolNiluferi_04"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "ExponentialHeightFog",
+"cls": "ExponentialHeightFog",
+"folder": "None",
+"o": [
+-30805.023703102353,
+-46112.0570025403,
+14042.271370120588
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "LocalFogVolume",
+"cls": "LocalFogVolume",
+"folder": "None",
+"o": [
+-8400.0,
+-61600.0,
+0.0
+],
+"e": [
+256.0,
+256.0,
+256.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "CameraRig_Rail2",
+"cls": "CameraRig_Rail",
+"folder": "None",
+"o": [
+-7368.103941347323,
+-64237.81546366814,
+3408.9942592568896
+],
+"e": [
+22918.388126509413,
+20501.561954633813,
+3170.917113402611
+],
+"meshes": [
+"SM_RailRig_Mount",
+"SM_RailRig_Track"
+],
+"nmesh": 13,
+"nspl": 1,
+"hidden": false
+},
+{
+"label": "Gol_BakisHedefi",
+"cls": "TargetPoint",
+"folder": "None",
+"o": [
+-7932.892027157201,
+-62892.773471372886,
+-1159.4393093416961
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "CineCameraActor",
+"cls": "CineCameraActor",
+"folder": "None",
+"o": [
+-15578.667427,
+-43002.666107,
+484.760354
+],
+"e": [
+1010.0,
+1010.0,
+1010.0
+],
+"meshes": [
+"SM_CineCam"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P5_Depo_IstasyonSinyali",
+"cls": "StationSignal",
+"folder": "Halka20261123/03_Peronlar/P5_Depo",
+"o": [
+62490.0,
+-12845.737199536467,
+300.0
+],
+"e": [
+297.4399933516979,
+369.8173005245635,
+620.1593281534374
+],
+"meshes": [
+"SM_IstasyonSinyali_S2",
+"SM_TrenBinisIsareti"
+],
+"nmesh": 2,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_IstasyonSinyali_Blueprint",
+"cls": "StationSignal",
+"folder": "\u0130stasyon Sinyali",
+"o": [
+-18520.0,
+7935.737199536468,
+300.0
+],
+"e": [
+297.4399933516979,
+369.8173005245667,
+620.1593281534374
+],
+"meshes": [
+"SM_IstasyonSinyali",
+"SM_TrenBinisIsareti"
+],
+"nmesh": 2,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_IstasyonSinyali_Blueprint2",
+"cls": "StationSignal",
+"folder": "\u0130stasyon Sinyali",
+"o": [
+-18510.0,
+-16624.262800463533,
+300.0
+],
+"e": [
+297.4399933516979,
+369.81730052456714,
+620.1593281534374
+],
+"meshes": [
+"SM_IstasyonSinyali_S2",
+"SM_TrenBinisIsareti"
+],
+"nmesh": 2,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P3_Gol_IstasyonSinyali",
+"cls": "StationSignal",
+"folder": "Halka20261123/03_Peronlar/P3_Gol",
+"o": [
+-15437.0,
+-43654.26280046353,
+300.0
+],
+"e": [
+297.43999335169974,
+369.81730052456624,
+620.1593281534374
+],
+"meshes": [
+"SM_IstasyonSinyali_S2",
+"SM_TrenBinisIsareti"
+],
+"nmesh": 2,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "P4_Dag_IstasyonSinyali",
+"cls": "StationSignal",
+"folder": "Halka20261123/03_Peronlar/P4_Dag",
+"o": [
+55154.26280046353,
+-51510.0,
+300.0
+],
+"e": [
+369.81730052456624,
+297.4399933516979,
+620.1593281534374
+],
+"meshes": [
+"SM_IstasyonSinyali_S2",
+"SM_TrenBinisIsareti"
+],
+"nmesh": 2,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_A_Zirve",
+"cls": "TargetPoint",
+"folder": "Dag/01_Hedefler",
+"o": [
+72500.0,
+-40500.0,
+7000.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_B_DoguOmzu",
+"cls": "TargetPoint",
+"folder": "Dag/01_Hedefler",
+"o": [
+81500.0,
+-36000.0,
+5000.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_C_TunelUstu",
+"cls": "TargetPoint",
+"folder": "Dag/01_Hedefler",
+"o": [
+88000.0,
+-39500.0,
+3500.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_D_KBSirti",
+"cls": "TargetPoint",
+"folder": "Dag/01_Hedefler",
+"o": [
+67000.0,
+-32500.0,
+2000.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_E_GuneyEtek",
+"cls": "TargetPoint",
+"folder": "Dag/01_Hedefler",
+"o": [
+66500.0,
+-45500.0,
+1500.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "SM_SonMakas_Raybus_Blueprint2",
+"cls": "Train",
+"folder": "None",
+"o": [
+-18989.999999999996,
+8836.834375498773,
+1377.7657653937217
+],
+"e": [
+1010.0,
+4159.719823130957,
+1361.765449369278
+],
+"meshes": [
+"MatineeCam_SM",
+"SM_SonMakas_Raybus"
+],
+"nmesh": 2,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Agzi_Kuzey",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+87272.77678243881,
+-34463.540968636546,
+564.5
+],
+"e": [
+1382.4905190860009,
+1025.531932800608,
+610.5
+],
+"meshes": [
+"SM_Tunel_Agzi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Agzi_Guney",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85026.50530087034,
+-42862.04109937907,
+569.5
+],
+"e": [
+1277.088376700136,
+742.5058507749418,
+610.5
+],
+"meshes": [
+"SM_Tunel_Agzi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Tup_13",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+86930.8255153319,
+-35359.66860221355,
+405.5000305175781
+],
+"e": [
+534.6432173768553,
+456.6895148708063,
+446.5000305175781
+],
+"meshes": [
+"SM_Tunel_Tup_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Tup_12",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+86853.32409979153,
+-35571.673760861,
+405.5000305175781
+],
+"e": [
+535.7076761337376,
+458.96274467189505,
+446.5000305175781
+],
+"meshes": [
+"SM_Tunel_Tup_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Tup_11",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+86641.42192599749,
+-36132.99713637982,
+405.5000305175781
+],
+"e": [
+537.4608141012723,
+462.7899297848853,
+446.5000305175781
+],
+"meshes": [
+"SM_Tunel_Tup_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Tup_10",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+86425.57039988306,
+-36692.82712339806,
+405.5000305175781
+],
+"e": [
+537.6943827782961,
+463.30829450269084,
+446.5000305175781
+],
+"meshes": [
+"SM_Tunel_Tup_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Tup_09",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+86211.80515055546,
+-37253.440559586634,
+405.5000305175781
+],
+"e": [
+536.4187344403035,
+460.50195237340085,
+446.5000305175781
+],
+"meshes": [
+"SM_Tunel_Tup_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Tup_08",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+86006.0143136599,
+-37817.00041097009,
+405.5000305175781
+],
+"e": [
+533.5857525769388,
+454.46551239171094,
+446.5000305175781
+],
+"meshes": [
+"SM_Tunel_Tup_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Tup_07",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85813.54304751431,
+-38385.202971342085,
+405.5000305175781
+],
+"e": [
+529.1376126839168,
+445.4337378865239,
+446.5000305175781
+],
+"meshes": [
+"SM_Tunel_Tup_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Tup_06",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85638.81990088233,
+-38959.07287913969,
+405.5000305175781
+],
+"e": [
+523.0862128698209,
+433.816742606723,
+446.5000305175781
+],
+"meshes": [
+"SM_Tunel_Tup_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Tup_05",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85485.07968123455,
+-39538.886279522274,
+405.5000305175781
+],
+"e": [
+515.5820197313005,
+420.2071352370185,
+446.5000305175781
+],
+"meshes": [
+"SM_Tunel_Tup_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Tup_04",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85354.20870042495,
+-40124.2734111602,
+405.5000305175781
+],
+"e": [
+506.9400444112689,
+405.3437628423417,
+446.5000305175781
+],
+"meshes": [
+"SM_Tunel_Tup_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Tup_03",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85246.7503760675,
+-40714.4173887525,
+405.5000305175781
+],
+"e": [
+497.6066428486811,
+390.0266461776846,
+446.5000305175781
+],
+"meshes": [
+"SM_Tunel_Tup_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Tup_02",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85162.05408417329,
+-41308.272585296116,
+405.5000305175781
+],
+"e": [
+488.0930408070417,
+375.02581898689823,
+446.5000305175781
+],
+"meshes": [
+"SM_Tunel_Tup_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Tup_01",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85098.50128082807,
+-41904.78819127456,
+405.5000305175781
+],
+"e": [
+478.9073846976826,
+361.0149463980706,
+446.5000305175781
+],
+"meshes": [
+"SM_Tunel_Tup_6m"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelLamba_01",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+84737.46621523662,
+-41892.56195428091,
+320.5
+],
+"e": [
+21.212388930784073,
+12.767126430480857,
+16.5
+],
+"meshes": [
+"SM_Tunel_Lambasi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelIsik_01",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+84747.11504784416,
+-41893.42561609882,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelLamba_02",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85567.69051282601,
+-40989.1845832282,
+320.5
+],
+"e": [
+21.808108813042054,
+14.10158278713061,
+16.5
+],
+"meshes": [
+"SM_Tunel_Lambasi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelIsik_02",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85558.12733847366,
+-40987.63811023117,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelLamba_03",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85036.44262262648,
+-39876.2598469623,
+320.5
+],
+"e": [
+22.092410197190475,
+14.814528093127592,
+16.5
+],
+"meshes": [
+"SM_Tunel_Lambasi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelIsik_03",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85045.93711170087,
+-39878.18353083453,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelLamba_04",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85980.11990785468,
+-39077.43808082459,
+320.5
+],
+"e": [
+22.553439299634192,
+16.158593796651985,
+16.5
+],
+"meshes": [
+"SM_Tunel_Lambasi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelIsik_04",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85970.80547970813,
+-39074.77588047024,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelLamba_05",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85592.56153906409,
+-37903.91554504557,
+320.5
+],
+"e": [
+22.81997787684668,
+17.152174181464943,
+16.5
+],
+"meshes": [
+"SM_Tunel_Lambasi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelIsik_05",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+85601.69274134251,
+-37907.1508236077,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelLamba_06",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+86612.76746199926,
+-37211.935287049564,
+320.5
+],
+"e": [
+22.8846461494104,
+17.446323200281768,
+16.5
+],
+"meshes": [
+"SM_Tunel_Lambasi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelIsik_06",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+86603.70011322822,
+-37208.52514501609,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelLamba_07",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+86297.59450851577,
+-36022.19064074388,
+320.5
+],
+"e": [
+22.90738064389734,
+17.558307978360972,
+16.5
+],
+"meshes": [
+"SM_Tunel_Lambasi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelIsik_07",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+86306.6362756043,
+-36025.66804355938,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Balast_Ek_01",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+84622.91128754008,
+-42092.79675149069,
+-21.0
+],
+"e": [
+110.20005821299856,
+86.95906149766233,
+20.0
+],
+"meshes": [
+"Cube"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_Tunel_Balast_Ek_02",
+"cls": "StaticMeshActor",
+"folder": "Dag/02_Tunel",
+"o": [
+85530.80228975021,
+-42154.71547326269,
+-21.0
+],
+"e": [
+110.20005821299856,
+86.95906149766233,
+20.0
+],
+"meshes": [
+"Cube"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelLamba_08",
+"cls": "StaticMeshActor",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+87276.30663533637,
+-35464.961247037434,
+320.5
+],
+"e": [
+22.844572456073365,
+17.260335648454202,
+16.5
+],
+"meshes": [
+"SM_Tunel_Lambasi"
+],
+"nmesh": 1,
+"nspl": 0,
+"hidden": false
+},
+{
+"label": "DAG_TunelIsik_08",
+"cls": "PointLight",
+"folder": "Dag/03_TunelIsiklari",
+"o": [
+87267.1983623577,
+-35461.661967453925,
+320.0
+],
+"e": [
+128.0,
+128.0,
+128.0
+],
+"meshes": [],
+"nmesh": 0,
+"nspl": 0,
+"hidden": false
+}
+]

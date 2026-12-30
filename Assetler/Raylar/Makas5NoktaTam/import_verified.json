@@ -1,0 +1,27 @@
+{
+  "blueprint": "/Game/Raylar/Makas5NoktaTam/BP_Makas5NoktaTam_Raylar.BP_Makas5NoktaTam_Raylar",
+  "meshes": [
+    {
+      "name": "SM_Makas5Nokta_Govde",
+      "min": [
+        -208.9305877685547,
+        -5421.86328125,
+        -13.000056266784668
+      ],
+      "max": [
+        1029.423828125,
+        0.0,
+        14.136223793029785
+      ],
+      "triangles": 45544,
+      "materials": [
+        "/Game/SM_DuzRay_6m/Materials/TraversKoyu.TraversKoyu",
+        "/Game/SM_DuzRay_6m/Materials/Baglanti.Baglanti",
+        "/Game/SM_DuzRay_6m/Materials/Travers.Travers",
+        "/Game/SM_DuzRay_6m/Materials/RayGovdesi.RayGovdesi",
+        "/Game/SM_DuzRay_6m/Materials/RayBasi.RayBasi"
+      ]
+    }
+  ],
+  "components": 10
+}

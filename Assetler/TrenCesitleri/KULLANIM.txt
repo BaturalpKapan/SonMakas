@@ -1,0 +1,29 @@
+SON MAKAS - GOREV TRENLERI
+
+Mevcut raybus + bu dort model = bes farkli tren gorunumu.
+
+Unreal Content Browser: Content/Trenler/GorevTrenleri
+SM_Tren_Ekspres: mavi/fildisi yolcu treni.
+SM_Tren_Posta: kirmizi posta ve yuk treni, surgulu kapilar.
+SM_Tren_Bakim: sari kapali servis treni; tam cati, servis kapaklari ve tavan ekipmani.
+SM_Tren_Dizel: yesil/fildisi dizel, motor kaputu ve sogutma fanlari.
+
+KULLANIM:
+Mevcut tren Blueprint'inde StaticMeshComponent0 bilesenini sec.
+Yalnizca Static Mesh alanini yukaridaki modellerden biriyle degistir.
+Mevcut konum, donus ve Scale (1.5, 1.5, 1.5) degerlerini koru.
+TrenPivot, StoppingPoint etiketli Scene ve Box bilesenlerini tasima.
+_Geometry ve _GeometryFinal klasorleri aktarim kaynagidir; oyun icin ust klasordeki meshleri kullan.
+
+UYUMLULUK:
+Modeller ayni boyuna merkez/pivot ve +X ileri yonunu kullanir.
+Toplam mesh uzunlugu 1588 cm; mevcut olcekte 2382 cm.
+Orijinal tekerlekler, sasi ve tamponlar korunmustur.
+Yeni ust govdeler mevcut genislik/yukseklik sinirlarini asmaz.
+Final Unreal assetleri mevcut mesh'in carpisma verisini kopyalar.
+Harita, tren Blueprint'i ve C++ kodlari degistirilmez.
+Modeller statiktir; kapilar ve fanlar animasyonlu degildir.
+
+KAYNAKLAR:
+GLB dosyalari, Blender kaynak sahnesi ve PNG onizlemeleri bu klasordedir.
+Uretim/dogrulama raporu: Intermediate/TrainVariants20261125/verified.json

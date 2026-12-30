@@ -1,0 +1,49 @@
+SON MAKAS — GOL KIYISI ASSET'LERI
+
+KAYALAR (6 tip, hepsi 1024px BaseColor + Normal + ORM dokulu, dokular GLB icine gomulu;
+ayrica disarida T_GolKayasi_<Tip>_BaseColor/_Normal/_Roughness.png). Altta koyu/islak bant.
+  SM_GolKayasi_Yuvarlak  60 x 56 x 34 cm   1280 ucgen  yuvarlak, yassi kiyi tasi
+  SM_GolKayasi_Yassi     80 x 57 x 17 cm   1280 ucgen  basamak / oturma tasi
+  SM_GolKayasi_Buyuk     140 x 102 x 84 cm 1280 ucgen  buyuk kiyi kayasi, griye yakin
+  SM_GolKayasi_Kirik     70 x 49 x 44 cm   1280 ucgen  koseli, keskin kenarli (flat shading)
+  SM_GolKayasi_Sivri     55 x 53 x 100 cm  1280 ucgen  dik duran uzun kaya
+  SM_GolKayasi_Cakil     50 x 54 x 15 cm   1920 ucgen  6 kucuk tastan cakil obegi
+Her kayanin kendi malzemesi var (M_GolKayasi_<Tip>). Eski tekli SM_GolKayasi yerine
+SM_GolKayasi_Yuvarlak kullanilir; eski dosya silinebilir.
+KAMISLAR (cattail, 3 cesit) — Kamis_Yesil #556A59, Kamis_Kuru #C4AE90, Kamis_Basak #634536
+  SM_GolKamisi_A   1.53 m boy, 0.60 m   2088 ucgen  dolgun obek, 13 sap, 11 basak
+  SM_GolKamisi_B   1.59 m boy, 0.70 m   1497 ucgen  seyrek, egik, kurumus; 10 sap, 7 basak
+  SM_GolKamisi_C   1.43 m boy, 0.60 m   1888 ucgen  genc, yesil, sik; 15 sap, 5 basak, bol yaprak
+SAZLAR (sedge, 3 cesit) — Saz_Yesil #556A59, Saz_Kuru #C4AE90
+  SM_GolSazi_A     0.62 m boy, 0.60 m   1232 ucgen  dolgun, kavisli; 44 yaprak
+  SM_GolSazi_B     0.52 m boy, 0.44 m   1400 ucgen  kisa, dik, kuru agirlikli; 50 yaprak
+  SM_GolSazi_C     0.64 m boy, 0.62 m   1008 ucgen  uzun, sarkan, yesil; 36 yaprak
+Eski tekli SM_GolKamisi / SM_GolSazi yerine _A surumleri kullanilir; eskiler silinebilir.
+
+NILUFERLER (4 model) — roughness 0.85, metallic 0, doku/alpha yok
+  Malzemeler: Nilufer_Yaprak #556A59, Nilufer_Yaprak_Koyu #4A5D4D, Nilufer_Yaprak_Zeytin #59644A,
+              Nilufer_Tac (fildisi) #F0D9AD, Nilufer_Merkez #BC9C65
+  SM_GolNiluferi_01   0.50 m          264 ucgen  tek buyuk yaprak
+  SM_GolNiluferi_02   0.98 x 0.86 m   400 ucgen  3 ust uste binen yaprak
+  SM_GolNiluferi_03   1.51 x 1.14 m   808 ucgen  6 farkli boyda yaprak
+  SM_GolNiluferi_04   0.98 x 0.92 m  1212 ucgen  3 yaprak + kapali tomurcuk + acik cicek (16 tac yaprak)
+  Yapraklar 2.9 cm kalinlikta, pahli kenarli, dar centikli. Pivot: yapraklarin alt yuzu Z=0.
+  Ust uste binen yapraklar her biri 7 mm yukari kaydirildi (z-fighting olmaz).
+  Yerlestirme: Z'yi su yuzeyine esitle (veya 5 mm asagi). NoCollision onerilir.
+
+Hepsi: tek mesh, pivot taban ortasi, metre, +Y up GLB, transformlar uygulanmis.
+Kamis/saz: doku ve alpha yok, roughness 0.9 metallic 0. Yapraklar gercek arka yuzle
+modellendi; Two Sided malzeme gerekmez.
+
+UNREAL'A ALMA (UE 5.8)
+1. Content -> Cevre/GolKiyisi klasoru -> Import -> 3 GLB.
+   Combine Meshes acik, Uniform Scale 1.0, Materials: Create, Textures: import.
+2. Kaya normal map'i glTF (OpenGL) formatinda. Interchange importer genelde otomatik cevirir;
+   kayada isik ters gorunuyorsa normal dokusunu ac -> Flip Green Channel isaretle.
+   Normal dokusunun Compression Settings = Normalmap, sRGB kapali olmali (importer otomatik yapar).
+3. Collision: kayaya Add Box veya Auto Convex (1 hull). Kamis/saz: NoCollision.
+4. Foliage modunda boya: Random Yaw acik, Scale 0.8–1.25. Kaya icin Align to Normal acik,
+   kamis/saz icin kapali (dik dursun). Kamis/sazi suyun icine 10–20 cm gomebilirsin.
+
+YENIDEN URETIM
+gol_kiyisi_uret.py (Python + numpy + Pillow). Fonksiyonlardaki seed degeriyle yeni varyant.

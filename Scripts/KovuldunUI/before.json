@@ -1,0 +1,90 @@
+{
+ "note": "Shell duplicated from /Game/UI/WBP_IlkSeferTamamlandi before its children were removed",
+ "shell": {
+  "asset": "/Game/UI/WBP_IlkSeferTamamlandi.WBP_IlkSeferTamamlandi",
+  "roots": [
+   {
+    "name": "Ekran",
+    "class": "CanvasPanel",
+    "visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+    "children": [
+     {
+      "name": "Tabela",
+      "class": "Border",
+      "visibility": "<SlateVisibility.VISIBLE: 0>",
+      "slot": {
+       "anchors": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+       ],
+       "offsets": [
+        0.0,
+        52.0,
+        0.0,
+        0.0
+       ],
+       "alignment": [
+        0.5,
+        0.0
+       ],
+       "z": 0
+      },
+      "children": [
+       {
+        "name": "Satir",
+        "class": "HorizontalBox",
+        "visibility": "<SlateVisibility.SELF_HIT_TEST_INVISIBLE: 4>",
+        "children": [
+         {
+          "name": "SolPercin",
+          "class": "SizeBox",
+          "visibility": "<SlateVisibility.SELF_HIT_TEST_INVISIBLE: 4>",
+          "children": [
+           {
+            "name": "SolPercinBasi",
+            "class": "Border",
+            "visibility": "<SlateVisibility.VISIBLE: 0>",
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "GecisMetni",
+          "class": "TextBlock",
+          "visibility": "<SlateVisibility.VISIBLE: 0>",
+          "text": "İlk sefer tamamlandı",
+          "font": "Roboto",
+          "typeface": "Bold",
+          "size": 20.0,
+          "letter_spacing": 18,
+          "color": [
+           0.8468732237815857,
+           0.7379103899002075,
+           0.5711248517036438,
+           1.0
+          ]
+         },
+         {
+          "name": "SagPercin",
+          "class": "SizeBox",
+          "visibility": "<SlateVisibility.SELF_HIT_TEST_INVISIBLE: 4>",
+          "children": [
+           {
+            "name": "SagPercinBasi",
+            "class": "Border",
+            "visibility": "<SlateVisibility.VISIBLE: 0>",
+            "children": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

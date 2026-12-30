@@ -1,0 +1,770 @@
+[
+ {
+  "actor": "SM_Peron_6m14",
+  "class": "StaticMeshActor",
+  "comp": "StaticMeshComponent0",
+  "ccls": "StaticMeshComponent",
+  "mesh": "SM_Peron_6m",
+  "world": [
+   -18150.0,
+   -12970.0,
+   0.0
+  ],
+  "yaw": 90.0,
+  "bc": [
+   -18150.0,
+   -12970.0,
+   78.0
+  ],
+  "be": [
+   400.0,
+   300.0,
+   78.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "SM_Peron_6m68",
+  "class": "StaticMeshActor",
+  "comp": "StaticMeshComponent0",
+  "ccls": "StaticMeshComponent",
+  "mesh": "SM_Peron_6m",
+  "world": [
+   -18150.0,
+   -12370.0,
+   0.0
+  ],
+  "yaw": 90.0,
+  "bc": [
+   -18150.0,
+   -12370.0,
+   78.0
+  ],
+  "be": [
+   400.0,
+   300.0,
+   78.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "S2_OyuncuVarisNoktasi",
+  "class": "TargetPoint",
+  "comp": "Sprite",
+  "ccls": "BillboardComponent",
+  "mesh": null,
+  "world": [
+   -18300.0,
+   -13010.0,
+   156.5
+  ],
+  "yaw": -90.0,
+  "bc": [
+   -18300.0,
+   -13010.0,
+   156.5
+  ],
+  "be": [
+   128.0,
+   128.0,
+   128.0
+  ],
+  "vis": false
+ },
+ {
+  "actor": "SM_MakasciKulubesi_Blueprint2",
+  "class": "SM_MakasciKulubesi_Blueprint_C",
+  "comp": "StaticMeshComponent0",
+  "ccls": "StaticMeshComponent",
+  "mesh": "SM_MakasciKulubesi",
+  "world": [
+   -17990.0,
+   -12970.0,
+   150.0
+  ],
+  "yaw": 90.0,
+  "bc": [
+   -18004.0,
+   -12970.1,
+   339.7
+  ],
+  "be": [
+   171.0,
+   199.9,
+   189.7
+  ],
+  "vis": true
+ },
+ {
+  "actor": "SM_MakasciKulubesi_Blueprint2",
+  "class": "SM_MakasciKulubesi_Blueprint_C",
+  "comp": "Box",
+  "ccls": "BoxComponent",
+  "mesh": null,
+  "world": [
+   -18150.0,
+   -13070.0,
+   260.0
+  ],
+  "yaw": 90.0,
+  "bc": [
+   -18150.0,
+   -13070.0,
+   260.0
+  ],
+  "be": [
+   88.0,
+   72.0,
+   96.0
+  ],
+  "vis": false
+ },
+ {
+  "actor": "Makas01_AyrimNoktasi",
+  "class": "TargetPoint",
+  "comp": "Sprite",
+  "ccls": "BillboardComponent",
+  "mesh": null,
+  "world": [
+   -19000.0,
+   -4710.0,
+   23.4
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -19000.0,
+   -4710.0,
+   23.4
+  ],
+  "be": [
+   128.0,
+   128.0,
+   128.0
+  ],
+  "vis": false
+ },
+ {
+  "actor": "Makas01_AyrimNoktasi",
+  "class": "TargetPoint",
+  "comp": "Arrow",
+  "ccls": "ArrowComponent",
+  "mesh": null,
+  "world": [
+   -19000.0,
+   -4710.0,
+   23.4
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -18940.0,
+   -4710.0,
+   23.4
+  ],
+  "be": [
+   60.0,
+   80.0,
+   80.0
+  ],
+  "vis": false
+ },
+ {
+  "actor": "Makas01_YanHatGiris",
+  "class": "TargetPoint",
+  "comp": "Sprite",
+  "ccls": "BillboardComponent",
+  "mesh": null,
+  "world": [
+   -17014.2,
+   -9254.3,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -17014.2,
+   -9254.3,
+   0.0
+  ],
+  "be": [
+   128.0,
+   128.0,
+   128.0
+  ],
+  "vis": false
+ },
+ {
+  "actor": "Makas01_YanHatGiris",
+  "class": "TargetPoint",
+  "comp": "Arrow",
+  "ccls": "ArrowComponent",
+  "mesh": null,
+  "world": [
+   -17014.2,
+   -9254.3,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -16954.2,
+   -9254.3,
+   0.0
+  ],
+  "be": [
+   60.0,
+   80.0,
+   80.0
+  ],
+  "vis": false
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeComponent_16",
+  "ccls": "LandscapeComponent",
+  "mesh": null,
+  "world": [
+   -24830.0,
+   -12610.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -21680.0,
+   -9460.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeComponent_17",
+  "ccls": "LandscapeComponent",
+  "mesh": null,
+  "world": [
+   -18530.0,
+   -12610.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -15380.0,
+   -9460.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeComponent_24",
+  "ccls": "LandscapeComponent",
+  "mesh": null,
+  "world": [
+   -24830.0,
+   -6310.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -21680.0,
+   -3160.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeComponent_25",
+  "ccls": "LandscapeComponent",
+  "mesh": null,
+  "world": [
+   -18530.0,
+   -6310.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -15380.0,
+   -3160.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeComponent_32",
+  "ccls": "LandscapeComponent",
+  "mesh": null,
+  "world": [
+   -24830.0,
+   -10.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -21680.0,
+   3140.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeComponent_33",
+  "ccls": "LandscapeComponent",
+  "mesh": null,
+  "world": [
+   -18530.0,
+   -10.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -15380.0,
+   3140.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeComponent_8",
+  "ccls": "LandscapeComponent",
+  "mesh": null,
+  "world": [
+   -24830.0,
+   -18910.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -21680.0,
+   -15760.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeComponent_9",
+  "ccls": "LandscapeComponent",
+  "mesh": null,
+  "world": [
+   -18530.0,
+   -18910.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -15380.0,
+   -15760.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeHeightfieldCollisionComponent_16",
+  "ccls": "LandscapeHeightfieldCollisionComponent",
+  "mesh": null,
+  "world": [
+   -24830.0,
+   -12610.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -21680.0,
+   -9460.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeHeightfieldCollisionComponent_17",
+  "ccls": "LandscapeHeightfieldCollisionComponent",
+  "mesh": null,
+  "world": [
+   -18530.0,
+   -12610.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -15380.0,
+   -9460.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeHeightfieldCollisionComponent_24",
+  "ccls": "LandscapeHeightfieldCollisionComponent",
+  "mesh": null,
+  "world": [
+   -24830.0,
+   -6310.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -21680.0,
+   -3160.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeHeightfieldCollisionComponent_25",
+  "ccls": "LandscapeHeightfieldCollisionComponent",
+  "mesh": null,
+  "world": [
+   -18530.0,
+   -6310.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -15380.0,
+   -3160.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeHeightfieldCollisionComponent_32",
+  "ccls": "LandscapeHeightfieldCollisionComponent",
+  "mesh": null,
+  "world": [
+   -24830.0,
+   -10.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -21680.0,
+   3140.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeHeightfieldCollisionComponent_33",
+  "ccls": "LandscapeHeightfieldCollisionComponent",
+  "mesh": null,
+  "world": [
+   -18530.0,
+   -10.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -15380.0,
+   3140.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeHeightfieldCollisionComponent_8",
+  "ccls": "LandscapeHeightfieldCollisionComponent",
+  "mesh": null,
+  "world": [
+   -24830.0,
+   -18910.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -21680.0,
+   -15760.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Landscape2",
+  "class": "Landscape",
+  "comp": "LandscapeHeightfieldCollisionComponent_9",
+  "ccls": "LandscapeHeightfieldCollisionComponent",
+  "mesh": null,
+  "world": [
+   -18530.0,
+   -18910.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -15380.0,
+   -15760.0,
+   0.0
+  ],
+  "be": [
+   3150.0,
+   3150.0,
+   100.0
+  ],
+  "vis": true
+ },
+ {
+  "actor": "SM_Halka_M01_01",
+  "class": "StaticMeshActor",
+  "comp": "StaticMeshComponent0",
+  "ccls": "StaticMeshComponent",
+  "mesh": "SM_Halka_M01_01",
+  "world": [
+   -19000.0,
+   -3000.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -18212.0,
+   -6856.2,
+   11.7
+  ],
+  "be": [
+   889.0,
+   2701.4,
+   11.7
+  ],
+  "vis": true
+ },
+ {
+  "actor": "SM_Halka_M01_02",
+  "class": "StaticMeshActor",
+  "comp": "StaticMeshComponent0",
+  "ccls": "StaticMeshComponent",
+  "mesh": "SM_Halka_M01_02",
+  "world": [
+   -17463.5,
+   -9500.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -16684.9,
+   -12705.5,
+   11.7
+  ],
+  "be": [
+   945.4,
+   3294.5,
+   11.7
+  ],
+  "vis": true
+ },
+ {
+  "actor": "SM_Halka_L51_03",
+  "class": "StaticMeshActor",
+  "comp": "StaticMeshComponent0",
+  "ccls": "StaticMeshComponent",
+  "mesh": "SM_Halka_L51_03",
+  "world": [
+   -19000.0,
+   2666.7,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -19000.0,
+   -166.7,
+   11.7
+  ],
+  "be": [
+   187.5,
+   2833.3,
+   11.7
+  ],
+  "vis": true
+ },
+ {
+  "actor": "SM_Halka_P2_01",
+  "class": "StaticMeshActor",
+  "comp": "StaticMeshComponent0",
+  "ccls": "StaticMeshComponent",
+  "mesh": "SM_Halka_P2_01",
+  "world": [
+   -19000.0,
+   -3000.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -18797.6,
+   -6875.0,
+   11.7
+  ],
+  "be": [
+   389.9,
+   3875.0,
+   11.7
+  ],
+  "vis": true
+ },
+ {
+  "actor": "SM_Halka_P2_02",
+  "class": "StaticMeshActor",
+  "comp": "StaticMeshComponent0",
+  "ccls": "StaticMeshComponent",
+  "mesh": "SM_Halka_P2_02",
+  "world": [
+   -19000.0,
+   -10750.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -19000.0,
+   -14625.0,
+   11.7
+  ],
+  "be": [
+   187.5,
+   3875.0,
+   11.7
+  ],
+  "vis": true
+ },
+ {
+  "actor": "Halka_M01",
+  "class": "BP_Makas01_YanHat_C",
+  "comp": "BillboardComponent_1",
+  "ccls": "BillboardComponent",
+  "mesh": null,
+  "world": [
+   -19000.0,
+   -3000.0,
+   0.0
+  ],
+  "yaw": 0.0,
+  "bc": [
+   -19000.0,
+   -3000.0,
+   0.0
+  ],
+  "be": [
+   128.0,
+   128.0,
+   128.0
+  ],
+  "vis": false
+ },
+ {
+  "actor": "Halka_M01",
+  "class": "BP_Makas01_YanHat_C",
+  "comp": "TrenAlgılamaAlanı",
+  "ccls": "BoxComponent",
+  "mesh": null,
+  "world": [
+   -19000.0,
+   -1358.3,
+   250.0
+  ],
+  "yaw": -90.0,
+  "bc": [
+   -19000.0,
+   -1358.3,
+   250.0
+  ],
+  "be": [
+   232.0,
+   1591.7,
+   288.0
+  ],
+  "vis": false
+ }
+]

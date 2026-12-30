@@ -1,0 +1,16 @@
+OLD SM_Cim_Medium01_A 700.0
+OLD SM_Cim_Medium01_B 700.0
+OLD SM_Cim_Medium01_C 700.0
+OLD SM_Cim_Medium02_A 320.0
+OLD SM_Cim_Medium02_B 320.0
+OLD SM_Cim_Celandine_A 30.0
+OLD SM_Cim_Celandine_B 30.0
+OLD SM_Cim_Celandine_C 30.0
+SAVE True
+NEW SM_CimSade_A dens 160.0 densQ 160.0 scale <GrassScaling.UNIFORM: 0> 0.8500000238418579 1.2000000476837158 cull 6000 7100 cullQ 1700 2700 shadow dyn/contact False False minLOD -1 grid False jitter 1.0 align True randrot True decals False lmap False
+NEW SM_CimSade_B dens 120.0 densQ 120.0 scale <GrassScaling.UNIFORM: 0> 0.8500000238418579 1.2000000476837158 cull 6000 7100 cullQ 1700 2700 shadow dyn/contact False False minLOD -1 grid False jitter 1.0 align True randrot True decals False lmap False
+NEW SM_CimSade_C dens 100.0 densQ 100.0 scale <GrassScaling.UNIFORM: 0> 0.8500000238418579 1.2000000476837158 cull 6000 7100 cullQ 1700 2700 shadow dyn/contact False False minLOD -1 grid False jitter 1.0 align True randrot True decals False lmap False
+NEW SM_CimSade_Kuru dens 20.0 densQ 20.0 scale <GrassScaling.UNIFORM: 0> 0.8500000238418579 1.2000000476837158 cull 6000 7100 cullQ 1700 2700 shadow dyn/contact False False minLOD -1 grid False jitter 1.0 align True randrot True decals False lmap False
+NEW SM_CimSade_CicekS dens 8.0 densQ 8.0 scale <GrassScaling.UNIFORM: 0> 0.8500000238418579 1.2000000476837158 cull 6000 7100 cullQ 1700 2700 shadow dyn/contact False False minLOD -1 grid False jitter 1.0 align True randrot True decals False lmap False
+NEW SM_CimSade_CicekB dens 8.0 densQ 8.0 scale <GrassScaling.UNIFORM: 0> 0.8500000238418579 1.2000000476837158 cull 6000 7100 cullQ 1700 2700 shadow dyn/contact False False minLOD -1 grid False jitter 1.0 align True randrot True decals False lmap False
+FLUSH done; R2 BITTI

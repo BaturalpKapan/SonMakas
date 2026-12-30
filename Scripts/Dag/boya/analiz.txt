@@ -1,0 +1,93 @@
+Ag_Zemin_2_-1 (user-painted) weightmap analysis, 1 vertex = 1 m. Weights are raw 0-255 per layer;
+layer infos have blend_method NONE, so raw sums are not 255 (5/50/95 pct of sum: [255.0, 396.0, 510.0]). The material (LB_WeightBlend) divides by the sum,
+so "visual share" below = raw / sum. Grass density follows raw GrassMedium (LandscapeGrassOutput samples it directly).
+Mountain = height > 0.5 m: 17078 vertices, height 0..50.8 m.
+
+Yamac        {"n_nonzero": 15933, "n_dominant": 0, "in_mountain_pct": 90.1, "raw_p50_p90_max": [102.0, 215.0, 255.0], "frac_255": 0.05, "height_m_dom": null, "slope_deg_dom": null, "dist_track_m_dom": null, "dist_tunnel_m_dom": null, "transition_width_m": [12.7, 20.2, 35.3], "blob_count": 32, "blob_diam_m": [5.9, 26.9], "highfreq_ratio": 0.29}
+Kaya         {"n_nonzero": 3527, "n_dominant": 0, "in_mountain_pct": 99.4, "raw_p50_p90_max": [221.0, 255.0, 255.0], "frac_255": 0.46, "height_m_dom": null, "slope_deg_dom": null, "dist_track_m_dom": null, "dist_tunnel_m_dom": null, "transition_width_m": [6.8, 22.6, 111.1], "blob_count": 3, "blob_diam_m": [24.3, 41.2], "highfreq_ratio": 0.35}
+DampSand     {"n_nonzero": 329, "n_dominant": 0, "in_mountain_pct": 0.0, "raw_p50_p90_max": [56.0, 195.19998168945312, 254.0], "frac_255": 0.0, "height_m_dom": null, "slope_deg_dom": null, "dist_track_m_dom": null, "dist_tunnel_m_dom": null, "transition_width_m": [10.1, 11.2, 16.2], "blob_count": 1, "blob_diam_m": [10.5, 10.5], "highfreq_ratio": 0.28}
+ForestFloor  {"n_nonzero": 4904, "n_dominant": 0, "in_mountain_pct": 82.7, "raw_p50_p90_max": [17.0, 62.0, 255.0], "frac_255": 0.01, "height_m_dom": null, "slope_deg_dom": null, "dist_track_m_dom": null, "dist_tunnel_m_dom": null, "transition_width_m": [15.7, 27.0, 46.4], "blob_count": 3, "blob_diam_m": [5.4, 8.3], "highfreq_ratio": 0.47}
+GrayRocks    {"n_nonzero": 1053, "n_dominant": 0, "in_mountain_pct": 99.4, "raw_p50_p90_max": [51.0, 219.0, 255.0], "frac_255": 0.06, "height_m_dom": null, "slope_deg_dom": null, "dist_track_m_dom": null, "dist_tunnel_m_dom": null, "transition_width_m": [7.5, 10.5, 16.9], "blob_count": 6, "blob_diam_m": [6.7, 10.7], "highfreq_ratio": 0.51}
+RockyTrail   {"n_nonzero": 20844, "n_dominant": 10808, "in_mountain_pct": 78.1, "raw_p50_p90_max": [255.0, 255.0, 255.0], "frac_255": 0.82, "height_m_dom": [0.0, 17.6, 37.3], "slope_deg_dom": [3.5, 39.7, 59.0], "dist_track_m_dom": [2.0, 48.7, 99.2], "dist_tunnel_m_dom": [0.0, 43.1, 96.2], "transition_width_m": [12.3, 22.2, 44.4], "blob_count": 6, "blob_diam_m": [2.1, 100.8], "highfreq_ratio": 0.11}
+BrownMud     {"n_nonzero": 521, "n_dominant": 0, "in_mountain_pct": 66.6, "raw_p50_p90_max": [39.0, 151.0, 237.0], "frac_255": 0.0, "height_m_dom": null, "slope_deg_dom": null, "dist_track_m_dom": null, "dist_tunnel_m_dom": null, "transition_width_m": [9.1, 12.5, 18.3], "blob_count": 3, "blob_diam_m": [3.9, 8.2], "highfreq_ratio": 0.43}
+FarmSoil     {"n_nonzero": 14, "n_dominant": 0, "in_mountain_pct": 0.0, "raw_p50_p90_max": [29.5, 59.70000076293945, 88.0], "frac_255": 0.0, "height_m_dom": null, "slope_deg_dom": null, "dist_track_m_dom": null, "dist_tunnel_m_dom": null, "transition_width_m": [12.2, 15.1, 15.9], "blob_count": 0, "blob_diam_m": null, "highfreq_ratio": 0.9}
+LeafyGrass   {"n_nonzero": 19169, "n_dominant": 0, "in_mountain_pct": 1.3, "raw_p50_p90_max": [7.0, 25.0, 224.0], "frac_255": 0.0, "height_m_dom": null, "slope_deg_dom": null, "dist_track_m_dom": null, "dist_tunnel_m_dom": null, "transition_width_m": [22.3, 30.8, 46.8], "blob_count": 1, "blob_diam_m": [7.7, 7.7], "highfreq_ratio": 0.44}
+GrassMedium  {"n_nonzero": 200946, "n_dominant": 269, "in_mountain_pct": 1.9, "raw_p50_p90_max": [179.0, 255.0, 255.0], "frac_255": 0.35, "height_m_dom": [0.0, 0.0, 0.0], "slope_deg_dom": [0.0, 0.0, 0.0], "dist_track_m_dom": [6.4, 207.0, 407.0], "dist_tunnel_m_dom": [22.3, 315.2, 396.8], "transition_width_m": [6.0, 11.9, 398.8], "blob_count": 410, "blob_diam_m": [7.8, 20.4], "highfreq_ratio": 0.56}
+GravelOnSoil {"n_nonzero": 241118, "n_dominant": 166815, "in_mountain_pct": 1.5, "raw_p50_p90_max": [255.0, 255.0, 255.0], "frac_255": 0.99, "height_m_dom": [0.0, 0.0, 0.0], "slope_deg_dom": [0.0, 0.0, 0.0], "dist_track_m_dom": [27.0, 216.6, 403.4], "dist_tunnel_m_dom": [56.0, 249.0, 418.6], "transition_width_m": [6.0, 12.0, 276.3], "blob_count": 1, "blob_diam_m": [551.7, 551.7], "highfreq_ratio": 0.11}
+Snow         {"n_nonzero": 1573, "n_dominant": 0, "in_mountain_pct": 97.1, "raw_p50_p90_max": [235.0, 255.0, 255.0], "frac_255": 0.43, "height_m_dom": null, "slope_deg_dom": null, "dist_track_m_dom": null, "dist_tunnel_m_dom": null, "transition_width_m": [12.3, 29.8, 142.8], "blob_count": 5, "blob_diam_m": [1.6, 27.2], "highfreq_ratio": 0.25}
+
+Visual share on mountain by height band (rows) - layers with >3% share:
+  h  0.5-3    m ( 3057 v): {'Yamac': 0.067, 'ForestFloor': 0.044, 'RockyTrail': 0.342, 'GrassMedium': 0.142, 'GravelOnSoil': 0.378}
+  h    3-8    m ( 2698 v): {'Yamac': 0.202, 'RockyTrail': 0.544, 'GrassMedium': 0.086, 'GravelOnSoil': 0.1}
+  h    8-15   m ( 2618 v): {'Yamac': 0.309, 'Kaya': 0.032, 'RockyTrail': 0.605, 'GrassMedium': 0.032}
+  h   15-25   m ( 3396 v): {'Yamac': 0.298, 'Kaya': 0.059, 'RockyTrail': 0.624}
+  h   25-35   m ( 3652 v): {'Yamac': 0.234, 'Kaya': 0.102, 'RockyTrail': 0.6, 'Snow': 0.058}
+  h   35-60   m ( 1657 v): {'Yamac': 0.139, 'Kaya': 0.139, 'RockyTrail': 0.59, 'Snow': 0.132}
+Visual share on mountain by slope band:
+  s  0-10 deg (  983 v): {'Yamac': 0.034, 'RockyTrail': 0.147, 'BrownMud': 0.04, 'GrassMedium': 0.238, 'GravelOnSoil': 0.511}
+  s 10-20 deg ( 2021 v): {'Yamac': 0.13, 'RockyTrail': 0.472, 'GrassMedium': 0.088, 'GravelOnSoil': 0.236}
+  s 20-30 deg ( 3126 v): {'Yamac': 0.203, 'Kaya': 0.031, 'RockyTrail': 0.588, 'GrassMedium': 0.053, 'GravelOnSoil': 0.088}
+  s 30-40 deg ( 3290 v): {'Yamac': 0.223, 'Kaya': 0.069, 'RockyTrail': 0.58, 'GrassMedium': 0.033, 'GravelOnSoil': 0.043}
+  s 40-90 deg ( 7658 v): {'Yamac': 0.26, 'Kaya': 0.077, 'RockyTrail': 0.593, 'Snow': 0.039}
+Flat ground (h<=0.5): GrassMedium raw>0 on 83%, raw>127 on 51%; GravelOnSoil raw>0 on 100%
+GrassMedium raw histogram (flat, nonzero) deciles: [18.0, 49.0, 89.0, 133.0, 181.0, 231.0, 255.0, 255.0, 255.0]
+Grass vs track distance: grass raw mean by track distance bins: [(0, 152.3), (2, 134.0), (4, 139.1), (6, 148.0), (8, 163.7), (10, 180.4), (12, 182.9)]
+=== Ayrintili tablolar (ortalama ham deger / sifirdan buyuk orani) ===
+signed dist to mountain edge (m) -> mean raw / frac>0
+bin       RockyTrail       Yamac        Kaya        Snow   GrayRocks    BrownMud ForestFloor  LeafyGrass GrassMedium GravelOnSoi    DampSand
+ -40..-25     0/0.00     0/0.01     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00   167/0.93   255/1.00     0/0.00 7889
+ -25..-15     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00   164/0.91   255/1.00     0/0.00 4969
+ -15..-8      1/0.01     0/0.02     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00   166/0.89   254/1.00     0/0.00 3443
+  -8..-4     55/0.28     4/0.11     0/0.00     0/0.00     0/0.00     0/0.03     1/0.08     0/0.00   134/0.79   246/0.99     0/0.00 1928
+  -4..-1    122/0.53    18/0.32     0/0.01     0/0.00     0/0.00     1/0.04     7/0.35     0/0.00    91/0.66   214/0.91     0/0.00 1364
+  -1..1     154/0.66    30/0.43     2/0.02     0/0.00     0/0.00     4/0.05    15/0.51     0/0.00    67/0.54   183/0.83     0/0.00 430
+   1..4     189/0.79    45/0.57     5/0.04     0/0.00     0/0.01     4/0.05    25/0.59     0/0.02    55/0.45   149/0.69     0/0.00 1616
+   4..8     221/0.88    62/0.71    12/0.09     0/0.00     3/0.05     5/0.05    19/0.65     2/0.03    56/0.49   115/0.50     0/0.00 1875
+   8..15    236/0.94    95/0.89    24/0.15     0/0.00     7/0.09     4/0.05     6/0.34     3/0.04    38/0.35    58/0.30     0/0.00 3049
+  15..30    252/0.99   127/0.94    34/0.22    12/0.09     8/0.09     0/0.00     4/0.15     0/0.00    21/0.16    19/0.10     0/0.00 5730
+  30..60    255/1.00    93/0.82    58/0.33    46/0.22     2/0.03     0/0.00     0/0.00     0/0.00     3/0.03     0/0.00     0/0.00 4721
+height bins (mountain)
+ 0.5..2     153/0.66    29/0.42     2/0.02     0/0.00     1/0.01    12/0.12    22/0.56     1/0.03    87/0.60   197/0.84     0/0.00 2199
+   2..4     240/0.96    68/0.87     5/0.04     0/0.00     3/0.04     2/0.05    25/0.81     7/0.08    63/0.46   147/0.66     0/0.00 1518
+   4..8     255/1.00   109/0.95    19/0.12     0/0.00     5/0.07     0/0.00    13/0.54     1/0.03    54/0.40    42/0.34     0/0.00 2038
+   8..15    255/1.00   138/0.98    17/0.11     0/0.00    10/0.12     0/0.00     1/0.14     0/0.00    17/0.31     0/0.00     0/0.00 2618
+  15..25    255/1.00   130/0.93    30/0.27     1/0.01     8/0.10     0/0.00     1/0.04     0/0.00     0/0.04     0/0.00     0/0.00 3396
+  25..32    255/1.00   104/0.87    59/0.33    30/0.18     6/0.07     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00 2702
+  32..38    255/1.00    90/0.88    57/0.31    50/0.24     0/0.01     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00 1655
+  38..45    255/1.00    50/0.84    84/0.46    90/0.49     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00 714
+  45..60    255/1.00     0/0.03   251/1.00   251/1.00     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00     0/0.00 238
+slope bins (mountain, h>3)
+   0..15    255/1.00    95/0.81    44/0.21    15/0.06     2/0.03     0/0.00     6/0.13     0/0.00    24/0.15    33/0.13     0/0.00 461
+  15..25    255/1.00    96/0.92    24/0.11     9/0.04     1/0.02     0/0.00     9/0.24     4/0.05    37/0.18    41/0.22     0/0.00 1752
+  25..35    255/1.00   107/0.92    29/0.20    13/0.06     3/0.05     0/0.00     3/0.17     0/0.01    24/0.19    16/0.10     0/0.00 2784
+  35..45    255/1.00   108/0.89    43/0.26    26/0.11     7/0.09     0/0.00     4/0.19     0/0.00    10/0.17    12/0.10     0/0.00 3262
+  45..55    255/1.00   120/0.91    34/0.20    28/0.16     8/0.09     0/0.00     1/0.10     0/0.00     4/0.12     0/0.02     0/0.00 3875
+  55..90    255/1.00   118/0.92    79/0.52    21/0.15     8/0.07     0/0.00     1/0.12     0/0.00     2/0.07     0/0.00     0/0.00 1881
+seam col0: rows with mountain [266 455]
+0 0.0 {'RockyTrail': 255}
+25 0.0 {'RockyTrail': 255, 'GrassMedium': 219}
+50 0.0 {'RockyTrail': 255, 'GrassMedium': 255, 'GravelOnSoil': 12}
+75 0.0 {'RockyTrail': 254, 'GrassMedium': 1, 'GravelOnSoil': 11}
+100 0.0 {'RockyTrail': 255, 'GrassMedium': 145, 'GravelOnSoil': 34}
+125 0.0 {'RockyTrail': 236, 'GravelOnSoil': 158}
+150 0.0 {'RockyTrail': 197, 'GravelOnSoil': 255}
+175 0.0 {'RockyTrail': 239, 'GrassMedium': 189, 'GravelOnSoil': 255}
+200 0.0 {'RockyTrail': 255, 'GrassMedium': 146, 'GravelOnSoil': 255}
+225 0.0 {'GravelOnSoil': 255}
+250 0.1 {'RockyTrail': 103, 'GrassMedium': 202, 'GravelOnSoil': 255}
+275 1.2 {'RockyTrail': 43, 'GravelOnSoil': 255}
+300 7.9 {'Yamac': 53, 'RockyTrail': 255, 'GrassMedium': 55}
+325 27.9 {'Yamac': 77, 'RockyTrail': 255}
+350 43.3 {'Yamac': 10, 'RockyTrail': 255}
+375 37.1 {'Yamac': 46, 'RockyTrail': 255}
+400 23.6 {'Yamac': 100, 'RockyTrail': 255}
+425 9.2 {'Yamac': 160, 'RockyTrail': 255}
+450 1.0 {'RockyTrail': 82, 'BrownMud': 128, 'GrassMedium': 1, 'GravelOnSoil': 255}
+475 0.0 {'GrassMedium': 255, 'GravelOnSoil': 255}
+500 0.0 {'RockyTrail': 72, 'GrassMedium': 255, 'GravelOnSoil': 210}
+
+=== OZET (TR) ===
+- Katman bilgileri blend_method=NONE: her katman bagimsiz boyanmis, toplam 255 degil. Malzeme (LB_WeightBlend) toplama boler, cim yogunlugu ham GrassMedium degerini izler.
+- Duz zemin: GravelOnSoil her yerde 255 taban; GrassMedium ustune 8-20 m'lik lekeler halinde (duz alanin %83'u >0, %51'i >127), kenarlar 6-12 m yumusak. Raylarin dibine kadar cim var.
+- Dag: RockyTrail 255 taban (kenardan ~8 m disarida baslar, 8 m icerde ~240). Yamac uzerine ~100-140 yumusak lekeler (13-35 m gecis, 6-27 m leke). Kaya 25 m ustu ve dik yerlerde birkac buyuk guclu leke (221-255). Snow 30 m ustu, 45 m ustunde tam. GravelOnSoil kenardan ~10 m iceride, cim ~15 m iceride biter. ForestFloor/BrownMud etekte ince dokunuslar, GrayRocks 8-25 m arasi kucuk lekeler.
+- Dikis kolonu (Ag col 0): guneyde (satir 0-250) bir RockyTrail seridi var (kullanicinin boyasi).

@@ -1,0 +1,31 @@
+SON MAKAS — AGAC SETI (9 agac, 3 tur)
+
+GENEL (her yerde):   SM_Agac_Genel_Karacam (13 m), SM_Agac_Genel_Mese (9 m), SM_Agac_Genel_Kavak (14 m)
+KIYI SERIDI:         SM_Agac_Kiyi_Palmiye (11 m), SM_Agac_Kiyi_FistikCami (10 m), SM_Agac_Kiyi_Zeytin (5 m)
+YUKSEK RAKIM:        SM_Agac_Yuksek_Goknar (16 m), SM_Agac_Yuksek_Ardic (5 m), SM_Agac_Yuksek_Sedir (14 m)
+
+STIL: Stil rehberine uygun — dokusuz, duz renkli PBR (roughness 0.9, metallic 0), tek mesh,
+gercek olcu (metre), pivot govde tabaninin ortasi. Govde/kokler zeminin 15 cm altina iner,
+egimli arazide havada kalmaz. Ucgen: 1.3k – 6.1k. Palmiye yapraklari cift yuzlu.
+
+UNREAL'A ALMA (UE 5.8)
+1. Content Browser -> Content altinda yeni klasor: Cevre/Agaclar
+2. Import -> 9 GLB'yi birlikte sec.
+   - Combine Meshes: acik, Uniform Scale: 1.0 (m->cm ve Y->Z otomatik)
+   - Materials: Create (malzemeler Materials/ altina gelir)
+   - Generate Lightmap UVs: acik
+3. Palmiye malzemelerinde (Palmiye_Yaprak1/2, Palmiye_Kuru) Two Sided acik oldugunu kontrol et.
+4. Collision: Static Mesh Editor -> Collision -> Add Capsule Simplified Collision
+   (yalnizca govdeyi saracak sekilde kucult). Uzaktaki agaclarda collision gerekmez.
+5. Yerlestirme: Scale 1. Cok sayida icin Foliage modu (Shift+3):
+   - Her agaci Foliage paneline surukle
+   - Random Yaw: acik, Scale X: 0.85–1.2 (Uniform), Align to Normal: KAPALI (agaclar dik dursun)
+   - Ground Slope Angle: 0–30 (yuksek rakim agaclari icin 0–40)
+   - Kiyi agaclarini kiyi seridine, Goknar/Ardic/Sedir'i dag eteklerine boya.
+6. Performans: Nanite acmana gerek yok; istersen Static Mesh Editor -> LOD Settings ->
+   Number of LODs: 3 ile otomatik LOD uret.
+
+KAYNAK / YENIDEN URETIM
+agac_uret.py: Python + numpy ile ayni GLB'leri yeniden uretir (python agac_uret.py <klasor>).
+Her agacin seed degeri degistirilerek yeni varyantlar uretilebilir (TREES listesi).
+onizleme/: tek tek on izlemeler. Agaclar_Dizilim.png: 1.8 m insan olcegiyle yan yana.

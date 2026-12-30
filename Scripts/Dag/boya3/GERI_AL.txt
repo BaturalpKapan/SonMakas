@@ -1,0 +1,15 @@
+boya3 (2 Aralik 2026) geri alma
+Yedek: C:/Users/TR/Desktop/UnrealProjects/SonMakas/Saved/DagYedek/boya3_20261202_162054
+Icerik: <anahtar>_w0..w4.png = her landscape icin 19 katman (sira katman_sirasi.json, 4 katman/PNG, RGBA kanallari),
+        <anahtar>_height_be16.bin (yukseklik, dokunulmadi), landscapes.json (konum, edit layer, hedef katmanlar),
+        TrainStatiton_Halka_diskteki_1611.umap = haritanin bu islerden onceki disk kaydi (16:11).
+
+Yol 1 - tum harita: editoru kapat, TrainStatiton_Halka_diskteki_1611.umap dosyasini
+  Content/Maps/TrainStatiton_Halka.umap uzerine kopyala (16:11'den sonraki tum harita degisiklikleri gider).
+Yol 2 - sadece boya: editor acikken Scripts/Dag/boya3/geri_al.py calistir:
+  python Scripts/RemoveTabelalar/run_remote.py C:/Users/TR/Desktop/UnrealProjects/SonMakas/Scripts/Dag/boya3/geri_al.py
+  (yedekteki weight degerlerini her landscape'in boya edit layer'ina geri yazar), sonra Ctrl+S.
+
+Ek (14:16): ikinci yedek C:/Users/TR/Desktop/UnrealProjects/SonMakas/Saved/DagYedek/boya3b_20261202_171527 (kullanicinin hedef katmanlari eklemesinden sonra, boya oncesi; umap = 16:27 disk kaydi).
+B kismini geri almak: geri_al.py (8 landscape'teki GravelOnSoil/GrassMedium/RockyTrail'i 0 yapar). 8 landscape'in 'Layer' edit layer'inin
+weightmap_alpha degeri 0.76'dan 1.0'a alindi; eski haline donmek icin Landscape modunda Edit Layers'ta bu degeri 0.76 yap.
